@@ -41,3 +41,13 @@ backup archives are excluded from this repository.
 
 The original implementation scripts preserve their execution sequence
 and provide evidence of the technical development methodology.
+## Entity Relationship Diagrams
+
+The enterprise database architecture and departmental entity relationship
+diagrams are documented in the following directory:
+
+[View Enterprise ER Diagrams](../02_Data_Documentation/ERD/)
+
+The collection includes nine diagrams covering enterprise architecture,
+physical database structure, finance, sales, procurement, manufacturing,
+inventory, human resources, and cross-department relationships.
