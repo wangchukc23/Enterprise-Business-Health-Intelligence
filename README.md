@@ -4,8 +4,6 @@
 
 **Author:** Cheki Wangchuk  
 **Project type:** Educational enterprise analytics case study  
-**Report reference date:** 15 September 2025 (requested reference date only)  
-**Reporting cutoff:** 13 December 2025 (provisional analytical cutoff)  
 
 >This repository is being prepared from a restricted educational case study. 
 
