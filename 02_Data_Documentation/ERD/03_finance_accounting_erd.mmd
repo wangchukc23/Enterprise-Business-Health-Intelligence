@@ -1,0 +1,224 @@
+erDiagram
+    direction LR
+    Account {
+        TEXT AccountID PK "TEXT; not null"
+        TEXT AccountNumber "TEXT; nullable"
+        TEXT AccountName "TEXT; nullable"
+        TEXT AccountType "TEXT; nullable"
+        TEXT AccountSubType "TEXT; nullable"
+        TEXT ParentAccountID "TEXT; nullable"
+        TEXT NormalBalance "TEXT; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    Budget {
+        TEXT BudgetID PK "TEXT; not null"
+        INTEGER FiscalYear "BIGINT; nullable"
+        TEXT CostCenterID "TEXT; nullable"
+        TEXT AccountID FK "TEXT; nullable"
+        INTEGER Month "BIGINT; nullable"
+        TEXT BudgetAmount "DECIMAL(9,2); nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    BudgetLine {
+        TEXT BudgetLineID PK "TEXT; not null"
+        INTEGER FiscalYear "BIGINT; nullable"
+        INTEGER Month "BIGINT; nullable"
+        TEXT AccountID FK "TEXT; nullable"
+        TEXT CostCenterID "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT Quantity "DECIMAL(8,2); nullable"
+        TEXT UnitAmount "DECIMAL(7,2); nullable"
+        TEXT BudgetAmount "DECIMAL(11,2); nullable"
+        TEXT BudgetCategory "TEXT; nullable"
+        TEXT DriverType "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    CashReceipt {
+        TEXT CashReceiptID PK "TEXT; not null"
+        TEXT ReceiptNumber "TEXT; nullable"
+        TEXT ReceiptDate "DATE; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT SalesInvoiceID "TEXT; nullable"
+        TEXT Amount "DECIMAL(8,2); nullable"
+        TEXT PaymentMethod "TEXT; nullable"
+        TEXT ReferenceNumber "TEXT; nullable"
+        TEXT DepositDate "DATE; nullable"
+        TEXT RecordedByEmployeeID "TEXT; nullable"
+    }
+
+    CashReceiptApplication {
+        TEXT CashReceiptApplicationID PK "TEXT; not null"
+        TEXT CashReceiptID FK "TEXT; nullable"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT ApplicationDate "DATE; nullable"
+        TEXT AppliedAmount "DECIMAL(7,2); nullable"
+        TEXT AppliedByEmployeeID "TEXT; nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+        TEXT CostCenterName "TEXT; nullable"
+        TEXT ParentCostCenterID "TEXT; nullable"
+        TEXT ManagerID "TEXT; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    Customer {
+        TEXT CustomerID PK "TEXT; not null"
+    }
+
+    DebtAgreement {
+        TEXT DebtAgreementID PK "TEXT; not null"
+        TEXT AgreementNumber "TEXT; nullable"
+        TEXT FixedAssetID "TEXT; nullable"
+        TEXT OriginationDate "DATE; nullable"
+        TEXT PrincipalAmount "DECIMAL(7,1); nullable"
+        TEXT AnnualInterestRate "DECIMAL(4,4); nullable"
+        INTEGER TermMonths "BIGINT; nullable"
+        TEXT PaymentStartDate "DATE; nullable"
+        TEXT ScheduledPaymentAmount "DECIMAL(6,2); nullable"
+        TEXT NotesPayableAccountID "TEXT; nullable"
+        TEXT InterestExpenseAccountID "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    DebtScheduleLine {
+        TEXT DebtScheduleLineID PK "TEXT; not null"
+        TEXT DebtAgreementID FK "TEXT; nullable"
+        INTEGER PaymentSequence "BIGINT; nullable"
+        TEXT PaymentDate "DATE; nullable"
+        TEXT BeginningPrincipal "DECIMAL(8,2); nullable"
+        TEXT PrincipalAmount "DECIMAL(6,2); nullable"
+        TEXT InterestAmount "DECIMAL(6,2); nullable"
+        TEXT PaymentAmount "DECIMAL(6,2); nullable"
+        TEXT EndingPrincipal "DECIMAL(8,2); nullable"
+        TEXT JournalEntryID FK "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    FixedAsset {
+        TEXT FixedAssetID PK "TEXT; not null"
+        TEXT AssetCode "TEXT; nullable"
+        TEXT AssetDescription "TEXT; nullable"
+        TEXT AssetCategory "TEXT; nullable"
+        TEXT BehaviorGroup "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT AssetAccountID "TEXT; nullable"
+        TEXT AccumulatedDepreciationAccountID "TEXT; nullable"
+        TEXT DepreciationDebitAccountID "TEXT; nullable"
+        TEXT CostCenterID "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT InServiceDate "DATE; nullable"
+        INTEGER UsefulLifeMonths "BIGINT; nullable"
+        TEXT OriginalCost "DECIMAL(7,1); nullable"
+        TEXT OpeningAccumulatedDepreciation "DECIMAL(7,1); nullable"
+        TEXT ResidualValue "DECIMAL(1,1); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT DisposalDate "DATE; nullable"
+    }
+
+    FixedAssetEvent {
+        TEXT FixedAssetEventID PK "TEXT; not null"
+        TEXT FixedAssetID FK "TEXT; nullable"
+        TEXT EventType "TEXT; nullable"
+        TEXT EventDate "DATE; nullable"
+        TEXT Amount "DECIMAL(7,1); nullable"
+        TEXT PurchaseRequisitionID "TEXT; nullable"
+        TEXT PurchaseOrderID "TEXT; nullable"
+        TEXT GoodsReceiptID "TEXT; nullable"
+        TEXT PurchaseInvoiceID "TEXT; nullable"
+        TEXT PurchaseInvoiceLineID "TEXT; nullable"
+        TEXT DisbursementID "TEXT; nullable"
+        TEXT DebtAgreementID "TEXT; nullable"
+        TEXT JournalEntryID FK "TEXT; nullable"
+        TEXT FinancingType "TEXT; nullable"
+        TEXT ProceedsAmount "DECIMAL(6,1); nullable"
+        TEXT Description "TEXT; nullable"
+    }
+
+    GLEntry {
+        TEXT GLEntryID PK "TEXT; not null"
+        TEXT PostingDate "DATE; nullable"
+        TEXT AccountID FK "TEXT; nullable"
+        TEXT Debit "DECIMAL(10,2); nullable"
+        TEXT Credit "DECIMAL(10,2); nullable"
+        TEXT VoucherType "TEXT; nullable"
+        TEXT VoucherNumber "TEXT; nullable"
+        TEXT SourceDocumentType "TEXT; nullable"
+        TEXT SourceDocumentID "TEXT; nullable"
+        TEXT SourceLineID "TEXT; nullable"
+        TEXT CostCenterID "TEXT; nullable"
+        TEXT Description "TEXT; nullable"
+        TEXT CreatedByEmployeeID "TEXT; nullable"
+        TEXT CreatedDate "TIMESTAMP; nullable"
+        INTEGER FiscalYear "BIGINT; nullable"
+        INTEGER FiscalPeriod "BIGINT; nullable"
+    }
+
+    JournalEntry {
+        TEXT JournalEntryID PK "TEXT; not null"
+        TEXT EntryNumber "TEXT; nullable"
+        TEXT PostingDate "DATE; nullable"
+        TEXT EntryType "TEXT; nullable"
+        TEXT Description "TEXT; nullable"
+        TEXT TotalAmount "DECIMAL(10,2); nullable"
+        TEXT CreatedByEmployeeID "TEXT; nullable"
+        TEXT CreatedDate "TIMESTAMP; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "TIMESTAMP; nullable"
+        TEXT ReversesJournalEntryID "TEXT; nullable"
+    }
+
+    PayrollRegister {
+        TEXT PayrollRegisterID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    SalesInvoice {
+        TEXT SalesInvoiceID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    SalesOrder {
+        TEXT SalesOrderID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    WorkOrder {
+        TEXT WorkOrderID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    Account |o..o{ Budget : "AccountID; observed 1-to-many"
+    Account |o..o{ BudgetLine : "AccountID; observed 1-to-many"
+    CashReceipt |o..o{ CashReceiptApplication : "CashReceiptID; observed 1-to-many"
+    JournalEntry |o..o{ DebtScheduleLine : "JournalEntryID; observed 1-to-1"
+    DebtAgreement |o..o{ DebtScheduleLine : "DebtAgreementID; observed 1-to-many"
+    JournalEntry |o..o{ FixedAssetEvent : "JournalEntryID; observed 1-to-1"
+    FixedAsset |o..o{ FixedAssetEvent : "FixedAssetID; observed 1-to-many"
+    Account |o..o{ GLEntry : "AccountID; observed 1-to-many"
+    Customer |o..o{ CashReceipt : "CustomerID; observed 1-to-many"
+    SalesInvoice |o..o{ CashReceiptApplication : "SalesInvoiceID; observed 1-to-many"
+    CostCenter |o..o{ Employee : "CostCenterID; observed 1-to-many"
+    CostCenter |o..o{ PayrollRegister : "CostCenterID; observed 1-to-many"
+    CostCenter |o..o{ SalesOrder : "CostCenterID; observed 1-to-many"
+    CostCenter |o..o{ WorkOrder : "CostCenterID; observed 1-to-many"

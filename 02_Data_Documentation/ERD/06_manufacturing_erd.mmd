@@ -1,0 +1,216 @@
+erDiagram
+    direction LR
+    BillOfMaterial {
+        TEXT BOMID PK "TEXT; not null"
+        TEXT ParentItemID "TEXT; nullable"
+        TEXT VersionNumber "TEXT; nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT StandardBatchQuantity "DECIMAL(2,1); nullable"
+    }
+
+    BillOfMaterialLine {
+        TEXT BOMLineID PK "TEXT; not null"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT ComponentItemID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT QuantityPerUnit "DECIMAL(3,2); nullable"
+        TEXT ScrapFactorPct "DECIMAL(4,4); nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+    }
+
+    LaborTimeEntry {
+        TEXT LaborTimeEntryID PK "TEXT; not null"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT WorkOrderID "TEXT; nullable"
+        TEXT WorkOrderOperationID "TEXT; nullable"
+        TEXT TimeClockEntryID "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT LaborType "TEXT; nullable"
+        TEXT RegularHours "DECIMAL(3,2); nullable"
+        TEXT OvertimeHours "DECIMAL(3,2); nullable"
+        TEXT HourlyRateUsed "DECIMAL(4,2); nullable"
+        TEXT ExtendedLaborCost "DECIMAL(5,2); nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    MaterialIssue {
+        TEXT MaterialIssueID PK "TEXT; not null"
+        TEXT IssueNumber "TEXT; nullable"
+        TEXT WorkOrderID FK "TEXT; nullable"
+        TEXT IssueDate "DATE; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT IssuedByEmployeeID "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    MaterialIssueLine {
+        TEXT MaterialIssueLineID PK "TEXT; not null"
+        TEXT MaterialIssueID FK "TEXT; nullable"
+        TEXT BOMLineID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT QuantityIssued "DECIMAL(5,2); nullable"
+        TEXT ExtendedStandardCost "DECIMAL(6,2); nullable"
+    }
+
+    ProductionCompletion {
+        TEXT ProductionCompletionID PK "TEXT; not null"
+        TEXT CompletionNumber "TEXT; nullable"
+        TEXT WorkOrderID FK "TEXT; nullable"
+        TEXT CompletionDate "DATE; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT ReceivedByEmployeeID "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    ProductionCompletionLine {
+        TEXT ProductionCompletionLineID PK "TEXT; not null"
+        TEXT ProductionCompletionID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT QuantityCompleted "DECIMAL(4,2); nullable"
+        TEXT ExtendedStandardMaterialCost "DECIMAL(7,2); nullable"
+        TEXT ExtendedStandardDirectLaborCost "DECIMAL(6,2); nullable"
+        TEXT ExtendedStandardVariableOverheadCost "DECIMAL(5,2); nullable"
+        TEXT ExtendedStandardFixedOverheadCost "DECIMAL(5,2); nullable"
+        TEXT ExtendedStandardConversionCost "DECIMAL(6,2); nullable"
+        TEXT ExtendedStandardTotalCost "DECIMAL(7,2); nullable"
+    }
+
+    RoughCutCapacityPlan {
+        TEXT RoughCutCapacityPlanID PK "TEXT; not null"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    Routing {
+        TEXT RoutingID PK "TEXT; not null"
+        TEXT ParentItemID "TEXT; nullable"
+        TEXT VersionNumber "TEXT; nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    RoutingOperation {
+        TEXT RoutingOperationID PK "TEXT; not null"
+        TEXT RoutingID FK "TEXT; nullable"
+        INTEGER OperationSequence "BIGINT; nullable"
+        TEXT OperationCode "TEXT; nullable"
+        TEXT OperationName "TEXT; nullable"
+        TEXT WorkCenterID FK "TEXT; nullable"
+        TEXT StandardSetupHours "DECIMAL(2,2); nullable"
+        TEXT StandardRunHoursPerUnit "DECIMAL(2,2); nullable"
+        INTEGER StandardQueueDays "BIGINT; nullable"
+    }
+
+    WorkCenter {
+        TEXT WorkCenterID PK "TEXT; not null"
+        TEXT WorkCenterCode "TEXT; nullable"
+        TEXT WorkCenterName "TEXT; nullable"
+        TEXT Department "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT ManagerEmployeeID "TEXT; nullable"
+        TEXT NominalDailyCapacityHours "DECIMAL(5,2); nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    WorkCenterCalendar {
+        TEXT WorkCenterCalendarID PK "TEXT; not null"
+        TEXT WorkCenterID FK "TEXT; nullable"
+        TEXT CalendarDate "DATE; nullable"
+        INTEGER IsWorkingDay "BIGINT; nullable"
+        TEXT AvailableHours "DECIMAL(5,2); nullable"
+        TEXT ExceptionReason "TEXT; nullable"
+    }
+
+    WorkOrder {
+        TEXT WorkOrderID PK "TEXT; not null"
+        TEXT WorkOrderNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT PlannedQuantity "DECIMAL(4,2); nullable"
+        TEXT ReleasedDate "DATE; nullable"
+        TEXT DueDate "DATE; nullable"
+        TEXT CompletedDate "DATE; nullable"
+        TEXT ClosedDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+        TEXT ReleasedByEmployeeID "TEXT; nullable"
+        TEXT ClosedByEmployeeID "TEXT; nullable"
+        TEXT SupplyPlanRecommendationID "TEXT; nullable"
+    }
+
+    WorkOrderClose {
+        TEXT WorkOrderCloseID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+        TEXT CloseDate "DATE; nullable"
+        TEXT MaterialVarianceAmount "DECIMAL(5,2); nullable"
+        TEXT DirectLaborVarianceAmount "DECIMAL(6,2); nullable"
+        TEXT OverheadVarianceAmount "DECIMAL(6,2); nullable"
+        TEXT ConversionVarianceAmount "DECIMAL(6,2); nullable"
+        TEXT TotalVarianceAmount "DECIMAL(6,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ClosedByEmployeeID "TEXT; nullable"
+    }
+
+    WorkOrderOperation {
+        TEXT WorkOrderOperationID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+        TEXT RoutingOperationID "TEXT; nullable"
+        INTEGER OperationSequence "BIGINT; nullable"
+        TEXT WorkCenterID FK "TEXT; nullable"
+        TEXT PlannedQuantity "DECIMAL(4,2); nullable"
+        TEXT PlannedLoadHours "DECIMAL(4,2); nullable"
+        TEXT PlannedStartDate "DATE; nullable"
+        TEXT PlannedEndDate "DATE; nullable"
+        TEXT ActualStartDate "DATE; nullable"
+        TEXT ActualEndDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    WorkOrderOperationSchedule {
+        TEXT WorkOrderOperationScheduleID PK "TEXT; not null"
+        TEXT WorkOrderOperationID FK "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT ScheduleDate "DATE; nullable"
+        TEXT ScheduledHours "DECIMAL(5,2); nullable"
+    }
+
+    BillOfMaterial |o..o{ BillOfMaterialLine : "BOMID; observed 1-to-many"
+    WorkOrder |o..o{ MaterialIssue : "WorkOrderID; observed 1-to-many"
+    MaterialIssue |o..o{ MaterialIssueLine : "MaterialIssueID; observed 1-to-many"
+    WorkOrder |o..o{ ProductionCompletion : "WorkOrderID; observed 1-to-many"
+    ProductionCompletion |o..o{ ProductionCompletionLine : "ProductionCompletionID; observed 1-to-1"
+    WorkCenter |o..o{ RoutingOperation : "WorkCenterID; observed 1-to-many"
+    Routing |o..o{ RoutingOperation : "RoutingID; observed 1-to-many"
+    WorkCenter |o..o{ WorkCenterCalendar : "WorkCenterID; observed 1-to-many"
+    Routing |o..o{ WorkOrder : "RoutingID; observed 1-to-many"
+    BillOfMaterial |o..o{ WorkOrder : "BOMID; observed 1-to-many"
+    WorkOrder |o..o{ WorkOrderClose : "WorkOrderID; observed 1-to-1"
+    WorkCenter |o..o{ WorkOrderOperation : "WorkCenterID; observed 1-to-many"
+    WorkOrder |o..o{ WorkOrderOperation : "WorkOrderID; observed 1-to-many"
+    WorkOrderOperation |o..o{ WorkOrderOperationSchedule : "WorkOrderOperationID; observed 1-to-many"
+    Employee |o..o{ LaborTimeEntry : "EmployeeID; observed 1-to-many"
+    Item |o..o{ MaterialIssueLine : "ItemID; observed 1-to-many"
+    Item |o..o{ ProductionCompletionLine : "ItemID; observed 1-to-many"
+    WorkCenter |o..o{ RoughCutCapacityPlan : "WorkCenterID; observed 1-to-many"
+    CostCenter |o..o{ WorkOrder : "CostCenterID; observed 1-to-many"
+    Item |o..o{ WorkOrder : "ItemID; observed 1-to-many"

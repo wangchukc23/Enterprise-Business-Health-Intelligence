@@ -1,0 +1,225 @@
+erDiagram
+    direction LR
+    DemandForecast {
+        TEXT DemandForecastID PK "TEXT; not null"
+        TEXT ForecastWeekStartDate "DATE; nullable"
+        TEXT ForecastWeekEndDate "DATE; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+        TEXT BaselineForecastQuantity "DECIMAL(4,2); nullable"
+        TEXT ForecastQuantity "DECIMAL(4,2); nullable"
+        TEXT ForecastMethod "TEXT; nullable"
+        TEXT ForecastVersion "TEXT; nullable"
+        TEXT PlannerEmployeeID "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        INTEGER IsCurrent "BIGINT; nullable"
+    }
+
+    GoodsReceiptLine {
+        TEXT GoodsReceiptLineID PK "TEXT; not null"
+        TEXT GoodsReceiptID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    InventoryPolicy {
+        TEXT InventoryPolicyID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+        TEXT PlanningGroup "TEXT; nullable"
+        TEXT PolicyType "TEXT; nullable"
+        TEXT SafetyStockQuantity "DECIMAL(4,1); nullable"
+        TEXT ReorderPointQuantity "DECIMAL(5,2); nullable"
+        TEXT ReorderQuantity "DECIMAL(5,2); nullable"
+        INTEGER TargetDaysSupply "BIGINT; nullable"
+        INTEGER PlanningLeadTimeDays "BIGINT; nullable"
+        TEXT PlannerEmployeeID "TEXT; nullable"
+        TEXT BuyerEmployeeID "TEXT; nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "DATE; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+        TEXT ItemCode "TEXT; nullable"
+        TEXT ItemName "TEXT; nullable"
+        TEXT ItemGroup "TEXT; nullable"
+        TEXT ItemType "TEXT; nullable"
+        TEXT StandardCost "DECIMAL(7,2); nullable"
+        TEXT ListPrice "DECIMAL(6,2); nullable"
+        TEXT UnitOfMeasure "TEXT; nullable"
+        TEXT SupplyMode "TEXT; nullable"
+        INTEGER ProductionLeadTimeDays "BIGINT; nullable"
+        TEXT StandardLaborHoursPerUnit "DECIMAL(3,2); nullable"
+        TEXT StandardDirectLaborCost "DECIMAL(4,2); nullable"
+        TEXT StandardVariableOverheadCost "DECIMAL(4,2); nullable"
+        TEXT StandardFixedOverheadCost "DECIMAL(4,2); nullable"
+        TEXT StandardConversionCost "DECIMAL(5,2); nullable"
+        TEXT RoutingID "TEXT; nullable"
+        TEXT InventoryAccountID "TEXT; nullable"
+        TEXT RevenueAccountID "TEXT; nullable"
+        TEXT COGSAccountID "TEXT; nullable"
+        TEXT PurchaseVarianceAccountID "TEXT; nullable"
+        TEXT TaxCategory "TEXT; nullable"
+        TEXT CollectionName "TEXT; nullable"
+        TEXT StyleFamily "TEXT; nullable"
+        TEXT PrimaryMaterial "TEXT; nullable"
+        TEXT Finish "TEXT; nullable"
+        TEXT Color "TEXT; nullable"
+        TEXT SizeDescriptor "TEXT; nullable"
+        TEXT LifecycleStatus "TEXT; nullable"
+        TEXT LaunchDate "DATE; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    MaterialIssueLine {
+        TEXT MaterialIssueLineID PK "TEXT; not null"
+        TEXT MaterialIssueID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    MaterialRequirementPlan {
+        TEXT MaterialRequirementPlanID PK "TEXT; not null"
+        TEXT BucketWeekStartDate "DATE; nullable"
+        TEXT BucketWeekEndDate "DATE; nullable"
+        TEXT ParentItemID "TEXT; nullable"
+        TEXT ComponentItemID "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+        TEXT SupplyPlanRecommendationID "TEXT; nullable"
+        TEXT GrossRequirementQuantity "DECIMAL(5,2); nullable"
+        TEXT ScheduledSupplyQuantity "DECIMAL(6,2); nullable"
+        TEXT ProjectedAvailableQuantity "DECIMAL(8,2); nullable"
+        TEXT NetRequirementQuantity "DECIMAL(5,2); nullable"
+        TEXT RecommendedOrderQuantity "DECIMAL(5,2); nullable"
+    }
+
+    PriceListLine {
+        TEXT PriceListLineID PK "TEXT; not null"
+        TEXT PriceListID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    ProductionCompletionLine {
+        TEXT ProductionCompletionLineID PK "TEXT; not null"
+        TEXT ProductionCompletionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseInvoiceLine {
+        TEXT PILineID PK "TEXT; not null"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseOrderLine {
+        TEXT POLineID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT RequisitionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    RoughCutCapacityPlan {
+        TEXT RoughCutCapacityPlanID PK "TEXT; not null"
+        TEXT BucketWeekStartDate "DATE; nullable"
+        TEXT BucketWeekEndDate "DATE; nullable"
+        TEXT WorkCenterID FK "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT SupplyPlanRecommendationID "TEXT; nullable"
+        TEXT PlannedLoadHours "DECIMAL(4,2); nullable"
+        TEXT AvailableHours "DECIMAL(6,2); nullable"
+        TEXT UtilizationPct "DECIMAL(5,4); nullable"
+        TEXT CapacityStatus "TEXT; nullable"
+    }
+
+    SalesInvoiceLine {
+        TEXT SalesInvoiceLineID PK "TEXT; not null"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesOrderLine {
+        TEXT SalesOrderLineID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesReturnLine {
+        TEXT SalesReturnLineID PK "TEXT; not null"
+        TEXT SalesReturnID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    ShipmentLine {
+        TEXT ShipmentLineID PK "TEXT; not null"
+        TEXT ShipmentID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SupplyPlanRecommendation {
+        TEXT SupplyPlanRecommendationID PK "TEXT; not null"
+        TEXT RecommendationDate "DATE; nullable"
+        TEXT BucketWeekStartDate "DATE; nullable"
+        TEXT BucketWeekEndDate "DATE; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+        TEXT RecommendationType "TEXT; nullable"
+        TEXT PriorityCode "TEXT; nullable"
+        TEXT SupplyMode "TEXT; nullable"
+        TEXT GrossRequirementQuantity "DECIMAL(5,2); nullable"
+        TEXT ProjectedAvailableQuantity "DECIMAL(5,2); nullable"
+        TEXT NetRequirementQuantity "DECIMAL(5,2); nullable"
+        TEXT RecommendedOrderQuantity "DECIMAL(5,2); nullable"
+        TEXT NeedByDate "DATE; nullable"
+        TEXT ReleaseByDate "DATE; nullable"
+        TEXT RecommendationStatus "TEXT; nullable"
+        TEXT DriverType "TEXT; nullable"
+        TEXT PlannerEmployeeID "TEXT; nullable"
+        TEXT ConvertedDocumentType "TEXT; nullable"
+        TEXT ConvertedDocumentID "TEXT; nullable"
+    }
+
+    Warehouse {
+        TEXT WarehouseID PK "TEXT; not null"
+        TEXT WarehouseName "TEXT; nullable"
+        TEXT Address "TEXT; nullable"
+        TEXT City "TEXT; nullable"
+        TEXT State "TEXT; nullable"
+        TEXT ManagerID "TEXT; nullable"
+    }
+
+    WorkCenter {
+        TEXT WorkCenterID PK "TEXT; not null"
+    }
+
+    WorkOrder {
+        TEXT WorkOrderID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    Warehouse |o..o{ DemandForecast : "WarehouseID; observed 1-to-many"
+    Item |o..o{ DemandForecast : "ItemID; observed 1-to-many"
+    Warehouse |o..o{ InventoryPolicy : "WarehouseID; observed 1-to-many"
+    Item |o..o{ InventoryPolicy : "ItemID; observed 1-to-many"
+    Warehouse |o..o{ MaterialRequirementPlan : "WarehouseID; observed 1-to-many"
+    Warehouse |o..o{ SupplyPlanRecommendation : "WarehouseID; observed 1-to-many"
+    Item |o..o{ SupplyPlanRecommendation : "ItemID; observed 1-to-many"
+    Item |o..o{ GoodsReceiptLine : "ItemID; observed 1-to-many"
+    Item |o..o{ MaterialIssueLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PriceListLine : "ItemID; observed 1-to-many"
+    Item |o..o{ ProductionCompletionLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseInvoiceLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseOrderLine : "ItemID; observed 1-to-many"
+    WorkCenter |o..o{ RoughCutCapacityPlan : "WorkCenterID; observed 1-to-many"
+    Item |o..o{ SalesInvoiceLine : "ItemID; observed 1-to-many"
+    Item |o..o{ SalesOrderLine : "ItemID; observed 1-to-many"
+    Item |o..o{ SalesReturnLine : "ItemID; observed 1-to-many"
+    Item |o..o{ ShipmentLine : "ItemID; observed 1-to-many"
+    Item |o..o{ WorkOrder : "ItemID; observed 1-to-many"

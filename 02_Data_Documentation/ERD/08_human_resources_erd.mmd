@@ -1,0 +1,250 @@
+erDiagram
+    direction LR
+    AttendanceException {
+        TEXT AttendanceExceptionID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT ShiftDefinitionID "TEXT; nullable"
+        TEXT EmployeeShiftRosterID "TEXT; nullable"
+        TEXT TimeClockEntryID "TEXT; nullable"
+        TEXT ExceptionType "TEXT; nullable"
+        TEXT Severity "TEXT; nullable"
+        TEXT MinutesVariance "DECIMAL(4,1); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ReviewedByEmployeeID "TEXT; nullable"
+        TEXT ReviewedDate "TEXT; nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT EmployeeName "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+        TEXT JobTitle "TEXT; nullable"
+        TEXT Email "TEXT; nullable"
+        TEXT Address "TEXT; nullable"
+        TEXT City "TEXT; nullable"
+        TEXT State "TEXT; nullable"
+        TEXT HireDate "DATE; nullable"
+        TEXT ManagerID "TEXT; nullable"
+        TEXT EmployeeNumber "TEXT; nullable"
+        TEXT EmploymentStatus "TEXT; nullable"
+        TEXT TerminationDate "DATE; nullable"
+        TEXT TerminationReason "TEXT; nullable"
+        TEXT JobFamily "TEXT; nullable"
+        TEXT JobLevel "TEXT; nullable"
+        TEXT WorkLocation "TEXT; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+        TEXT AuthorizationLevel "TEXT; nullable"
+        TEXT PayClass "TEXT; nullable"
+        TEXT BaseHourlyRate "DECIMAL(4,2); nullable"
+        TEXT BaseAnnualSalary "DECIMAL(8,2); nullable"
+        TEXT StandardHoursPerWeek "DECIMAL(3,1); nullable"
+        INTEGER OvertimeEligible "BIGINT; nullable"
+        TEXT MaxApprovalAmount "DECIMAL(7,1); nullable"
+    }
+
+    EmployeeAbsence {
+        TEXT EmployeeAbsenceID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT AbsenceDate "DATE; nullable"
+        TEXT EmployeeShiftRosterID "TEXT; nullable"
+        TEXT AbsenceType "TEXT; nullable"
+        TEXT HoursAbsent "DECIMAL(3,2); nullable"
+        TEXT IsPaid "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    EmployeeShiftAssignment {
+        TEXT EmployeeShiftAssignmentID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT ShiftDefinitionID "TEXT; nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "DATE; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        INTEGER IsPrimary "BIGINT; nullable"
+    }
+
+    EmployeeShiftRoster {
+        TEXT EmployeeShiftRosterID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT RosterDate "DATE; nullable"
+        TEXT ShiftDefinitionID FK "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT ScheduledStartTime "TEXT; nullable"
+        TEXT ScheduledEndTime "TEXT; nullable"
+        TEXT ScheduledHours "DECIMAL(3,2); nullable"
+        TEXT RosterStatus "TEXT; nullable"
+        TEXT CreatedByEmployeeID "TEXT; nullable"
+        TEXT CreatedDate "DATE; nullable"
+    }
+
+    LaborTimeEntry {
+        TEXT LaborTimeEntryID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    OvertimeApproval {
+        TEXT OvertimeApprovalID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT EmployeeShiftRosterID "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT WorkOrderID "TEXT; nullable"
+        TEXT WorkOrderOperationID "TEXT; nullable"
+        TEXT RequestedHours "DECIMAL(3,2); nullable"
+        TEXT ApprovedHours "DECIMAL(3,2); nullable"
+        TEXT ReasonCode "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    PayrollLiabilityRemittance {
+        TEXT PayrollLiabilityRemittanceID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+        TEXT LiabilityType "TEXT; nullable"
+        TEXT RemittanceDate "DATE; nullable"
+        TEXT Amount "DECIMAL(7,2); nullable"
+        TEXT AgencyOrVendor "TEXT; nullable"
+        TEXT ReferenceNumber "TEXT; nullable"
+        TEXT ClearedDate "DATE; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+    }
+
+    PayrollPayment {
+        TEXT PayrollPaymentID PK "TEXT; not null"
+        TEXT PayrollRegisterID FK "TEXT; nullable"
+        TEXT PaymentDate "DATE; nullable"
+        TEXT PaymentMethod "TEXT; nullable"
+        TEXT ReferenceNumber "TEXT; nullable"
+        TEXT ClearedDate "DATE; nullable"
+        TEXT RecordedByEmployeeID "TEXT; nullable"
+    }
+
+    PayrollPeriod {
+        TEXT PayrollPeriodID PK "TEXT; not null"
+        TEXT PeriodNumber "TEXT; nullable"
+        TEXT PeriodStartDate "DATE; nullable"
+        TEXT PeriodEndDate "DATE; nullable"
+        TEXT PayDate "DATE; nullable"
+        INTEGER FiscalYear "BIGINT; nullable"
+        INTEGER FiscalPeriod "BIGINT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    PayrollRegister {
+        TEXT PayrollRegisterID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+        TEXT GrossPay "DECIMAL(6,2); nullable"
+        TEXT EmployeeWithholdings "DECIMAL(6,2); nullable"
+        TEXT EmployerPayrollTax "DECIMAL(5,2); nullable"
+        TEXT EmployerBenefits "DECIMAL(5,2); nullable"
+        TEXT NetPay "DECIMAL(6,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    PayrollRegisterLine {
+        TEXT PayrollRegisterLineID PK "TEXT; not null"
+        TEXT PayrollRegisterID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT LineType "TEXT; nullable"
+        TEXT Hours "DECIMAL(3,2); nullable"
+        TEXT Rate "DECIMAL(4,2); nullable"
+        TEXT Amount "DECIMAL(6,2); nullable"
+        TEXT WorkOrderID "TEXT; nullable"
+        TEXT LaborTimeEntryID "TEXT; nullable"
+    }
+
+    ServiceEngagementAssignment {
+        TEXT ServiceEngagementAssignmentID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ServiceTimeEntry {
+        TEXT ServiceTimeEntryID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ShiftDefinition {
+        TEXT ShiftDefinitionID PK "TEXT; not null"
+        TEXT ShiftCode "TEXT; nullable"
+        TEXT ShiftName "TEXT; nullable"
+        TEXT Department "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT StartTime "TEXT; nullable"
+        TEXT EndTime "TEXT; nullable"
+        INTEGER StandardBreakMinutes "BIGINT; nullable"
+        TEXT ShiftType "TEXT; nullable"
+        INTEGER IsOvernight "BIGINT; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    TimeClockEntry {
+        TEXT TimeClockEntryID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT ShiftDefinitionID FK "TEXT; nullable"
+        TEXT EmployeeShiftRosterID "TEXT; nullable"
+        TEXT OvertimeApprovalID "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT WorkOrderID "TEXT; nullable"
+        TEXT WorkOrderOperationID "TEXT; nullable"
+        TEXT ClockInTime "TEXT; nullable"
+        TEXT ClockOutTime "TEXT; nullable"
+        INTEGER BreakMinutes "BIGINT; nullable"
+        TEXT RegularHours "DECIMAL(3,2); nullable"
+        TEXT OvertimeHours "DECIMAL(3,2); nullable"
+        TEXT ClockStatus "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    TimeClockPunch {
+        TEXT TimeClockPunchID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT PayrollPeriodID "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT EmployeeShiftRosterID "TEXT; nullable"
+        TEXT TimeClockEntryID "TEXT; nullable"
+        TEXT WorkCenterID "TEXT; nullable"
+        TEXT PunchTimestamp "TIMESTAMP; nullable"
+        TEXT PunchType "TEXT; nullable"
+        TEXT PunchSource "TEXT; nullable"
+        TEXT SequenceNumber "TEXT; nullable"
+    }
+
+    Employee |o..o{ AttendanceException : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ EmployeeAbsence : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ EmployeeShiftAssignment : "EmployeeID; observed 1-to-1"
+    ShiftDefinition |o..o{ EmployeeShiftRoster : "ShiftDefinitionID; observed 1-to-many"
+    Employee |o..o{ EmployeeShiftRoster : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ OvertimeApproval : "EmployeeID; observed 1-to-many"
+    PayrollPeriod |o..o{ PayrollLiabilityRemittance : "PayrollPeriodID; observed 1-to-many"
+    PayrollRegister |o..o{ PayrollPayment : "PayrollRegisterID; observed 1-to-1"
+    Employee |o..o{ PayrollRegister : "EmployeeID; observed 1-to-many"
+    PayrollPeriod |o..o{ PayrollRegister : "PayrollPeriodID; observed 1-to-many"
+    PayrollRegister |o..o{ PayrollRegisterLine : "PayrollRegisterID; observed 1-to-many"
+    ShiftDefinition |o..o{ TimeClockEntry : "ShiftDefinitionID; observed 1-to-many"
+    Employee |o..o{ TimeClockEntry : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ TimeClockPunch : "EmployeeID; observed 1-to-many"
+    CostCenter |o..o{ Employee : "CostCenterID; observed 1-to-many"
+    Employee |o..o{ LaborTimeEntry : "EmployeeID; observed 1-to-many"
+    CostCenter |o..o{ PayrollRegister : "CostCenterID; observed 1-to-many"
+    Employee |o..o{ ServiceEngagementAssignment : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ ServiceTimeEntry : "EmployeeID; observed 1-to-many"

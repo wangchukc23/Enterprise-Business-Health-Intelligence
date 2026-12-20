@@ -1,0 +1,169 @@
+erDiagram
+    direction LR
+    CashReceipt {
+        TEXT CashReceiptID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    CashReceiptApplication {
+        TEXT CashReceiptApplicationID PK "TEXT; not null"
+        TEXT CashReceiptID FK "TEXT; nullable"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+    }
+
+    Customer {
+        TEXT CustomerID PK "TEXT; not null"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    GoodsReceiptLine {
+        TEXT GoodsReceiptLineID PK "TEXT; not null"
+        TEXT GoodsReceiptID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+    }
+
+    LaborTimeEntry {
+        TEXT LaborTimeEntryID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    MaterialIssueLine {
+        TEXT MaterialIssueLineID PK "TEXT; not null"
+        TEXT MaterialIssueID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PayrollRegister {
+        TEXT PayrollRegisterID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    PriceListLine {
+        TEXT PriceListLineID PK "TEXT; not null"
+        TEXT PriceListID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    ProductionCompletionLine {
+        TEXT ProductionCompletionLineID PK "TEXT; not null"
+        TEXT ProductionCompletionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseInvoiceLine {
+        TEXT PILineID PK "TEXT; not null"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseOrderLine {
+        TEXT POLineID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT RequisitionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    RoughCutCapacityPlan {
+        TEXT RoughCutCapacityPlanID PK "TEXT; not null"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    SalesInvoice {
+        TEXT SalesInvoiceID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    SalesInvoiceLine {
+        TEXT SalesInvoiceLineID PK "TEXT; not null"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesOrder {
+        TEXT SalesOrderID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    SalesOrderLine {
+        TEXT SalesOrderLineID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesReturnLine {
+        TEXT SalesReturnLineID PK "TEXT; not null"
+        TEXT SalesReturnID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    ServiceEngagementAssignment {
+        TEXT ServiceEngagementAssignmentID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ServiceTimeEntry {
+        TEXT ServiceTimeEntryID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ShipmentLine {
+        TEXT ShipmentLineID PK "TEXT; not null"
+        TEXT ShipmentID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    WorkCenter {
+        TEXT WorkCenterID PK "TEXT; not null"
+    }
+
+    WorkOrder {
+        TEXT WorkOrderID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    Customer |o..o{ CashReceipt : "CustomerID; observed 1-to-many"
+    SalesInvoice |o..o{ CashReceiptApplication : "SalesInvoiceID; observed 1-to-many"
+    CostCenter |o..o{ Employee : "CostCenterID; observed 1-to-many"
+    Item |o..o{ GoodsReceiptLine : "ItemID; observed 1-to-many"
+    Employee |o..o{ LaborTimeEntry : "EmployeeID; observed 1-to-many"
+    Item |o..o{ MaterialIssueLine : "ItemID; observed 1-to-many"
+    CostCenter |o..o{ PayrollRegister : "CostCenterID; observed 1-to-many"
+    Item |o..o{ PriceListLine : "ItemID; observed 1-to-many"
+    Item |o..o{ ProductionCompletionLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseInvoiceLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseOrderLine : "ItemID; observed 1-to-many"
+    WorkCenter |o..o{ RoughCutCapacityPlan : "WorkCenterID; observed 1-to-many"
+    Item |o..o{ SalesInvoiceLine : "ItemID; observed 1-to-many"
+    CostCenter |o..o{ SalesOrder : "CostCenterID; observed 1-to-many"
+    Item |o..o{ SalesOrderLine : "ItemID; observed 1-to-many"
+    Item |o..o{ SalesReturnLine : "ItemID; observed 1-to-many"
+    Employee |o..o{ ServiceEngagementAssignment : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ ServiceTimeEntry : "EmployeeID; observed 1-to-many"
+    Item |o..o{ ShipmentLine : "ItemID; observed 1-to-many"
+    CostCenter |o..o{ WorkOrder : "CostCenterID; observed 1-to-many"
+    Item |o..o{ WorkOrder : "ItemID; observed 1-to-many"

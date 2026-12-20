@@ -1,0 +1,143 @@
+erDiagram
+    direction LR
+    DisbursementPayment {
+        TEXT DisbursementID PK "TEXT; not null"
+        TEXT PaymentNumber "TEXT; nullable"
+        TEXT PaymentDate "DATE; nullable"
+        TEXT SupplierID FK "TEXT; nullable"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+        TEXT Amount "DECIMAL(8,2); nullable"
+        TEXT PaymentMethod "TEXT; nullable"
+        TEXT CheckNumber "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ClearedDate "DATE; nullable"
+    }
+
+    GoodsReceipt {
+        TEXT GoodsReceiptID PK "TEXT; not null"
+        TEXT ReceiptNumber "TEXT; nullable"
+        TEXT ReceiptDate "DATE; nullable"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT ReceivedByEmployeeID "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    GoodsReceiptLine {
+        TEXT GoodsReceiptLineID PK "TEXT; not null"
+        TEXT GoodsReceiptID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT QuantityReceived "DECIMAL(5,2); nullable"
+        TEXT ExtendedStandardCost "DECIMAL(8,2); nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+    }
+
+    PurchaseInvoice {
+        TEXT PurchaseInvoiceID PK "TEXT; not null"
+        TEXT InvoiceNumber "TEXT; nullable"
+        TEXT InvoiceDate "DATE; nullable"
+        TEXT ReceivedDate "DATE; nullable"
+        TEXT DueDate "DATE; nullable"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT SupplierID FK "TEXT; nullable"
+        TEXT SubTotal "DECIMAL(8,2); nullable"
+        TEXT TaxAmount "DECIMAL(5,2); nullable"
+        TEXT GrandTotal "DECIMAL(8,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    PurchaseInvoiceLine {
+        TEXT PILineID PK "TEXT; not null"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT GoodsReceiptLineID "TEXT; nullable"
+        TEXT AccrualJournalEntryID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT Quantity "DECIMAL(5,2); nullable"
+        TEXT UnitCost "DECIMAL(8,2); nullable"
+        TEXT LineTotal "DECIMAL(8,2); nullable"
+    }
+
+    PurchaseOrder {
+        TEXT PurchaseOrderID PK "TEXT; not null"
+        TEXT PONumber "TEXT; nullable"
+        TEXT OrderDate "DATE; nullable"
+        TEXT SupplierID FK "TEXT; nullable"
+        TEXT RequisitionID "TEXT; nullable"
+        TEXT ExpectedDeliveryDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT CreatedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT OrderTotal "DECIMAL(8,2); nullable"
+    }
+
+    PurchaseOrderLine {
+        TEXT POLineID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT RequisitionID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT Quantity "DECIMAL(5,2); nullable"
+        TEXT UnitCost "DECIMAL(8,2); nullable"
+        TEXT LineTotal "DECIMAL(8,2); nullable"
+    }
+
+    PurchaseRequisition {
+        TEXT RequisitionID PK "TEXT; not null"
+        TEXT RequisitionNumber "TEXT; nullable"
+        TEXT RequestDate "DATE; nullable"
+        TEXT RequestedByEmployeeID "TEXT; nullable"
+        TEXT CostCenterID "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT Quantity "DECIMAL(5,2); nullable"
+        TEXT EstimatedUnitCost "DECIMAL(8,2); nullable"
+        TEXT Justification "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT SupplyPlanRecommendationID "TEXT; nullable"
+    }
+
+    Supplier {
+        TEXT SupplierID PK "TEXT; not null"
+        TEXT SupplierName "TEXT; nullable"
+        TEXT ContactName "TEXT; nullable"
+        TEXT Address "TEXT; nullable"
+        TEXT City "TEXT; nullable"
+        TEXT State "TEXT; nullable"
+        TEXT PostalCode "TEXT; nullable"
+        TEXT Country "TEXT; nullable"
+        TEXT Phone "TEXT; nullable"
+        TEXT Email "TEXT; nullable"
+        TEXT PaymentTerms "TEXT; nullable"
+        INTEGER IsApproved "BIGINT; nullable"
+        TEXT TaxID "TEXT; nullable"
+        TEXT BankAccount "TEXT; nullable"
+        TEXT SupplierCategory "TEXT; nullable"
+        TEXT SupplierRiskRating "TEXT; nullable"
+        TEXT DefaultCurrency "TEXT; nullable"
+    }
+
+    PurchaseInvoice |o..o{ DisbursementPayment : "PurchaseInvoiceID; observed 1-to-many"
+    Supplier |o..o{ DisbursementPayment : "SupplierID; observed 1-to-many"
+    PurchaseOrder |o..o{ GoodsReceipt : "PurchaseOrderID; observed 1-to-many"
+    PurchaseOrderLine |o..o{ GoodsReceiptLine : "POLineID; observed 1-to-many"
+    GoodsReceipt |o..o{ GoodsReceiptLine : "GoodsReceiptID; observed 1-to-many"
+    Supplier |o..o{ PurchaseInvoice : "SupplierID; observed 1-to-many"
+    PurchaseOrder |o..o{ PurchaseInvoice : "PurchaseOrderID; observed 1-to-many"
+    PurchaseOrderLine |o..o{ PurchaseInvoiceLine : "POLineID; observed 1-to-many"
+    PurchaseInvoice |o..o{ PurchaseInvoiceLine : "PurchaseInvoiceID; observed 1-to-many"
+    Supplier |o..o{ PurchaseOrder : "SupplierID; observed 1-to-many"
+    PurchaseRequisition |o..o{ PurchaseOrderLine : "RequisitionID; observed 1-to-1"
+    PurchaseOrder |o..o{ PurchaseOrderLine : "PurchaseOrderID; observed 1-to-many"
+    Item |o..o{ GoodsReceiptLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseInvoiceLine : "ItemID; observed 1-to-many"
+    Item |o..o{ PurchaseOrderLine : "ItemID; observed 1-to-many"

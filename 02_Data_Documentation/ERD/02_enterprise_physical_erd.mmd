@@ -1,0 +1,526 @@
+erDiagram
+    direction LR
+    Account {
+        TEXT AccountID PK "TEXT; not null"
+    }
+
+    AttendanceException {
+        TEXT AttendanceExceptionID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    BillOfMaterial {
+        TEXT BOMID PK "TEXT; not null"
+    }
+
+    BillOfMaterialLine {
+        TEXT BOMLineID PK "TEXT; not null"
+        TEXT BOMID FK "TEXT; nullable"
+    }
+
+    Budget {
+        TEXT BudgetID PK "TEXT; not null"
+        TEXT AccountID FK "TEXT; nullable"
+    }
+
+    BudgetLine {
+        TEXT BudgetLineID PK "TEXT; not null"
+        TEXT AccountID FK "TEXT; nullable"
+    }
+
+    CashReceipt {
+        TEXT CashReceiptID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    CashReceiptApplication {
+        TEXT CashReceiptApplicationID PK "TEXT; not null"
+        TEXT CashReceiptID FK "TEXT; nullable"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+    }
+
+    CreditMemo {
+        TEXT CreditMemoID PK "TEXT; not null"
+    }
+
+    CreditMemoLine {
+        TEXT CreditMemoLineID PK "TEXT; not null"
+        TEXT CreditMemoID FK "TEXT; nullable"
+    }
+
+    Customer {
+        TEXT CustomerID PK "TEXT; not null"
+    }
+
+    CustomerRefund {
+        TEXT CustomerRefundID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT CreditMemoID FK "TEXT; nullable"
+    }
+
+    DebtAgreement {
+        TEXT DebtAgreementID PK "TEXT; not null"
+    }
+
+    DebtScheduleLine {
+        TEXT DebtScheduleLineID PK "TEXT; not null"
+        TEXT DebtAgreementID FK "TEXT; nullable"
+        TEXT JournalEntryID FK "TEXT; nullable"
+    }
+
+    DemandForecast {
+        TEXT DemandForecastID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+    }
+
+    DisbursementPayment {
+        TEXT DisbursementID PK "TEXT; not null"
+        TEXT SupplierID FK "TEXT; nullable"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    EmployeeAbsence {
+        TEXT EmployeeAbsenceID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    EmployeeShiftAssignment {
+        TEXT EmployeeShiftAssignmentID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    EmployeeShiftRoster {
+        TEXT EmployeeShiftRosterID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT ShiftDefinitionID FK "TEXT; nullable"
+    }
+
+    FixedAsset {
+        TEXT FixedAssetID PK "TEXT; not null"
+    }
+
+    FixedAssetEvent {
+        TEXT FixedAssetEventID PK "TEXT; not null"
+        TEXT FixedAssetID FK "TEXT; nullable"
+        TEXT JournalEntryID FK "TEXT; nullable"
+    }
+
+    GLEntry {
+        TEXT GLEntryID PK "TEXT; not null"
+        TEXT AccountID FK "TEXT; nullable"
+    }
+
+    GoodsReceipt {
+        TEXT GoodsReceiptID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+    }
+
+    GoodsReceiptLine {
+        TEXT GoodsReceiptLineID PK "TEXT; not null"
+        TEXT GoodsReceiptID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    InventoryPolicy {
+        TEXT InventoryPolicyID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+    }
+
+    JournalEntry {
+        TEXT JournalEntryID PK "TEXT; not null"
+    }
+
+    LaborTimeEntry {
+        TEXT LaborTimeEntryID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    MaterialIssue {
+        TEXT MaterialIssueID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+    }
+
+    MaterialIssueLine {
+        TEXT MaterialIssueLineID PK "TEXT; not null"
+        TEXT MaterialIssueID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    MaterialRequirementPlan {
+        TEXT MaterialRequirementPlanID PK "TEXT; not null"
+        TEXT WarehouseID FK "TEXT; nullable"
+    }
+
+    OvertimeApproval {
+        TEXT OvertimeApprovalID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    PayrollLiabilityRemittance {
+        TEXT PayrollLiabilityRemittanceID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+    }
+
+    PayrollPayment {
+        TEXT PayrollPaymentID PK "TEXT; not null"
+        TEXT PayrollRegisterID FK "TEXT; nullable"
+    }
+
+    PayrollPeriod {
+        TEXT PayrollPeriodID PK "TEXT; not null"
+    }
+
+    PayrollRegister {
+        TEXT PayrollRegisterID PK "TEXT; not null"
+        TEXT PayrollPeriodID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    PayrollRegisterLine {
+        TEXT PayrollRegisterLineID PK "TEXT; not null"
+        TEXT PayrollRegisterID FK "TEXT; nullable"
+    }
+
+    PriceList {
+        TEXT PriceListID PK "TEXT; not null"
+    }
+
+    PriceListLine {
+        TEXT PriceListLineID PK "TEXT; not null"
+        TEXT PriceListID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PriceOverrideApproval {
+        TEXT PriceOverrideApprovalID PK "TEXT; not null"
+    }
+
+    ProductionCompletion {
+        TEXT ProductionCompletionID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+    }
+
+    ProductionCompletionLine {
+        TEXT ProductionCompletionLineID PK "TEXT; not null"
+        TEXT ProductionCompletionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PromotionProgram {
+        TEXT PromotionID PK "TEXT; not null"
+    }
+
+    PurchaseInvoice {
+        TEXT PurchaseInvoiceID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT SupplierID FK "TEXT; nullable"
+    }
+
+    PurchaseInvoiceLine {
+        TEXT PILineID PK "TEXT; not null"
+        TEXT PurchaseInvoiceID FK "TEXT; nullable"
+        TEXT POLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseOrder {
+        TEXT PurchaseOrderID PK "TEXT; not null"
+        TEXT SupplierID FK "TEXT; nullable"
+    }
+
+    PurchaseOrderLine {
+        TEXT POLineID PK "TEXT; not null"
+        TEXT PurchaseOrderID FK "TEXT; nullable"
+        TEXT RequisitionID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    PurchaseRequisition {
+        TEXT RequisitionID PK "TEXT; not null"
+    }
+
+    RoughCutCapacityPlan {
+        TEXT RoughCutCapacityPlanID PK "TEXT; not null"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    Routing {
+        TEXT RoutingID PK "TEXT; not null"
+    }
+
+    RoutingOperation {
+        TEXT RoutingOperationID PK "TEXT; not null"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    SalesCommissionAccrual {
+        TEXT SalesCommissionAccrualID PK "TEXT; not null"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesCommissionRateID FK "TEXT; nullable"
+    }
+
+    SalesCommissionAdjustment {
+        TEXT SalesCommissionAdjustmentID PK "TEXT; not null"
+        TEXT SalesCommissionAccrualID FK "TEXT; nullable"
+    }
+
+    SalesCommissionPayment {
+        TEXT SalesCommissionPaymentID PK "TEXT; not null"
+    }
+
+    SalesCommissionPaymentLine {
+        TEXT SalesCommissionPaymentLineID PK "TEXT; not null"
+        TEXT SalesCommissionPaymentID FK "TEXT; nullable"
+    }
+
+    SalesCommissionRate {
+        TEXT SalesCommissionRateID PK "TEXT; not null"
+    }
+
+    SalesInvoice {
+        TEXT SalesInvoiceID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    SalesInvoiceLine {
+        TEXT SalesInvoiceLineID PK "TEXT; not null"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesOrder {
+        TEXT SalesOrderID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    SalesOrderLine {
+        TEXT SalesOrderLineID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    SalesReturn {
+        TEXT SalesReturnID PK "TEXT; not null"
+    }
+
+    SalesReturnLine {
+        TEXT SalesReturnLineID PK "TEXT; not null"
+        TEXT SalesReturnID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    ServiceBillingLine {
+        TEXT ServiceBillingLineID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+    }
+
+    ServiceEngagement {
+        TEXT ServiceEngagementID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    ServiceEngagementAssignment {
+        TEXT ServiceEngagementAssignmentID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ServiceTimeEntry {
+        TEXT ServiceTimeEntryID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    ShiftDefinition {
+        TEXT ShiftDefinitionID PK "TEXT; not null"
+    }
+
+    Shipment {
+        TEXT ShipmentID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+    }
+
+    ShipmentLine {
+        TEXT ShipmentLineID PK "TEXT; not null"
+        TEXT ShipmentID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+    }
+
+    Supplier {
+        TEXT SupplierID PK "TEXT; not null"
+    }
+
+    SupplyPlanRecommendation {
+        TEXT SupplyPlanRecommendationID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT WarehouseID FK "TEXT; nullable"
+    }
+
+    TimeClockEntry {
+        TEXT TimeClockEntryID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT ShiftDefinitionID FK "TEXT; nullable"
+    }
+
+    TimeClockPunch {
+        TEXT TimeClockPunchID PK "TEXT; not null"
+        TEXT EmployeeID FK "TEXT; nullable"
+    }
+
+    Warehouse {
+        TEXT WarehouseID PK "TEXT; not null"
+    }
+
+    WorkCenter {
+        TEXT WorkCenterID PK "TEXT; not null"
+    }
+
+    WorkCenterCalendar {
+        TEXT WorkCenterCalendarID PK "TEXT; not null"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    WorkOrder {
+        TEXT WorkOrderID PK "TEXT; not null"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT BOMID FK "TEXT; nullable"
+        TEXT RoutingID FK "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    WorkOrderClose {
+        TEXT WorkOrderCloseID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+    }
+
+    WorkOrderOperation {
+        TEXT WorkOrderOperationID PK "TEXT; not null"
+        TEXT WorkOrderID FK "TEXT; nullable"
+        TEXT WorkCenterID FK "TEXT; nullable"
+    }
+
+    WorkOrderOperationSchedule {
+        TEXT WorkOrderOperationScheduleID PK "TEXT; not null"
+        TEXT WorkOrderOperationID FK "TEXT; nullable"
+    }
+
+    Employee |o..o{ AttendanceException : "EmployeeID; observed 1-to-many"
+    BillOfMaterial |o..o{ BillOfMaterialLine : "BOMID; observed 1-to-many"
+    Account |o..o{ Budget : "AccountID; observed 1-to-many"
+    Account |o..o{ BudgetLine : "AccountID; observed 1-to-many"
+    Customer |o..o{ CashReceipt : "CustomerID; observed 1-to-many"
+    SalesInvoice |o..o{ CashReceiptApplication : "SalesInvoiceID; observed 1-to-many"
+    CashReceipt |o..o{ CashReceiptApplication : "CashReceiptID; observed 1-to-many"
+    CreditMemo |o..o{ CreditMemoLine : "CreditMemoID; observed 1-to-many"
+    CreditMemo |o..o{ CustomerRefund : "CreditMemoID; observed 1-to-1"
+    Customer |o..o{ CustomerRefund : "CustomerID; observed 1-to-many"
+    JournalEntry |o..o{ DebtScheduleLine : "JournalEntryID; observed 1-to-1"
+    DebtAgreement |o..o{ DebtScheduleLine : "DebtAgreementID; observed 1-to-many"
+    Warehouse |o..o{ DemandForecast : "WarehouseID; observed 1-to-many"
+    Item |o..o{ DemandForecast : "ItemID; observed 1-to-many"
+    PurchaseInvoice |o..o{ DisbursementPayment : "PurchaseInvoiceID; observed 1-to-many"
+    Supplier |o..o{ DisbursementPayment : "SupplierID; observed 1-to-many"
+    CostCenter |o..o{ Employee : "CostCenterID; observed 1-to-many"
+    Employee |o..o{ EmployeeAbsence : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ EmployeeShiftAssignment : "EmployeeID; observed 1-to-1"
+    ShiftDefinition |o..o{ EmployeeShiftRoster : "ShiftDefinitionID; observed 1-to-many"
+    Employee |o..o{ EmployeeShiftRoster : "EmployeeID; observed 1-to-many"
+    JournalEntry |o..o{ FixedAssetEvent : "JournalEntryID; observed 1-to-1"
+    FixedAsset |o..o{ FixedAssetEvent : "FixedAssetID; observed 1-to-many"
+    Account |o..o{ GLEntry : "AccountID; observed 1-to-many"
+    PurchaseOrder |o..o{ GoodsReceipt : "PurchaseOrderID; observed 1-to-many"
+    Item |o..o{ GoodsReceiptLine : "ItemID; observed 1-to-many"
+    PurchaseOrderLine |o..o{ GoodsReceiptLine : "POLineID; observed 1-to-many"
+    GoodsReceipt |o..o{ GoodsReceiptLine : "GoodsReceiptID; observed 1-to-many"
+    Warehouse |o..o{ InventoryPolicy : "WarehouseID; observed 1-to-many"
+    Item |o..o{ InventoryPolicy : "ItemID; observed 1-to-many"
+    Employee |o..o{ LaborTimeEntry : "EmployeeID; observed 1-to-many"
+    WorkOrder |o..o{ MaterialIssue : "WorkOrderID; observed 1-to-many"
+    Item |o..o{ MaterialIssueLine : "ItemID; observed 1-to-many"
+    MaterialIssue |o..o{ MaterialIssueLine : "MaterialIssueID; observed 1-to-many"
+    Warehouse |o..o{ MaterialRequirementPlan : "WarehouseID; observed 1-to-many"
+    Employee |o..o{ OvertimeApproval : "EmployeeID; observed 1-to-many"
+    PayrollPeriod |o..o{ PayrollLiabilityRemittance : "PayrollPeriodID; observed 1-to-many"
+    PayrollRegister |o..o{ PayrollPayment : "PayrollRegisterID; observed 1-to-1"
+    CostCenter |o..o{ PayrollRegister : "CostCenterID; observed 1-to-many"
+    Employee |o..o{ PayrollRegister : "EmployeeID; observed 1-to-many"
+    PayrollPeriod |o..o{ PayrollRegister : "PayrollPeriodID; observed 1-to-many"
+    PayrollRegister |o..o{ PayrollRegisterLine : "PayrollRegisterID; observed 1-to-many"
+    Item |o..o{ PriceListLine : "ItemID; observed 1-to-many"
+    PriceList |o..o{ PriceListLine : "PriceListID; observed 1-to-many"
+    WorkOrder |o..o{ ProductionCompletion : "WorkOrderID; observed 1-to-many"
+    Item |o..o{ ProductionCompletionLine : "ItemID; observed 1-to-many"
+    ProductionCompletion |o..o{ ProductionCompletionLine : "ProductionCompletionID; observed 1-to-1"
+    Supplier |o..o{ PurchaseInvoice : "SupplierID; observed 1-to-many"
+    PurchaseOrder |o..o{ PurchaseInvoice : "PurchaseOrderID; observed 1-to-many"
+    Item |o..o{ PurchaseInvoiceLine : "ItemID; observed 1-to-many"
+    PurchaseOrderLine |o..o{ PurchaseInvoiceLine : "POLineID; observed 1-to-many"
+    PurchaseInvoice |o..o{ PurchaseInvoiceLine : "PurchaseInvoiceID; observed 1-to-many"
+    Supplier |o..o{ PurchaseOrder : "SupplierID; observed 1-to-many"
+    Item |o..o{ PurchaseOrderLine : "ItemID; observed 1-to-many"
+    PurchaseRequisition |o..o{ PurchaseOrderLine : "RequisitionID; observed 1-to-1"
+    PurchaseOrder |o..o{ PurchaseOrderLine : "PurchaseOrderID; observed 1-to-many"
+    WorkCenter |o..o{ RoughCutCapacityPlan : "WorkCenterID; observed 1-to-many"
+    WorkCenter |o..o{ RoutingOperation : "WorkCenterID; observed 1-to-many"
+    Routing |o..o{ RoutingOperation : "RoutingID; observed 1-to-many"
+    SalesCommissionRate |o..o{ SalesCommissionAccrual : "SalesCommissionRateID; observed 1-to-many"
+    SalesInvoice |o..o{ SalesCommissionAccrual : "SalesInvoiceID; observed 1-to-many"
+    SalesCommissionAccrual |o..o{ SalesCommissionAdjustment : "SalesCommissionAccrualID; observed 1-to-1"
+    SalesCommissionPayment |o..o{ SalesCommissionPaymentLine : "SalesCommissionPaymentID; observed 1-to-many"
+    Customer |o..o{ SalesInvoice : "CustomerID; observed 1-to-many"
+    SalesOrder |o..o{ SalesInvoice : "SalesOrderID; observed 1-to-many"
+    Item |o..o{ SalesInvoiceLine : "ItemID; observed 1-to-many"
+    SalesOrderLine |o..o{ SalesInvoiceLine : "SalesOrderLineID; observed 1-to-many"
+    SalesInvoice |o..o{ SalesInvoiceLine : "SalesInvoiceID; observed 1-to-many"
+    CostCenter |o..o{ SalesOrder : "CostCenterID; observed 1-to-many"
+    Customer |o..o{ SalesOrder : "CustomerID; observed 1-to-many"
+    Item |o..o{ SalesOrderLine : "ItemID; observed 1-to-many"
+    SalesOrder |o..o{ SalesOrderLine : "SalesOrderID; observed 1-to-many"
+    Item |o..o{ SalesReturnLine : "ItemID; observed 1-to-many"
+    SalesReturn |o..o{ SalesReturnLine : "SalesReturnID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceBillingLine : "ServiceEngagementID; observed 1-to-many"
+    Customer |o..o{ ServiceEngagement : "CustomerID; observed 1-to-many"
+    Employee |o..o{ ServiceEngagementAssignment : "EmployeeID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceEngagementAssignment : "ServiceEngagementID; observed 1-to-many"
+    Employee |o..o{ ServiceTimeEntry : "EmployeeID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceTimeEntry : "ServiceEngagementID; observed 1-to-many"
+    SalesOrder |o..o{ Shipment : "SalesOrderID; observed 1-to-many"
+    Item |o..o{ ShipmentLine : "ItemID; observed 1-to-many"
+    SalesOrderLine |o..o{ ShipmentLine : "SalesOrderLineID; observed 1-to-many"
+    Shipment |o..o{ ShipmentLine : "ShipmentID; observed 1-to-many"
+    Warehouse |o..o{ SupplyPlanRecommendation : "WarehouseID; observed 1-to-many"
+    Item |o..o{ SupplyPlanRecommendation : "ItemID; observed 1-to-many"
+    ShiftDefinition |o..o{ TimeClockEntry : "ShiftDefinitionID; observed 1-to-many"
+    Employee |o..o{ TimeClockEntry : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ TimeClockPunch : "EmployeeID; observed 1-to-many"
+    WorkCenter |o..o{ WorkCenterCalendar : "WorkCenterID; observed 1-to-many"
+    CostCenter |o..o{ WorkOrder : "CostCenterID; observed 1-to-many"
+    Routing |o..o{ WorkOrder : "RoutingID; observed 1-to-many"
+    BillOfMaterial |o..o{ WorkOrder : "BOMID; observed 1-to-many"
+    Item |o..o{ WorkOrder : "ItemID; observed 1-to-many"
+    WorkOrder |o..o{ WorkOrderClose : "WorkOrderID; observed 1-to-1"
+    WorkCenter |o..o{ WorkOrderOperation : "WorkCenterID; observed 1-to-many"
+    WorkOrder |o..o{ WorkOrderOperation : "WorkOrderID; observed 1-to-many"
+    WorkOrderOperation |o..o{ WorkOrderOperationSchedule : "WorkOrderOperationID; observed 1-to-many"

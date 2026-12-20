@@ -1,0 +1,421 @@
+erDiagram
+    direction LR
+    CashReceipt {
+        TEXT CashReceiptID PK "TEXT; not null"
+        TEXT CustomerID FK "TEXT; nullable"
+    }
+
+    CashReceiptApplication {
+        TEXT CashReceiptApplicationID PK "TEXT; not null"
+        TEXT CashReceiptID FK "TEXT; nullable"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+    }
+
+    CostCenter {
+        TEXT CostCenterID PK "TEXT; not null"
+    }
+
+    CreditMemo {
+        TEXT CreditMemoID PK "TEXT; not null"
+        TEXT CreditMemoNumber "TEXT; nullable"
+        TEXT CreditMemoDate "DATE; nullable"
+        TEXT SalesReturnID "TEXT; nullable"
+        TEXT SalesOrderID "TEXT; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT OriginalSalesInvoiceID "TEXT; nullable"
+        TEXT SubTotal "DECIMAL(7,2); nullable"
+        TEXT FreightCreditAmount "DECIMAL(5,2); nullable"
+        TEXT TaxAmount "DECIMAL(6,2); nullable"
+        TEXT GrandTotal "DECIMAL(7,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    CreditMemoLine {
+        TEXT CreditMemoLineID PK "TEXT; not null"
+        TEXT CreditMemoID FK "TEXT; nullable"
+        TEXT SalesReturnLineID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT Quantity "DECIMAL(4,2); nullable"
+        TEXT BaseListPrice "DECIMAL(6,2); nullable"
+        TEXT UnitPrice "DECIMAL(6,2); nullable"
+        TEXT Discount "DECIMAL(2,2); nullable"
+        TEXT LineTotal "DECIMAL(7,2); nullable"
+        TEXT PriceListLineID "TEXT; nullable"
+        TEXT PromotionID "TEXT; nullable"
+        TEXT PriceOverrideApprovalID "TEXT; nullable"
+        TEXT PricingMethod "TEXT; nullable"
+    }
+
+    Customer {
+        TEXT CustomerID PK "TEXT; not null"
+        TEXT CustomerName "TEXT; nullable"
+        TEXT ContactName "TEXT; nullable"
+        TEXT Address "TEXT; nullable"
+        TEXT City "TEXT; nullable"
+        TEXT State "TEXT; nullable"
+        TEXT PostalCode "TEXT; nullable"
+        TEXT Country "TEXT; nullable"
+        TEXT Phone "TEXT; nullable"
+        TEXT Email "TEXT; nullable"
+        TEXT CreditLimit "DECIMAL(8,2); nullable"
+        TEXT PaymentTerms "TEXT; nullable"
+        TEXT CustomerSince "TEXT; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT CustomerSegment "TEXT; nullable"
+        TEXT Industry "TEXT; nullable"
+        TEXT Region "TEXT; nullable"
+        INTEGER IsActive "BIGINT; nullable"
+    }
+
+    CustomerRefund {
+        TEXT CustomerRefundID PK "TEXT; not null"
+        TEXT RefundNumber "TEXT; nullable"
+        TEXT RefundDate "DATE; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT CreditMemoID FK "TEXT; nullable"
+        TEXT Amount "DECIMAL(7,2); nullable"
+        TEXT PaymentMethod "TEXT; nullable"
+        TEXT ReferenceNumber "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ClearedDate "DATE; nullable"
+    }
+
+    Employee {
+        TEXT EmployeeID PK "TEXT; not null"
+        TEXT CostCenterID FK "TEXT; nullable"
+    }
+
+    Item {
+        TEXT ItemID PK "TEXT; not null"
+    }
+
+    PriceList {
+        TEXT PriceListID PK "TEXT; not null"
+        TEXT PriceListName "TEXT; nullable"
+        TEXT ScopeType "TEXT; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT CustomerSegment "TEXT; nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "DATE; nullable"
+        TEXT CurrencyCode "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    PriceListLine {
+        TEXT PriceListLineID PK "TEXT; not null"
+        TEXT PriceListID FK "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        INTEGER MinimumQuantity "BIGINT; nullable"
+        TEXT UnitPrice "DECIMAL(6,2); nullable"
+        TEXT MinimumUnitPrice "DECIMAL(6,2); nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    PriceOverrideApproval {
+        TEXT PriceOverrideApprovalID PK "TEXT; not null"
+        TEXT SalesOrderLineID "TEXT; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT RequestedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT RequestDate "DATE; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        TEXT ReferenceUnitPrice "DECIMAL(6,2); nullable"
+        TEXT RequestedUnitPrice "DECIMAL(6,2); nullable"
+        TEXT ApprovedUnitPrice "DECIMAL(6,2); nullable"
+        TEXT ReasonCode "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    PromotionProgram {
+        TEXT PromotionID PK "TEXT; not null"
+        TEXT PromotionCode "TEXT; nullable"
+        TEXT PromotionName "TEXT; nullable"
+        TEXT ScopeType "TEXT; nullable"
+        TEXT CustomerSegment "TEXT; nullable"
+        TEXT ItemGroup "TEXT; nullable"
+        TEXT CollectionName "TEXT; nullable"
+        TEXT DiscountPct "DECIMAL(2,2); nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    SalesCommissionAccrual {
+        TEXT SalesCommissionAccrualID PK "TEXT; not null"
+        TEXT AccrualNumber "TEXT; nullable"
+        TEXT AccrualDate "DATE; nullable"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesInvoiceLineID "TEXT; nullable"
+        TEXT SalesOrderID "TEXT; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT SalesCommissionRateID FK "TEXT; nullable"
+        TEXT RevenueType "TEXT; nullable"
+        TEXT CustomerSegment "TEXT; nullable"
+        TEXT CommissionBaseAmount "DECIMAL(7,2); nullable"
+        TEXT CommissionRatePct "DECIMAL(3,3); nullable"
+        TEXT CommissionAmount "DECIMAL(6,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT CreatedByEmployeeID "TEXT; nullable"
+        TEXT CreatedDate "TIMESTAMP; nullable"
+    }
+
+    SalesCommissionAdjustment {
+        TEXT SalesCommissionAdjustmentID PK "TEXT; not null"
+        TEXT AdjustmentNumber "TEXT; nullable"
+        TEXT AdjustmentDate "DATE; nullable"
+        TEXT SalesCommissionAccrualID FK "TEXT; nullable"
+        TEXT CreditMemoID "TEXT; nullable"
+        TEXT CreditMemoLineID "TEXT; nullable"
+        TEXT SalesInvoiceID "TEXT; nullable"
+        TEXT SalesInvoiceLineID "TEXT; nullable"
+        TEXT SalesOrderID "TEXT; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT CommissionBaseReductionAmount "DECIMAL(7,2); nullable"
+        TEXT CommissionRatePct "DECIMAL(3,3); nullable"
+        TEXT CommissionAdjustmentAmount "DECIMAL(5,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    SalesCommissionPayment {
+        TEXT SalesCommissionPaymentID PK "TEXT; not null"
+        TEXT PaymentNumber "TEXT; nullable"
+        TEXT PaymentDate "DATE; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT PeriodStartDate "DATE; nullable"
+        TEXT PeriodEndDate "DATE; nullable"
+        TEXT GrossAccrualAmount "DECIMAL(7,2); nullable"
+        TEXT AdjustmentAmount "DECIMAL(5,2); nullable"
+        TEXT NetPaymentAmount "DECIMAL(7,2); nullable"
+        TEXT PaymentMethod "TEXT; nullable"
+        TEXT ReferenceNumber "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ClearedDate "DATE; nullable"
+    }
+
+    SalesCommissionPaymentLine {
+        TEXT SalesCommissionPaymentLineID PK "TEXT; not null"
+        TEXT SalesCommissionPaymentID FK "TEXT; nullable"
+        TEXT SourceDocumentType "TEXT; nullable"
+        TEXT SourceDocumentID "TEXT; nullable"
+        TEXT SourceLineID "TEXT; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT Amount "DECIMAL(5,2); nullable"
+    }
+
+    SalesCommissionRate {
+        TEXT SalesCommissionRateID PK "TEXT; not null"
+        TEXT RevenueType "TEXT; nullable"
+        TEXT CustomerSegment "TEXT; nullable"
+        TEXT RatePct "DECIMAL(3,3); nullable"
+        TEXT EffectiveStartDate "DATE; nullable"
+        TEXT EffectiveEndDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+    }
+
+    SalesInvoice {
+        TEXT SalesInvoiceID PK "TEXT; not null"
+        TEXT InvoiceNumber "TEXT; nullable"
+        TEXT InvoiceDate "DATE; nullable"
+        TEXT DueDate "DATE; nullable"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT SubTotal "DECIMAL(7,2); nullable"
+        TEXT FreightAmount "DECIMAL(5,2); nullable"
+        TEXT TaxAmount "DECIMAL(6,2); nullable"
+        TEXT GrandTotal "DECIMAL(7,2); nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT PaymentDate "DATE; nullable"
+    }
+
+    SalesInvoiceLine {
+        TEXT SalesInvoiceLineID PK "TEXT; not null"
+        TEXT SalesInvoiceID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT ShipmentLineID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT Quantity "DECIMAL(5,2); nullable"
+        TEXT BaseListPrice "DECIMAL(6,2); nullable"
+        TEXT UnitPrice "DECIMAL(6,2); nullable"
+        TEXT Discount "DECIMAL(2,2); nullable"
+        TEXT LineTotal "DECIMAL(7,2); nullable"
+        TEXT PriceListLineID "TEXT; nullable"
+        TEXT PromotionID "TEXT; nullable"
+        TEXT PriceOverrideApprovalID "TEXT; nullable"
+        TEXT PricingMethod "TEXT; nullable"
+    }
+
+    SalesOrder {
+        TEXT SalesOrderID PK "TEXT; not null"
+        TEXT OrderNumber "TEXT; nullable"
+        TEXT OrderDate "DATE; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT RequestedDeliveryDate "DATE; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT SalesRepEmployeeID "TEXT; nullable"
+        TEXT CostCenterID FK "TEXT; nullable"
+        TEXT OrderTotal "DECIMAL(7,2); nullable"
+        TEXT FreightTerms "TEXT; nullable"
+        TEXT Notes "TEXT; nullable"
+    }
+
+    SalesOrderLine {
+        TEXT SalesOrderLineID PK "TEXT; not null"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT Quantity "DECIMAL(5,2); nullable"
+        TEXT BaseListPrice "DECIMAL(6,2); nullable"
+        TEXT UnitPrice "DECIMAL(6,2); nullable"
+        TEXT Discount "DECIMAL(2,2); nullable"
+        TEXT LineTotal "DECIMAL(7,2); nullable"
+        TEXT PriceListLineID "TEXT; nullable"
+        TEXT PromotionID "TEXT; nullable"
+        TEXT PriceOverrideApprovalID "TEXT; nullable"
+        TEXT PricingMethod "TEXT; nullable"
+    }
+
+    SalesReturn {
+        TEXT SalesReturnID PK "TEXT; not null"
+        TEXT ReturnNumber "TEXT; nullable"
+        TEXT ReturnDate "DATE; nullable"
+        TEXT CustomerID "TEXT; nullable"
+        TEXT SalesOrderID "TEXT; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT ReceivedByEmployeeID "TEXT; nullable"
+        TEXT ReasonCode "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    SalesReturnLine {
+        TEXT SalesReturnLineID PK "TEXT; not null"
+        TEXT SalesReturnID FK "TEXT; nullable"
+        TEXT ShipmentLineID "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT QuantityReturned "DECIMAL(4,2); nullable"
+        TEXT ExtendedStandardCost "DECIMAL(6,2); nullable"
+    }
+
+    ServiceBillingLine {
+        TEXT ServiceBillingLineID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT SalesInvoiceLineID "TEXT; nullable"
+        TEXT BillingPeriodStartDate "DATE; nullable"
+        TEXT BillingPeriodEndDate "DATE; nullable"
+        TEXT BilledHours "DECIMAL(5,2); nullable"
+        TEXT HourlyRate "DECIMAL(4,1); nullable"
+        TEXT LineAmount "DECIMAL(7,2); nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    ServiceEngagement {
+        TEXT ServiceEngagementID PK "TEXT; not null"
+        TEXT EngagementNumber "TEXT; nullable"
+        TEXT CustomerID FK "TEXT; nullable"
+        TEXT SalesOrderID "TEXT; nullable"
+        TEXT SalesOrderLineID "TEXT; nullable"
+        TEXT ItemID "TEXT; nullable"
+        TEXT LeadEmployeeID "TEXT; nullable"
+        TEXT StartDate "DATE; nullable"
+        TEXT EndDate "DATE; nullable"
+        TEXT PlannedHours "DECIMAL(5,2); nullable"
+        TEXT HourlyRate "DECIMAL(4,1); nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    ServiceEngagementAssignment {
+        TEXT ServiceEngagementAssignmentID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT AssignedRole "TEXT; nullable"
+        TEXT AssignedHours "DECIMAL(5,2); nullable"
+        TEXT Status "TEXT; nullable"
+    }
+
+    ServiceTimeEntry {
+        TEXT ServiceTimeEntryID PK "TEXT; not null"
+        TEXT ServiceEngagementID FK "TEXT; nullable"
+        TEXT ServiceEngagementAssignmentID "TEXT; nullable"
+        TEXT EmployeeID FK "TEXT; nullable"
+        TEXT WorkDate "DATE; nullable"
+        TEXT BillableHours "DECIMAL(4,2); nullable"
+        TEXT NonBillableHours "DECIMAL(3,2); nullable"
+        TEXT CostRateUsed "DECIMAL(4,2); nullable"
+        TEXT ExtendedCost "DECIMAL(6,2); nullable"
+        TEXT ApprovedByEmployeeID "TEXT; nullable"
+        TEXT ApprovedDate "DATE; nullable"
+        TEXT BillingStatus "TEXT; nullable"
+    }
+
+    Shipment {
+        TEXT ShipmentID PK "TEXT; not null"
+        TEXT ShipmentNumber "TEXT; nullable"
+        TEXT SalesOrderID FK "TEXT; nullable"
+        TEXT ShipmentDate "DATE; nullable"
+        TEXT WarehouseID "TEXT; nullable"
+        TEXT ShippedBy "TEXT; nullable"
+        TEXT TrackingNumber "TEXT; nullable"
+        TEXT Status "TEXT; nullable"
+        TEXT DeliveryDate "DATE; nullable"
+        TEXT FreightCost "DECIMAL(5,2); nullable"
+        TEXT BillableFreightAmount "DECIMAL(5,2); nullable"
+    }
+
+    ShipmentLine {
+        TEXT ShipmentLineID PK "TEXT; not null"
+        TEXT ShipmentID FK "TEXT; nullable"
+        TEXT SalesOrderLineID FK "TEXT; nullable"
+        TEXT LineNumber "TEXT; nullable"
+        TEXT ItemID FK "TEXT; nullable"
+        TEXT QuantityShipped "DECIMAL(4,2); nullable"
+        TEXT ExtendedStandardCost "DECIMAL(7,2); nullable"
+    }
+
+    CreditMemo |o..o{ CreditMemoLine : "CreditMemoID; observed 1-to-many"
+    CreditMemo |o..o{ CustomerRefund : "CreditMemoID; observed 1-to-1"
+    Customer |o..o{ CustomerRefund : "CustomerID; observed 1-to-many"
+    PriceList |o..o{ PriceListLine : "PriceListID; observed 1-to-many"
+    SalesCommissionRate |o..o{ SalesCommissionAccrual : "SalesCommissionRateID; observed 1-to-many"
+    SalesInvoice |o..o{ SalesCommissionAccrual : "SalesInvoiceID; observed 1-to-many"
+    SalesCommissionAccrual |o..o{ SalesCommissionAdjustment : "SalesCommissionAccrualID; observed 1-to-1"
+    SalesCommissionPayment |o..o{ SalesCommissionPaymentLine : "SalesCommissionPaymentID; observed 1-to-many"
+    Customer |o..o{ SalesInvoice : "CustomerID; observed 1-to-many"
+    SalesOrder |o..o{ SalesInvoice : "SalesOrderID; observed 1-to-many"
+    SalesOrderLine |o..o{ SalesInvoiceLine : "SalesOrderLineID; observed 1-to-many"
+    SalesInvoice |o..o{ SalesInvoiceLine : "SalesInvoiceID; observed 1-to-many"
+    Customer |o..o{ SalesOrder : "CustomerID; observed 1-to-many"
+    SalesOrder |o..o{ SalesOrderLine : "SalesOrderID; observed 1-to-many"
+    SalesReturn |o..o{ SalesReturnLine : "SalesReturnID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceBillingLine : "ServiceEngagementID; observed 1-to-many"
+    Customer |o..o{ ServiceEngagement : "CustomerID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceEngagementAssignment : "ServiceEngagementID; observed 1-to-many"
+    ServiceEngagement |o..o{ ServiceTimeEntry : "ServiceEngagementID; observed 1-to-many"
+    SalesOrder |o..o{ Shipment : "SalesOrderID; observed 1-to-many"
+    SalesOrderLine |o..o{ ShipmentLine : "SalesOrderLineID; observed 1-to-many"
+    Shipment |o..o{ ShipmentLine : "ShipmentID; observed 1-to-many"
+    Customer |o..o{ CashReceipt : "CustomerID; observed 1-to-many"
+    SalesInvoice |o..o{ CashReceiptApplication : "SalesInvoiceID; observed 1-to-many"
+    Item |o..o{ PriceListLine : "ItemID; observed 1-to-many"
+    Item |o..o{ SalesInvoiceLine : "ItemID; observed 1-to-many"
+    CostCenter |o..o{ SalesOrder : "CostCenterID; observed 1-to-many"
+    Item |o..o{ SalesOrderLine : "ItemID; observed 1-to-many"
+    Item |o..o{ SalesReturnLine : "ItemID; observed 1-to-many"
+    Employee |o..o{ ServiceEngagementAssignment : "EmployeeID; observed 1-to-many"
+    Employee |o..o{ ServiceTimeEntry : "EmployeeID; observed 1-to-many"
+    Item |o..o{ ShipmentLine : "ItemID; observed 1-to-many"
