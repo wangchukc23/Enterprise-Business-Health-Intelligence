@@ -1,0 +1,112 @@
+==============================================================================
+PROCUREMENT FINAL TECHNICAL CERTIFICATION SUMMARY
+==============================================================================
+Run ID: 20261211_063753_705990
+Stage: 4.7.4.6
+Previous Dataset Preparation Run: 20261211_061704_081950
+
+Status: PASSED - PROCUREMENT TECHNICALLY CERTIFIED
+
+Validation Controls Assessed: 3931
+Validation Controls Passed: 3931
+Validation Controls Failed: 0
+Critical Exceptions: 0
+Review Exceptions: 18
+
+Historical Certificates Verified: 10
+Historical Run Links Resolved: 11
+Historical Run Links Requiring Review: 2
+Production Tables: 85
+Business Tables: 82
+Audit Tables: 3
+Business Records: 2270230
+Business Columns: 922
+Business Primary Keys: 82
+Foreign Keys: 98
+Procurement Source Tables: 9
+Procurement Source Records: 247407
+Procurement Source Columns: 95
+Production Views: 48
+Finance Views: 8
+Sales Views: 20
+Procurement Views: 20
+Procurement View Records: 438170
+Procurement View Columns: 334
+Existing Finance Sales View Records: 1011756
+All Analytical View Records: 1449926
+Datasets: 20
+Dataset Columns: 334
+Dataset Size Bytes: 49214198
+Dataset Records: 438170
+Dataset Cells: 8569368
+Dataset Null Cells: 103592
+Dataset Cell Mismatches: 0
+Dataset Primary Keys: 20
+Duplicate Primary Keys: 0
+Null Primary Keys: 0
+Analytical Relationships: 19
+Relationship Observations: 587289
+Relationship Orphans: 0
+Integer Fields: 43
+Monetary Fields: 39
+Scaled Quantity Fields: 3
+Intermediate Fields: 1
+Numeric Values: 1005908
+Numeric Reconciliation Failures: 0
+Independent Source Monetary Values: 274658
+Recorded Purchase Commitments Minor: 5395414552
+Recorded Invoice Total Minor: 5646131287
+Recorded Payments Minor: 5195154450
+Outstanding Balance Minor: 450976837
+Overdue Balance Minor: 440536291
+Purchase Price Variance Minor: 25657720
+Settled Invoices: 36980
+On Time Settled Invoices: 12890
+On Time Settlement Percentage: 34.856679
+Overdue Balance Percentage: 97.684904
+Reporting Cutoff: 2027-02-23
+Historical Independent Benchmarks Verified: 40
+Historical Exact Equality Benchmarks: 34
+Historical Tolerance Based Benchmarks: 6
+Historical Benchmark Arithmetic Failures: 0
+Original Benchmark Traceability Records: 33
+Historical Dependencies Verified: 40
+Aggregation Standards: 24
+KPI Continuity Records: 10
+Provisional KPI Calculations: 9
+Procurement KPIs Certified: 0
+Historical Review Files Examined: 16
+Historical Review Records Retained: 120
+Latest Stage Review Records Retained: 16
+Governance Review Items: 16
+Unique Evidence Files Verified: 165
+Databases Preserved: 4
+Published Datasets Preserved: 20
+Certification Requirements Assessed: 18
+Certification Requirements Passed: 18
+Independent Final Benchmarks Assessed: 27
+Independent Final Benchmarks Passed: 27
+
+Technical Validation Passed: True
+Final Certification Publication Completed: True
+Stage 4.7.4.6 Technically Completed: True
+Stage 4.7.4 Technically Completed: True
+Procurement Technical Certification Completed: True
+All Databases Unchanged: True
+Source Data Modifications: 0
+Production SQL Definitions Modified: False
+New Database Foreign Keys Created: 0
+Business Metric Approval Completed: False
+Original Enterprise KPI Mapping Approved: False
+Procurement KPIs Certified: 0
+Enterprise Reporting Currency Confirmed: False
+Financial Integration Approved: False
+Excel Application Validation Completed: False
+PowerBI Application Validation Completed: False
+Machine Learning Validation Completed: False
+Evidence Publication Completed: True
+Ready For Manufacturing And Production: True
+Ready For Stage 4.7.5: True
+Execution Time Seconds: 222.31
+Final Documentation: D:\Academic\Project\Enterprise_Business_Health_Intelligence\09_Documentation\Procurement_Accounts_Payable_Technical_Certification.md
+Run Archive: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\Procurement_Final_Certification_Runs\20261211_063753_705990
