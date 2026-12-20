@@ -1,0 +1,14 @@
+# Enterprise Business Health Intelligence
+# Dependencies identified from 226 Python scripts.
+# Package versions are unpinned because the original
+# execution environment could not be recovered.
+
+Pillow
+joblib
+matplotlib
+numpy
+openpyxl
+pandas
+scipy
+scikit-learn
+sqlglot
