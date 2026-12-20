@@ -1,0 +1,13 @@
+﻿[Test]	[Actual]	[Expected]	[Validation]
+01 - Incomplete December month		BLANK	PASS
+02 - Incomplete fourth quarter		BLANK	PASS
+03 - Incomplete initial service month		BLANK	PASS
+04 - Incomplete initial service quarter		BLANK	PASS
+05 - No monthly period selected		BLANK	PASS
+06 - No quarterly period selected		BLANK	PASS
+07 - Multiple monthly periods		BLANK	PASS
+08 - Multiple quarterly periods		BLANK	PASS
+09 - Conflicting monthly department		BLANK	PASS
+10 - Conflicting quarterly department		BLANK	PASS
+11 - Conflicting monthly measure		BLANK	PASS
+12 - Conflicting quarterly measure		BLANK	PASS

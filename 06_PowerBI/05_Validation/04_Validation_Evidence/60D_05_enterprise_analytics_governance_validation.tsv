@@ -1,0 +1,17 @@
+﻿[Control]	[Expected]	[Actual]	[Validation]
+01 - Departments assessed	8	8	PASS
+02 - Departments with historical coverage	7	7	PASS
+03 - Predictive model candidates	2	2	PASS
+04 - Departments not operationally approved	8	8	PASS
+05 - Total analytical source records	128496	128496	PASS
+06 - Historical dated records	119648	119648	PASS
+07 - Undated records	8197	8197	PASS
+08 - Records after cutoff	651	651	PASS
+09 - Procurement test ROC-AUC	0.5292397016083185	0.5292397016083185	PASS
+10 - Procurement test recall	0.277284826974268	0.277284826974268	PASS
+11 - Manufacturing test MAE	22.138475836431226	22.138475836431226	PASS
+12 - Manufacturing test bias	-19.62267657992565	-19.62267657992565	PASS
+13 - Model assessment records	13	13	PASS
+14 - Proposed management recommendations	8	8	PASS
+15 - Open analytical limitations	9	9	PASS
+16 - Operationally approved departments	0	0	PASS
