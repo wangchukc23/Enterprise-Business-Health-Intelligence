@@ -6,7 +6,6 @@
 **Project type:** Educational enterprise analytics case study  
 **Report reference date:** 15 September 2025 (requested reference date only)  
 **Reporting cutoff:** 13 December 2025 (provisional analytical cutoff)  
-**Evidence and technical validation:** December 2026; the requested reference date does not represent the actual report preparation or completion date.
 
 >This repository is being prepared from a restricted educational case study. 
 
