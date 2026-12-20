@@ -1,0 +1,54 @@
+# Python virtual environments
+.venv/
+.venv_ml/
+venv/
+env/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Database backups and archives
+**/Backups/
+**/Backup/
+**/Archives/
+*.bak
+*.zip
+*.7z
+
+# Raw and processed datasets
+/02_Data/
+/03_Processed_Data/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
