@@ -1,0 +1,13 @@
+﻿Department,Measure,N,Lower_Fence,Upper_Fence,IQR_Flags,Min,Max
+fin,Amount,7320,-20378.04,39516.840000000004,380,0.01,106868.74
+sales,OrdersPerObservedCustomer,211,-12.5,63.5,1,6.0,66.0
+prc,DelayDays,18305,-15.5,28.5,761,0.0,116.0
+prc,LateFlag,18305,1.0,1.0,3068,0.0,1.0
+mfg,CycleDays,12997,-11.5,56.5,1825,8.0,775.0
+inv,NegativeProjectionFlag,18732,0.0,0.0,0,0.0,0.0
+hr,RegularHours,52967,-7.049999999999999,17.03,0,0.01,8.25
+hr,OvertimeHours,52967,-1.53,2.55,8299,0.0,4.5
+payroll,Difference_S100,8197,0.0,0.0,0,0.0,0.0
+payroll,AbsoluteDifference_S100,8197,0.0,0.0,0,0.0,0.0
+service,BillableHours,2800,-9.408750000000001,21.461250000000003,63,0.0,49.12
+service,NonBillableHours,2800,-0.5549999999999999,1.085,160,0.0,3.57
