@@ -1,0 +1,13 @@
+﻿Department,Measure,Evidence,Interpretation,Restriction,Certified
+fin,Amount,n=7320; median=7046.74; P95=40025.8; IQR flags=380,Review receipt amount dispersion; currency comparability unresolved,Descriptive only; currency and allocation policy unresolved,FALSE
+sales,OrdersPerObservedCustomer,n=211; median=26; P95=52; IQR flags=1,Investigate purchasing frequency concentration among observed customers,Customer cohorts; no monetary pooling; customer key internal only,FALSE
+prc,DelayDays,n=18305; median=2; P95=26; IQR flags=761,Investigate recorded late completion and expected-date revisions,Completion-only selection bias; due date revision history unknown,FALSE
+prc,LateFlag,n=18305; median=1; P95=1; IQR flags=3068,Investigate recorded late completion and expected-date revisions,Completion-only selection bias; due date revision history unknown,FALSE
+mfg,CycleDays,n=12997; median=18; P95=83; IQR flags=1825,Investigate extreme cycle durations by item and order context,Completed-only selection bias; release-time feature snapshots unknown,FALSE
+inv,NegativeProjectionFlag,n=18732; median=0; P95=0; IQR flags=0,Review negative projection frequency; not realized shortages,Projection is not realized shortage; repeated forecast horizons,FALSE
+hr,RegularHours,n=52967; median=7.53; P95=8.13; IQR flags=0,Review aggregate hours patterns; no individual assessment,Aggregate only; no employee prediction or individual export,FALSE
+hr,OvertimeHours,n=52967; median=0; P95=4.5; IQR flags=8299,Review aggregate hours patterns; no individual assessment,Aggregate only; no employee prediction or individual export,FALSE
+payroll,Difference_S100,n=8197; median=0; P95=0; IQR flags=0,Investigate nonzero reconciliation differences without fraud inference,Reconciliation diagnostic only; no employee ranking or fraud labels,FALSE
+payroll,AbsoluteDifference_S100,n=8197; median=0; P95=0; IQR flags=0,Investigate nonzero reconciliation differences without fraud inference,Reconciliation diagnostic only; no employee ranking or fraud labels,FALSE
+service,BillableHours,n=2800; median=5.22; P95=17.842; IQR flags=63,Review recorded labour mix; not utilization,Recorded hours only; not utilization or profitability,FALSE
+service,NonBillableHours,n=2800; median=0.19; P95=1.15; IQR flags=160,Review recorded labour mix; not utilization,Recorded hours only; not utilization or profitability,FALSE
