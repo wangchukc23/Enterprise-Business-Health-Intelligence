@@ -1,0 +1,83 @@
+Table_Name,Business_Process,Expected_Primary_Key,Declared_Primary_Key,Record_Count,Distinct_Primary_Keys,NULL_Primary_Keys,Blank_Primary_Keys,Duplicate_Key_Excess_Rows,Primary_Key_Declared,NOT_NULL_Declared,Key_Type_Valid,Column_Identity_Valid,Column_Types_Valid,Primary_Key_Valid,Validation_Passed
+Account,"Finance, Accounting & Corporate Assets",AccountID,AccountID,104,104,0,0,0,True,True,True,True,True,True,True
+AttendanceException,"Human Resources, Time & Payroll",AttendanceExceptionID,AttendanceExceptionID,18,18,0,0,0,True,True,True,True,True,True,True
+BillOfMaterial,Manufacturing & Production,BOMID,BOMID,83,83,0,0,0,True,True,True,True,True,True,True
+BillOfMaterialLine,Manufacturing & Production,BOMLineID,BOMLineID,300,300,0,0,0,True,True,True,True,True,True,True
+Budget,"Finance, Accounting & Corporate Assets",BudgetID,BudgetID,1385,1385,0,0,0,True,True,True,True,True,True,True
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetLineID,BudgetLineID,31426,31426,0,0,0,True,True,True,True,True,True,True
+CashReceipt,"Finance, Accounting & Corporate Assets",CashReceiptID,CashReceiptID,7409,7409,0,0,0,True,True,True,True,True,True,True
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",CashReceiptApplicationID,CashReceiptApplicationID,27117,27117,0,0,0,True,True,True,True,True,True,True
+CostCenter,"Finance, Accounting & Corporate Assets",CostCenterID,CostCenterID,10,10,0,0,0,True,True,True,True,True,True,True
+CreditMemo,"Sales, Customer & Service Management",CreditMemoID,CreditMemoID,612,612,0,0,0,True,True,True,True,True,True,True
+CreditMemoLine,"Sales, Customer & Service Management",CreditMemoLineID,CreditMemoLineID,637,637,0,0,0,True,True,True,True,True,True,True
+Customer,"Sales, Customer & Service Management",CustomerID,CustomerID,220,220,0,0,0,True,True,True,True,True,True,True
+CustomerRefund,"Sales, Customer & Service Management",CustomerRefundID,CustomerRefundID,222,222,0,0,0,True,True,True,True,True,True,True
+DebtAgreement,"Finance, Accounting & Corporate Assets",DebtAgreementID,DebtAgreementID,2,2,0,0,0,True,True,True,True,True,True,True
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",DebtScheduleLineID,DebtScheduleLineID,108,108,0,0,0,True,True,True,True,True,True,True
+DemandForecast,"Inventory, Demand & Supply Planning",DemandForecastID,DemandForecastID,66496,66496,0,0,0,True,True,True,True,True,True,True
+DisbursementPayment,Procurement & Accounts Payable,DisbursementID,DisbursementID,40127,40127,0,0,0,True,True,True,True,True,True,True
+Employee,"Human Resources, Time & Payroll",EmployeeID,EmployeeID,120,120,0,0,0,True,True,True,True,True,True,True
+EmployeeAbsence,"Human Resources, Time & Payroll",EmployeeAbsenceID,EmployeeAbsenceID,38,38,0,0,0,True,True,True,True,True,True,True
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",EmployeeShiftAssignmentID,EmployeeShiftAssignmentID,76,76,0,0,0,True,True,True,True,True,True,True
+EmployeeShiftRoster,"Human Resources, Time & Payroll",EmployeeShiftRosterID,EmployeeShiftRosterID,53002,53002,0,0,0,True,True,True,True,True,True,True
+FixedAsset,"Finance, Accounting & Corporate Assets",FixedAssetID,FixedAssetID,18,18,0,0,0,True,True,True,True,True,True,True
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FixedAssetEventID,FixedAssetEventID,20,20,0,0,0,True,True,True,True,True,True,True
+GLEntry,"Finance, Accounting & Corporate Assets",GLEntryID,GLEntryID,815921,815921,0,0,0,True,True,True,True,True,True,True
+GoodsReceipt,Procurement & Accounts Payable,GoodsReceiptID,GoodsReceiptID,27683,27683,0,0,0,True,True,True,True,True,True,True
+GoodsReceiptLine,Procurement & Accounts Payable,GoodsReceiptLineID,GoodsReceiptLineID,29597,29597,0,0,0,True,True,True,True,True,True,True
+InventoryPolicy,"Inventory, Demand & Supply Planning",InventoryPolicyID,InventoryPolicyID,478,478,0,0,0,True,True,True,True,True,True,True
+Item,"Inventory, Demand & Supply Planning",ItemID,ItemID,266,266,0,0,0,True,True,True,True,True,True,True
+JournalEntry,"Finance, Accounting & Corporate Assets",JournalEntryID,JournalEntryID,851,851,0,0,0,True,True,True,True,True,True,True
+LaborTimeEntry,Manufacturing & Production,LaborTimeEntryID,LaborTimeEntryID,68859,68859,0,0,0,True,True,True,True,True,True,True
+MaterialIssue,Manufacturing & Production,MaterialIssueID,MaterialIssueID,19240,19240,0,0,0,True,True,True,True,True,True,True
+MaterialIssueLine,Manufacturing & Production,MaterialIssueLineID,MaterialIssueLineID,70126,70126,0,0,0,True,True,True,True,True,True,True
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",MaterialRequirementPlanID,MaterialRequirementPlanID,53852,53852,0,0,0,True,True,True,True,True,True,True
+OvertimeApproval,"Human Resources, Time & Payroll",OvertimeApprovalID,OvertimeApprovalID,18145,18145,0,0,0,True,True,True,True,True,True,True
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",PayrollLiabilityRemittanceID,PayrollLiabilityRemittanceID,231,231,0,0,0,True,True,True,True,True,True,True
+PayrollPayment,"Human Resources, Time & Payroll",PayrollPaymentID,PayrollPaymentID,8194,8194,0,0,0,True,True,True,True,True,True,True
+PayrollPeriod,"Human Resources, Time & Payroll",PayrollPeriodID,PayrollPeriodID,79,79,0,0,0,True,True,True,True,True,True,True
+PayrollRegister,"Human Resources, Time & Payroll",PayrollRegisterID,PayrollRegisterID,8197,8197,0,0,0,True,True,True,True,True,True,True
+PayrollRegisterLine,"Human Resources, Time & Payroll",PayrollRegisterLineID,PayrollRegisterLineID,127572,127572,0,0,0,True,True,True,True,True,True,True
+PriceList,"Sales, Customer & Service Management",PriceListID,PriceListID,14,14,0,0,0,True,True,True,True,True,True,True
+PriceListLine,"Sales, Customer & Service Management",PriceListLineID,PriceListLineID,2346,2346,0,0,0,True,True,True,True,True,True,True
+PriceOverrideApproval,"Sales, Customer & Service Management",PriceOverrideApprovalID,PriceOverrideApprovalID,412,412,0,0,0,True,True,True,True,True,True,True
+ProductionCompletion,Manufacturing & Production,ProductionCompletionID,ProductionCompletionID,17352,17352,0,0,0,True,True,True,True,True,True,True
+ProductionCompletionLine,Manufacturing & Production,ProductionCompletionLineID,ProductionCompletionLineID,17352,17352,0,0,0,True,True,True,True,True,True,True
+PromotionProgram,"Sales, Customer & Service Management",PromotionID,PromotionID,9,9,0,0,0,True,True,True,True,True,True,True
+PurchaseInvoice,Procurement & Accounts Payable,PurchaseInvoiceID,PurchaseInvoiceID,40204,40204,0,0,0,True,True,True,True,True,True,True
+PurchaseInvoiceLine,Procurement & Accounts Payable,PILineID,PILineID,40648,40648,0,0,0,True,True,True,True,True,True,True
+PurchaseOrder,Procurement & Accounts Payable,PurchaseOrderID,PurchaseOrderID,18832,18832,0,0,0,True,True,True,True,True,True,True
+PurchaseOrderLine,Procurement & Accounts Payable,POLineID,POLineID,24842,24842,0,0,0,True,True,True,True,True,True,True
+PurchaseRequisition,Procurement & Accounts Payable,RequisitionID,RequisitionID,25364,25364,0,0,0,True,True,True,True,True,True,True
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",RoughCutCapacityPlanID,RoughCutCapacityPlanID,55051,55051,0,0,0,True,True,True,True,True,True,True
+Routing,Manufacturing & Production,RoutingID,RoutingID,83,83,0,0,0,True,True,True,True,True,True,True
+RoutingOperation,Manufacturing & Production,RoutingOperationID,RoutingOperationID,310,310,0,0,0,True,True,True,True,True,True,True
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesCommissionAccrualID,SalesCommissionAccrualID,27933,27933,0,0,0,True,True,True,True,True,True,True
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesCommissionAdjustmentID,SalesCommissionAdjustmentID,637,637,0,0,0,True,True,True,True,True,True,True
+SalesCommissionPayment,"Sales, Customer & Service Management",SalesCommissionPaymentID,SalesCommissionPaymentID,196,196,0,0,0,True,True,True,True,True,True,True
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SalesCommissionPaymentLineID,SalesCommissionPaymentLineID,27795,27795,0,0,0,True,True,True,True,True,True,True
+SalesCommissionRate,"Sales, Customer & Service Management",SalesCommissionRateID,SalesCommissionRateID,8,8,0,0,0,True,True,True,True,True,True,True
+SalesInvoice,"Sales, Customer & Service Management",SalesInvoiceID,SalesInvoiceID,20914,20914,0,0,0,True,True,True,True,True,True,True
+SalesInvoiceLine,"Sales, Customer & Service Management",SalesInvoiceLineID,SalesInvoiceLineID,27933,27933,0,0,0,True,True,True,True,True,True,True
+SalesOrder,"Sales, Customer & Service Management",SalesOrderID,SalesOrderID,5819,5819,0,0,0,True,True,True,True,True,True,True
+SalesOrderLine,"Sales, Customer & Service Management",SalesOrderLineID,SalesOrderLineID,22269,22269,0,0,0,True,True,True,True,True,True,True
+SalesReturn,"Sales, Customer & Service Management",SalesReturnID,SalesReturnID,612,612,0,0,0,True,True,True,True,True,True,True
+SalesReturnLine,"Sales, Customer & Service Management",SalesReturnLineID,SalesReturnLineID,637,637,0,0,0,True,True,True,True,True,True,True
+ServiceBillingLine,"Sales, Customer & Service Management",ServiceBillingLineID,ServiceBillingLineID,439,439,0,0,0,True,True,True,True,True,True,True
+ServiceEngagement,"Sales, Customer & Service Management",ServiceEngagementID,ServiceEngagementID,239,239,0,0,0,True,True,True,True,True,True,True
+ServiceEngagementAssignment,"Sales, Customer & Service Management",ServiceEngagementAssignmentID,ServiceEngagementAssignmentID,561,561,0,0,0,True,True,True,True,True,True,True
+ServiceTimeEntry,"Sales, Customer & Service Management",ServiceTimeEntryID,ServiceTimeEntryID,2872,2872,0,0,0,True,True,True,True,True,True,True
+ShiftDefinition,"Human Resources, Time & Payroll",ShiftDefinitionID,ShiftDefinitionID,4,4,0,0,0,True,True,True,True,True,True,True
+Shipment,"Sales, Customer & Service Management",ShipmentID,ShipmentID,9707,9707,0,0,0,True,True,True,True,True,True,True
+ShipmentLine,"Sales, Customer & Service Management",ShipmentLineID,ShipmentLineID,27503,27503,0,0,0,True,True,True,True,True,True,True
+Supplier,Procurement & Accounts Payable,SupplierID,SupplierID,110,110,0,0,0,True,True,True,True,True,True,True
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",SupplyPlanRecommendationID,SupplyPlanRecommendationID,18732,18732,0,0,0,True,True,True,True,True,True,True
+TimeClockEntry,"Human Resources, Time & Payroll",TimeClockEntryID,TimeClockEntryID,52967,52967,0,0,0,True,True,True,True,True,True,True
+TimeClockPunch,"Human Resources, Time & Payroll",TimeClockPunchID,TimeClockPunchID,165137,165137,0,0,0,True,True,True,True,True,True,True
+Warehouse,"Inventory, Demand & Supply Planning",WarehouseID,WarehouseID,2,2,0,0,0,True,True,True,True,True,True,True
+WorkCenter,Manufacturing & Production,WorkCenterID,WorkCenterID,5,5,0,0,0,True,True,True,True,True,True,True
+WorkCenterCalendar,Manufacturing & Production,WorkCenterCalendarID,WorkCenterCalendarID,5900,5900,0,0,0,True,True,True,True,True,True,True
+WorkOrder,Manufacturing & Production,WorkOrderID,WorkOrderID,13668,13668,0,0,0,True,True,True,True,True,True,True
+WorkOrderClose,Manufacturing & Production,WorkOrderCloseID,WorkOrderCloseID,12998,12998,0,0,0,True,True,True,True,True,True,True
+WorkOrderOperation,Manufacturing & Production,WorkOrderOperationID,WorkOrderOperationID,50969,50969,0,0,0,True,True,True,True,True,True,True
+WorkOrderOperationSchedule,Manufacturing & Production,WorkOrderOperationScheduleID,WorkOrderOperationScheduleID,52004,52004,0,0,0,True,True,True,True,True,True,True

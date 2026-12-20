@@ -1,0 +1,2 @@
+Database_Engine,SQLite_Version,Database_Name,Encoding,Foreign_Keys_Enabled,Database_Integrity_Passed
+SQLite,3.53.4,enterprise_business_health.db,UTF-8,True,True

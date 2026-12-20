@@ -1,0 +1,4 @@
+Object_Name,Object_Type,Associated_Table
+audit_data_loading,table,audit_data_loading
+audit_database_validation,table,audit_database_validation
+audit_project_metadata,table,audit_project_metadata
