@@ -1,0 +1,17 @@
+﻿Department,Partition,Policy,Cell,Actual,Predicted,Count,CohortN
+prc,validation,Selected,TN,0,0,527,3964
+prc,validation,Selected,FP,0,1,152,3964
+prc,validation,Selected,FN,1,0,2297,3964
+prc,validation,Selected,TP,1,1,988,3964
+prc,validation,Baseline,TN,0,0,0,3964
+prc,validation,Baseline,FP,0,1,679,3964
+prc,validation,Baseline,FN,1,0,0,3964
+prc,validation,Baseline,TP,1,1,3285,3964
+prc,test,Selected,TN,0,0,649,5343
+prc,test,Selected,FP,0,1,186,5343
+prc,test,Selected,FN,1,0,3258,5343
+prc,test,Selected,TP,1,1,1250,5343
+prc,test,Baseline,TN,0,0,0,5343
+prc,test,Baseline,FP,0,1,835,5343
+prc,test,Baseline,FN,1,0,0,5343
+prc,test,Baseline,TP,1,1,4508,5343

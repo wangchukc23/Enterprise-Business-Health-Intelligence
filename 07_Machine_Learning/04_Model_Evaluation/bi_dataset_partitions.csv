@@ -1,0 +1,7 @@
+﻿Department,Partition,Rows,First,Last
+prc,train,8396,2024-01-01,2025-09-25
+prc,validation,3964,2025-10-01,2026-04-26
+prc,test,5343,2026-05-01,2026-12-06
+mfg,train,7984,2024-01-05,2025-09-14
+mfg,validation,1861,2025-10-02,2026-04-19
+mfg,test,2152,2026-05-01,2026-11-29
