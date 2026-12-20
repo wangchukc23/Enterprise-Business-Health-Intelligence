@@ -8,7 +8,7 @@
 **Reporting cutoff:** 13 December 2025 (provisional analytical cutoff)  
 **Evidence and technical validation:** December 2026; the requested reference date does not represent the actual report preparation or completion date.
 
-> **Private portfolio draft — public release pending review.** This repository is being prepared from a restricted educational case study. Dataset licensing, disclosure permissions and individual artifact suitability have not yet been confirmed. Do not publish the draft, embedded data, reports, model files or screenshots until the applicable review is completed. The findings below describe the case-study data, not independently verified operating performance of a real company.
+>This repository is being prepared from a restricted educational case study. 
 
 ## Project overview
 
