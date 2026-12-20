@@ -1,0 +1,140 @@
+
+============================================================
+FINANCIAL METRIC DEFINITION AND FORMULA VALIDATION
+STAGE 4.7.2.2
+============================================================
+
+Assessment date: 2026-12-09 18:50:20
+
+ACCOUNT CLASSIFICATION
+------------------------------------------------------------
+Total accounts classified: 104
+Unclassified accounts: 0
+Active accounts: 96
+Inactive accounts: 8
+Operating expense accounts: 29
+Management expense categories: 17
+Header accounts with ledger activity: 0
+Inactive accounts with ledger activity: 0
+Accounts with ledger activity: 71
+
+FINANCIAL CATEGORY DISTRIBUTION
+------------------------------------------------------------
+Financial_Category
+Operating Expenses          29
+Current Liabilities         13
+Current Assets              11
+Header Account              10
+Cost of Goods Sold           8
+Gross Operating Revenue      6
+Gross Fixed Assets           5
+Accumulated Depreciation     4
+Equity                       4
+Long-Term Liabilities        3
+Other Noncurrent Assets      2
+Contra Revenue               2
+Other Gains or Losses        2
+Contra Current Assets        1
+Closing Account              1
+Contra Equity                1
+Other Expenses               1
+Other Income                 1
+
+GENERAL LEDGER CONTROLS
+------------------------------------------------------------
+Ledger records assessed: 815,921
+Exact total debit: 731949908.31
+Exact total credit: 731949908.31
+Exact ledger difference: 0.00
+Enterprise ledger balanced: True
+Monthly periods assessed: 38
+Balanced monthly periods: 38
+Unbalanced monthly periods: 0
+
+TRANSACTION TYPE REVIEW
+------------------------------------------------------------
+               VoucherType         SourceDocumentType  Ledger_Record_Count
+               CashReceipt                CashReceipt                14818
+    CashReceiptApplication     CashReceiptApplication                54234
+                CreditMemo                 CreditMemo                 1988
+            CustomerRefund             CustomerRefund                  444
+       DisbursementPayment        DisbursementPayment                80254
+              GoodsReceipt               GoodsReceipt                59194
+              JournalEntry               JournalEntry                 2821
+             MaterialIssue              MaterialIssue               140252
+PayrollLiabilityRemittance PayrollLiabilityRemittance                  462
+            PayrollPayment             PayrollPayment                16394
+            PayrollSummary             PayrollSummary                 4543
+      ProductionCompletion       ProductionCompletion                52056
+           PurchaseInvoice            PurchaseInvoice               128826
+    SalesCommissionAccrual     SalesCommissionAccrual                55866
+ SalesCommissionAdjustment  SalesCommissionAdjustment                 1274
+    SalesCommissionPayment     SalesCommissionPayment                  392
+              SalesInvoice               SalesInvoice                74443
+               SalesReturn                SalesReturn                 1274
+                  Shipment                   Shipment                74420
+            WorkOrderClose             WorkOrderClose                51966
+
+JOURNAL ENTRY TYPES
+------------------------------------------------------------
+                                           EntryType  Journal_Record_Count
+                                             Accrual                   396
+                                  Accrual Adjustment                   149
+                                                Rent                    72
+                                    Interest Payment                    40
+                              Debt Principal Payment                    40
+                                           Utilities                    36
+                                    Factory Overhead                    36
+                                        Depreciation                    36
+                                  Freight Settlement                    35
+              Year-End Close - P&L to Income Summary                     3
+Year-End Close - Income Summary to Retained Earnings                     3
+                                        Debt Reclass                     2
+                                      Asset Disposal                     2
+                                             Opening                     1
+
+SPECIAL ACCOUNT ACTIVITY
+------------------------------------------------------------
+AccountNumber                     AccountName  Ledger_Record_Count Exact_Total_Debit Exact_Total_Credit
+         1030 Allowance for Doubtful Accounts                    0                 0                  0
+         1010       Cash and Cash Equivalents                56643       90020994.41        81850065.78
+         1020             Accounts Receivable                48447       93107541.64        88308737.32
+         1090     Manufacturing Cost Clearing                30673       16102424.94        16149155.49
+         8020           Suspense and Clearing                    0                 0                  0
+         8010                  Income Summary                    6       14748274.22        14748274.22
+         3030               Retained Earnings                    4               0.0        24932095.68
+         3050           Current Year Earnings                    0                 0                  0
+         2010                Accounts Payable                80334       52591544.50        58557683.99
+         2110                   Notes Payable                   42         250695.32           640000.0
+         2120                 Lease Liability                    0                 0                  0
+         7020  Gain or Loss on Asset Disposal                    4          134500.0           134500.0
+         7040   Foreign Exchange Gain or Loss                    0                 0                  0
+
+FINANCIAL METRIC DEVELOPMENT
+------------------------------------------------------------
+Financial metric definitions: 12
+Preliminary formulas implemented: 6
+Monthly diagnostic income statements: 38
+Financial KPIs validated: 0
+Business formulas approved: 0
+Closing entry treatment confirmed: False
+Opening balances confirmed: False
+Currency confirmed: False
+Budget variance approved: False
+
+QUALITY CONTROL
+------------------------------------------------------------
+Database integrity passed: True
+Foreign-key violations: 0
+Database modified: False
+Business records modified: 0
+SQL views created: 0
+
+FINAL ASSESSMENT
+------------------------------------------------------------
+Technical formula assessment passed: True
+Accounting semantics review required: True
+Closing entry investigation required: True
+Financial reporting approved: False
+
+============================================================

@@ -1,0 +1,42 @@
+Validation_Control,Expected_Result,Actual_Result,Passed
+Source database exists,True,True,True
+Certified dataset manifest exists,True,True,True
+Source and development paths differ,True,True,True
+Development database already exists,False,False,True
+Certified manifest table count,82,82,True
+Certified manifest unique tables,82,82,True
+Source - Total_Tables,85,85,True
+Source - Business_Tables,82,82,True
+Source - Business_Records,2270230,2270230,True
+Source - Business_Columns,922,922,True
+Source - Valid_Primary_Keys,82,82,True
+Source - Foreign_Keys,98,98,True
+Source - Ledger_Records,815921,815921,True
+Source - Debit_Total,731949908.31,731949908.31,True
+Source - Credit_Total,731949908.31,731949908.31,True
+Source - Financial_Views,0,0,True
+Source - Integrity_Passed,True,True,True
+Source - Foreign_Key_Violations,0,0,True
+Certified business table names match,True,True,True
+All source tables match certified manifest,True,True,True
+Staging database checksum,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,True
+Source unchanged during copying,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,True
+Development - Total_Tables,85,85,True
+Development - Business_Tables,82,82,True
+Development - Business_Records,2270230,2270230,True
+Development - Business_Columns,922,922,True
+Development - Valid_Primary_Keys,82,82,True
+Development - Foreign_Keys,98,98,True
+Development - Ledger_Records,815921,815921,True
+Development - Debit_Total,731949908.31,731949908.31,True
+Development - Credit_Total,731949908.31,731949908.31,True
+Development - Financial_Views,0,0,True
+Development - Integrity_Passed,True,True,True
+Development - Foreign_Key_Violations,0,0,True
+Source and development table details match,True,True,True
+All development tables reconciled,True,True,True
+Final staging checksum,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,True
+Development destination remains unused,False,False,True
+Development database created,True,True,True
+Final development checksum,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,09830195c350f6175cfa194c5e91b957872328d514d6ffcd9781bd9dc02bc988,True
+Original source database unchanged,True,True,True

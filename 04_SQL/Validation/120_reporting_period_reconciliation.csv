@@ -1,0 +1,18 @@
+﻿Run_ID,Reporting_Scope,Fiscal_Year,Fiscal_Quarter,Observed_Reporting_Periods,Period_Coverage,Validation_Passed,Monetary_Measures_Assessed
+20261210_045902_902821,Quarterly,2024,1,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2024,2,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2024,3,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2024,4,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2025,1,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2025,2,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2025,3,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2025,4,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2026,1,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2026,2,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2026,3,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2026,4,3,3 periods observed,True,11
+20261210_045902_902821,Quarterly,2027,1,2,Partial quarter coverage,True,11
+20261210_045902_902821,Annual,2024,,12,12 periods observed,True,33
+20261210_045902_902821,Annual,2025,,12,12 periods observed,True,33
+20261210_045902_902821,Annual,2026,,12,12 periods observed,True,33
+20261210_045902_902821,Annual,2027,,2,Partial year coverage,True,33

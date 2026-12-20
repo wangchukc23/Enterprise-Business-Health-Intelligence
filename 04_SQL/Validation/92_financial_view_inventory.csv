@@ -1,0 +1,9 @@
+View_Name,SQL_File,Analytical_Grain,Record_Count,Committed_To_Development,Reporting_Status
+vw_fin_account_mapping,01_account_mapping.sql,One row per account,,True,Provisional - detailed validation pending
+vw_fin_journal_classification,02_journal_classification.sql,One row per journal entry,,True,Provisional - detailed validation pending
+vw_fin_general_ledger,03_general_ledger.sql,One row per general ledger transaction,,True,Provisional - detailed validation pending
+vw_fin_account_activity,04_account_activity.sql,Account and fiscal period,,True,Provisional - detailed validation pending
+vw_fin_monthly_trial_balance,05_monthly_trial_balance.sql,Fiscal year and period,,True,Provisional - detailed validation pending
+vw_fin_monthly_income_statement,06_monthly_income_statement.sql,Fiscal year and period,,True,Provisional - detailed validation pending
+vw_fin_annual_income_statement,07_annual_income_statement.sql,Fiscal year,,True,Provisional - detailed validation pending
+vw_fin_cost_centre_expenses,08_cost_centre_expenses.sql,Cost centre and fiscal period,,True,Provisional - detailed validation pending

@@ -1,0 +1,126 @@
+======================================================================
+ENTERPRISE BUSINESS HEALTH INTELLIGENCE
+FINANCIAL PRECISION AND AGGREGATION VALIDATION
+STAGE 4.7.2.4
+======================================================================
+Run ID: 20261210_045902_902821
+
+DATABASE PROTECTION
+----------------------------------------------------------------------
+Production database: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\enterprise_business_health.db
+Database checksum before: 794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0
+Database checksum after: 794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0
+Production database unchanged: True
+
+MONETARY PRECISION
+----------------------------------------------------------------------
+Ledger records assessed: 815,921
+Monetary values assessed: 1,631,842
+Exact debit total: 731949908.31
+Exact credit total: 731949908.31
+Exact ledger balance difference: 0.00
+Debit minor-unit total: 73194990831
+Credit minor-unit total: 73194990831
+Combined absolute minor units: 146389981662
+Maximum transaction minor units: 1748255065
+Decimal roundtrip failures: 0
+SQLite conversion failures: 0
+
+REPORTING PERIOD RECONCILIATION
+----------------------------------------------------------------------
+Monthly reporting groups assessed: 38
+Quarterly reporting groups assessed: 13
+Annual reporting groups assessed: 4
+
+ANNUAL FINANCIAL RESULTS
+----------------------------------------------------------------------
+Fiscal year: 2024
+Observed reporting periods: 12
+Net revenue: 27358232.61
+Gross profit: 11153796.02
+Operating profit: 5120062.53
+Calculated profit before tax: 5110308.27
+Gross profit margin: 40.769431925668535
+Operating profit margin: 18.714887774323955
+
+Fiscal year: 2025
+Observed reporting periods: 12
+Net revenue: 29385164.54
+Gross profit: 11551359.38
+Operating profit: 5195867.83
+Calculated profit before tax: 5134354.71
+Gross profit margin: 39.310174235287775
+Operating profit margin: 17.681942270315428
+
+Fiscal year: 2026
+Observed reporting periods: 12
+Net revenue: 29731057.92
+Gross profit: 11096754.29
+Operating profit: 4625057.71
+Calculated profit before tax: 4503611.24
+Gross profit margin: 37.32377879004179
+Operating profit margin: 15.556317311160113
+
+Fiscal year: 2027
+Observed reporting periods: 2
+Net revenue: 0.00
+Gross profit: 0.00
+Operating profit: 0.00
+Calculated profit before tax: 0.00
+Gross profit margin: None
+Operating profit margin: None
+
+FLOATING-POINT AND ROUNDING ASSESSMENT
+----------------------------------------------------------------------
+Observed floating-point differences: 4
+Observed differences remaining after two-decimal rounding: 0
+Rounding and ratio-risk assessments: 17
+
+CROSS-PLATFORM COMPATIBILITY
+----------------------------------------------------------------------
+Numeric storage options assessed: 10
+Compatible storage options: 10
+Actual Excel execution tested: False
+Actual Power BI execution tested: False
+
+VALIDATION EXCEPTIONS
+----------------------------------------------------------------------
+[Review] Business review limitations: Financial reporting currency remains unconfirmed.
+[Review] Business review limitations: Financial account categories and management expense classifications remain provisional.
+[Review] Business review limitations: Budget and BudgetLine reconciliation remains unresolved. Budget variance is not certified.
+[Review] Business review limitations: Observed fiscal periods do not independently establish complete fiscal years.
+[Review] Business review limitations: Calculated profit before tax remains subject to accounting definition approval.
+[Review] Business review limitations: Monthly trial balance represents monthly ledger movements rather than cumulative closing balances.
+[Review] Business review limitations: JournalEntry.TotalAmount accounting definition remains subject to reconciliation.
+[Review] Business review limitations: Excel and Power BI compatibility has been assessed theoretically. Actual application import and calculation testing remains pending.
+[Review] Business review limitations: ROUND_HALF_UP is proposed for analytical presentation. Formal business rounding policy has not been independently approved.
+
+======================================================================
+FINAL FINANCIAL PRECISION ASSESSMENT
+======================================================================
+Validation controls assessed: 58
+Validation controls passed: 58
+Validation controls failed: 0
+Validation success rate: 100.00%
+Critical exceptions: 0
+Review exceptions: 9
+Monetary aggregation comparisons: 771
+Monetary aggregation failures: 0
+Financial ratio comparisons: 110
+Financial ratio validation failures: 0
+Reporting period reconciliation failures: 0
+Monthly reporting groups assessed: 38
+Quarterly reporting groups assessed: 13
+Annual reporting groups assessed: 4
+Production database unchanged: True
+Validation execution completed: True
+Financial precision validation passed: True
+Financial calculation standards generated: True
+Ready for financial analytical dataset preparation: True
+Financial reporting currency confirmed: False
+Financial KPIs certified: 0
+Financial reporting approved: False
+Excel application validation completed: False
+Power BI application validation completed: False
+Certification scope: Technical financial precision and aggregation validation
+Completion date: 2026-12-10 05:00:04

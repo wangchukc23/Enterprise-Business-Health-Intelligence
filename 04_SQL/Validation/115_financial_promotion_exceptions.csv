@@ -1,0 +1,8 @@
+﻿Run_ID,Phase,Priority,Issue
+20261210_044859_690529,Business review limitations,Review,Financial reporting currency remains unconfirmed.
+20261210_044859_690529,Business review limitations,Review,Financial account categories and management expense classifications remain provisional.
+20261210_044859_690529,Business review limitations,Review,Budget and BudgetLine reconciliation remains unresolved.
+20261210_044859_690529,Business review limitations,Review,Observed fiscal periods do not independently establish complete fiscal years.
+20261210_044859_690529,Business review limitations,Review,Calculated profit before tax remains subject to accounting definition approval.
+20261210_044859_690529,Business review limitations,Review,"Monthly trial balance represents monthly ledger movements, not cumulative closing balances."
+20261210_044859_690529,Business review limitations,Review,JournalEntry.TotalAmount accounting definition remains subject to reconciliation.

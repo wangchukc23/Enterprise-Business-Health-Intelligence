@@ -1,0 +1,298 @@
+[2026-12-10 04:48:59] ======================================================================
+[2026-12-10 04:48:59] CONTROLLED FINANCIAL DATABASE PROMOTION
+[2026-12-10 04:48:59] Run ID: 20261210_044859_690529
+[2026-12-10 04:48:59] ======================================================================
+[2026-12-10 04:48:59] Promotion execution lock acquired.
+[2026-12-10 04:48:59] PASS: Required file: enterprise_business_health.db
+[2026-12-10 04:48:59] PASS: Required file: enterprise_business_health_dev.db
+[2026-12-10 04:48:59] PASS: Required file: 64_processed_dataset_manifest.csv
+[2026-12-10 04:48:59] PASS: Required file: 97_financial_view_development_summary.txt
+[2026-12-10 04:48:59] PASS: Required file: 110_financial_view_validation_summary.txt
+[2026-12-10 04:48:59] PASS: Required file: 99_financial_view_record_validation.csv
+[2026-12-10 04:48:59] PASS: Required file: 108_financial_view_validation_controls.csv
+[2026-12-10 04:48:59] PASS: Required file: 107_business_data_preservation.csv
+[2026-12-10 04:48:59] PASS: Production and development are separate files
+[2026-12-10 04:48:59] PASS: Production: SQLite sidecars absent
+[2026-12-10 04:48:59] PASS: Development: SQLite sidecars absent
+[2026-12-10 04:48:59] PASS: Stage 12D: Validation controls assessed
+[2026-12-10 04:48:59] PASS: Stage 12D: Validation controls passed
+[2026-12-10 04:48:59] PASS: Stage 12D: Validation controls failed
+[2026-12-10 04:48:59] PASS: Stage 12D: Critical exceptions
+[2026-12-10 04:48:59] PASS: Stage 12D: Financial views committed
+[2026-12-10 04:48:59] PASS: Stage 12D: Development transaction committed
+[2026-12-10 04:48:59] PASS: Stage 12D: Original database unchanged
+[2026-12-10 04:48:59] PASS: Stage 12D: Financial view development passed
+[2026-12-10 04:48:59] PASS: Stage 12D: Production database promotion performed
+[2026-12-10 04:48:59] PASS: Stage 12E: Validation controls assessed
+[2026-12-10 04:48:59] PASS: Stage 12E: Validation controls passed
+[2026-12-10 04:48:59] PASS: Stage 12E: Validation controls failed
+[2026-12-10 04:48:59] PASS: Stage 12E: Critical exceptions
+[2026-12-10 04:48:59] PASS: Stage 12E: Financial views independently validated
+[2026-12-10 04:48:59] PASS: Stage 12E: Account-period groups assessed
+[2026-12-10 04:48:59] PASS: Stage 12E: Monthly reporting groups assessed
+[2026-12-10 04:48:59] PASS: Stage 12E: Annual reporting groups assessed
+[2026-12-10 04:48:59] PASS: Stage 12E: Cost centre reporting groups assessed
+[2026-12-10 04:48:59] PASS: Stage 12E: Original database unchanged
+[2026-12-10 04:48:59] PASS: Stage 12E: Development database unchanged
+[2026-12-10 04:48:59] PASS: Stage 12E: Validation execution completed
+[2026-12-10 04:48:59] PASS: Stage 12E: Independent financial validation passed
+[2026-12-10 04:48:59] PASS: Stage 12E: Eligible for controlled promotion review
+[2026-12-10 04:48:59] PASS: Stage 12E: Production database promotion performed
+[2026-12-10 04:48:59] PASS: Certified original checksum before validation
+[2026-12-10 04:48:59] PASS: Certified original checksum after validation
+[2026-12-10 04:48:59] PASS: Development certification checksum consistency
+[2026-12-10 04:48:59] PASS: Development checksum format valid
+[2026-12-10 04:48:59] PASS: Independent control report record count
+[2026-12-10 04:48:59] PASS: Independent control report passed controls
+[2026-12-10 04:48:59] PASS: Independent control report failed controls
+[2026-12-10 04:49:00] PASS: Independent view report record count
+[2026-12-10 04:49:00] PASS: Independent view report inventory
+[2026-12-10 04:49:00] PASS: vw_fin_account_mapping: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_account_mapping: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_account_mapping: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_account_mapping: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_journal_classification: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_journal_classification: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_journal_classification: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_journal_classification: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_general_ledger: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_general_ledger: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_general_ledger: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_general_ledger: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_account_activity: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_account_activity: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_account_activity: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_account_activity: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_trial_balance: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_trial_balance: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_trial_balance: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_trial_balance: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_income_statement: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_income_statement: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_income_statement: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_monthly_income_statement: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_annual_income_statement: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_annual_income_statement: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_annual_income_statement: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_annual_income_statement: certified count difference
+[2026-12-10 04:49:00] PASS: vw_fin_cost_centre_expenses: certified record count
+[2026-12-10 04:49:00] PASS: vw_fin_cost_centre_expenses: independent validation passed
+[2026-12-10 04:49:00] PASS: vw_fin_cost_centre_expenses: certified mismatches
+[2026-12-10 04:49:00] PASS: vw_fin_cost_centre_expenses: certified count difference
+[2026-12-10 04:49:00] PASS: Manifest records
+[2026-12-10 04:49:00] PASS: Manifest unique business tables
+[2026-12-10 04:49:00] PASS: Certified preservation report table count
+[2026-12-10 04:49:00] PASS: Certified unique preserved tables
+[2026-12-10 04:49:00] PASS: Certified table preservation controls
+[2026-12-10 04:49:00] PASS: Certified business row mismatches
+[2026-12-10 04:49:00] PASS: Certified business table preservation count
+[2026-12-10 04:49:00] PASS: Certified business table inventory
+[2026-12-10 04:49:00] PASS: Certified original business records
+[2026-12-10 04:49:00] PASS: Certified development business records
+[2026-12-10 04:49:01] PASS: Current production checksum
+[2026-12-10 04:49:01] PASS: Current development checksum
+[2026-12-10 04:49:01] PASS: Development database differs from original
+[2026-12-10 04:49:01] Available disk space: 191.79 GB
+[2026-12-10 04:49:01] Required safety allowance: 1.31 GB
+[2026-12-10 04:49:01] PASS: Sufficient disk space for promotion and rollback
+[2026-12-10 04:49:01] Inspecting database: Original production
+[2026-12-10 04:49:01] PASS: Original production: SQLite sidecars absent
+[2026-12-10 04:49:17] Original production: 2,270,230 business records; 0 views.
+[2026-12-10 04:49:17] PASS: Original production: database integrity
+[2026-12-10 04:49:17] PASS: Original production: foreign-key violations
+[2026-12-10 04:49:17] PASS: Original production: total tables
+[2026-12-10 04:49:17] PASS: Original production: business tables
+[2026-12-10 04:49:17] PASS: Original production: business records
+[2026-12-10 04:49:17] PASS: Original production: business columns
+[2026-12-10 04:49:17] PASS: Original production: primary keys
+[2026-12-10 04:49:17] PASS: Original production: foreign keys
+[2026-12-10 04:49:17] PASS: Original production: general ledger records
+[2026-12-10 04:49:17] PASS: Original production: exact debit total
+[2026-12-10 04:49:17] PASS: Original production: exact credit total
+[2026-12-10 04:49:17] PASS: Original production: ledger balance
+[2026-12-10 04:49:17] PASS: Original production: expected view inventory
+[2026-12-10 04:49:17] PASS: Original production: database changes during inspection
+[2026-12-10 04:49:17] PASS: Original production: manifest reconciliation mismatches
+[2026-12-10 04:49:17] Inspecting database: Validated development
+[2026-12-10 04:49:17] PASS: Validated development: SQLite sidecars absent
+[2026-12-10 04:49:31] Validated development: 2,270,230 business records; 8 views.
+[2026-12-10 04:49:31] PASS: Validated development: database integrity
+[2026-12-10 04:49:31] PASS: Validated development: foreign-key violations
+[2026-12-10 04:49:31] PASS: Validated development: total tables
+[2026-12-10 04:49:31] PASS: Validated development: business tables
+[2026-12-10 04:49:31] PASS: Validated development: business records
+[2026-12-10 04:49:31] PASS: Validated development: business columns
+[2026-12-10 04:49:31] PASS: Validated development: primary keys
+[2026-12-10 04:49:31] PASS: Validated development: foreign keys
+[2026-12-10 04:49:31] PASS: Validated development: general ledger records
+[2026-12-10 04:49:31] PASS: Validated development: exact debit total
+[2026-12-10 04:49:31] PASS: Validated development: exact credit total
+[2026-12-10 04:49:31] PASS: Validated development: ledger balance
+[2026-12-10 04:49:31] PASS: Validated development: expected view inventory
+[2026-12-10 04:49:31] PASS: Validated development: database changes during inspection
+[2026-12-10 04:49:31] PASS: Validated development: manifest reconciliation mismatches
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Tables preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Schema preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Table_Details preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Business_Records preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Business_Columns preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Primary_Keys preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Foreign_Keys preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Ledger_Records preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Ledger_Debit preserved
+[2026-12-10 04:49:31] PASS: Original-to-development reconciliation: Ledger_Credit preserved
+[2026-12-10 04:49:32] PASS: Development checksum after inspection
+[2026-12-10 04:49:32] PASS: Original checksum after inspection
+[2026-12-10 04:49:32] PASS: Production before backup: SQLite sidecars absent
+[2026-12-10 04:49:32] Copying database: before_financial_promotion_20261210_044859_690529.db
+[2026-12-10 04:49:35] PASS: Production backup checksum
+[2026-12-10 04:49:35] Inspecting database: Certified backup
+[2026-12-10 04:49:35] PASS: Certified backup: SQLite sidecars absent
+[2026-12-10 04:49:48] Certified backup: 2,270,230 business records; 0 views.
+[2026-12-10 04:49:48] PASS: Certified backup: database integrity
+[2026-12-10 04:49:48] PASS: Certified backup: foreign-key violations
+[2026-12-10 04:49:48] PASS: Certified backup: total tables
+[2026-12-10 04:49:48] PASS: Certified backup: business tables
+[2026-12-10 04:49:48] PASS: Certified backup: business records
+[2026-12-10 04:49:48] PASS: Certified backup: business columns
+[2026-12-10 04:49:48] PASS: Certified backup: primary keys
+[2026-12-10 04:49:48] PASS: Certified backup: foreign keys
+[2026-12-10 04:49:48] PASS: Certified backup: general ledger records
+[2026-12-10 04:49:48] PASS: Certified backup: exact debit total
+[2026-12-10 04:49:48] PASS: Certified backup: exact credit total
+[2026-12-10 04:49:48] PASS: Certified backup: ledger balance
+[2026-12-10 04:49:48] PASS: Certified backup: expected view inventory
+[2026-12-10 04:49:48] PASS: Certified backup: database changes during inspection
+[2026-12-10 04:49:48] PASS: Certified backup: manifest reconciliation mismatches
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Tables preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Schema preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Table_Details preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Business_Records preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Business_Columns preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Primary_Keys preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Foreign_Keys preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Ledger_Records preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Ledger_Debit preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Ledger_Credit preserved
+[2026-12-10 04:49:48] PASS: Original-to-backup reconciliation: Views preserved
+[2026-12-10 04:49:48] PASS: Backup checksum after inspection
+[2026-12-10 04:49:48] Certified production backup saved: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\before_financial_promotion_20261210_044859_690529.db
+[2026-12-10 04:49:48] PASS: Development before staging: SQLite sidecars absent
+[2026-12-10 04:49:48] Copying database: financial_promotion_staging_20261210_044859_690529.db
+[2026-12-10 04:49:52] PASS: Promotion staging checksum
+[2026-12-10 04:49:52] Inspecting database: Promotion staging
+[2026-12-10 04:49:52] PASS: Promotion staging: SQLite sidecars absent
+[2026-12-10 04:50:06] Promotion staging: 2,270,230 business records; 8 views.
+[2026-12-10 04:50:06] PASS: Promotion staging: database integrity
+[2026-12-10 04:50:06] PASS: Promotion staging: foreign-key violations
+[2026-12-10 04:50:06] PASS: Promotion staging: total tables
+[2026-12-10 04:50:06] PASS: Promotion staging: business tables
+[2026-12-10 04:50:06] PASS: Promotion staging: business records
+[2026-12-10 04:50:06] PASS: Promotion staging: business columns
+[2026-12-10 04:50:06] PASS: Promotion staging: primary keys
+[2026-12-10 04:50:06] PASS: Promotion staging: foreign keys
+[2026-12-10 04:50:06] PASS: Promotion staging: general ledger records
+[2026-12-10 04:50:06] PASS: Promotion staging: exact debit total
+[2026-12-10 04:50:06] PASS: Promotion staging: exact credit total
+[2026-12-10 04:50:06] PASS: Promotion staging: ledger balance
+[2026-12-10 04:50:06] PASS: Promotion staging: expected view inventory
+[2026-12-10 04:50:06] PASS: Promotion staging: database changes during inspection
+[2026-12-10 04:50:07] PASS: Promotion staging: manifest reconciliation mismatches
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Tables preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Schema preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Table_Details preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Business_Records preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Business_Columns preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Primary_Keys preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Foreign_Keys preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Ledger_Records preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Ledger_Debit preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Ledger_Credit preserved
+[2026-12-10 04:50:07] PASS: Development-to-staging reconciliation: Views preserved
+[2026-12-10 04:50:07] PASS: Staging checksum after inspection
+[2026-12-10 04:50:33] PASS: Explicit user authorisation
+[2026-12-10 04:50:33] PASS: Verified backup available
+[2026-12-10 04:50:33] PASS: Verified staging available
+[2026-12-10 04:50:33] PASS: Production: SQLite sidecars absent
+[2026-12-10 04:50:33] PASS: Development: SQLite sidecars absent
+[2026-12-10 04:50:33] PASS: Backup: SQLite sidecars absent
+[2026-12-10 04:50:33] PASS: Staging: SQLite sidecars absent
+[2026-12-10 04:50:34] PASS: Final original production checksum
+[2026-12-10 04:50:34] PASS: Final development checksum
+[2026-12-10 04:50:35] PASS: Final backup checksum
+[2026-12-10 04:50:35] PASS: Final staging checksum
+[2026-12-10 04:50:35] Beginning atomic production file replacement.
+[2026-12-10 04:50:35] Recovery backup: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\before_financial_promotion_20261210_044859_690529.db
+[2026-12-10 04:50:35] Expected promoted checksum: 794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0
+[2026-12-10 04:50:35] Production database file replaced.
+[2026-12-10 04:50:36] PASS: Promoted production checksum
+[2026-12-10 04:50:36] Inspecting database: Promoted production
+[2026-12-10 04:50:36] PASS: Promoted production: SQLite sidecars absent
+[2026-12-10 04:50:50] Promoted production: 2,270,230 business records; 8 views.
+[2026-12-10 04:50:50] PASS: Promoted production: database integrity
+[2026-12-10 04:50:50] PASS: Promoted production: foreign-key violations
+[2026-12-10 04:50:50] PASS: Promoted production: total tables
+[2026-12-10 04:50:50] PASS: Promoted production: business tables
+[2026-12-10 04:50:50] PASS: Promoted production: business records
+[2026-12-10 04:50:50] PASS: Promoted production: business columns
+[2026-12-10 04:50:50] PASS: Promoted production: primary keys
+[2026-12-10 04:50:50] PASS: Promoted production: foreign keys
+[2026-12-10 04:50:50] PASS: Promoted production: general ledger records
+[2026-12-10 04:50:50] PASS: Promoted production: exact debit total
+[2026-12-10 04:50:50] PASS: Promoted production: exact credit total
+[2026-12-10 04:50:50] PASS: Promoted production: ledger balance
+[2026-12-10 04:50:50] PASS: Promoted production: expected view inventory
+[2026-12-10 04:50:50] PASS: Promoted production: database changes during inspection
+[2026-12-10 04:50:50] PASS: Promoted production: manifest reconciliation mismatches
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Tables preserved
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Schema preserved
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Table_Details preserved
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Business_Records preserved
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Business_Columns preserved
+[2026-12-10 04:50:50] PASS: Original-to-promoted reconciliation: Primary_Keys preserved
+[2026-12-10 04:50:51] PASS: Original-to-promoted reconciliation: Foreign_Keys preserved
+[2026-12-10 04:50:51] PASS: Original-to-promoted reconciliation: Ledger_Records preserved
+[2026-12-10 04:50:51] PASS: Original-to-promoted reconciliation: Ledger_Debit preserved
+[2026-12-10 04:50:51] PASS: Original-to-promoted reconciliation: Ledger_Credit preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Tables preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Schema preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Table_Details preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Business_Records preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Business_Columns preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Primary_Keys preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Foreign_Keys preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Ledger_Records preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Ledger_Debit preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Ledger_Credit preserved
+[2026-12-10 04:50:51] PASS: Development-to-promoted reconciliation: Views preserved
+[2026-12-10 04:50:51] PASS: vw_fin_account_mapping: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_journal_classification: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_general_ledger: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_account_activity: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_monthly_trial_balance: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_monthly_income_statement: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_annual_income_statement: SQL definition preserved
+[2026-12-10 04:50:51] PASS: vw_fin_cost_centre_expenses: SQL definition preserved
+[2026-12-10 04:50:51] PASS: Promoted business table reconciliation count
+[2026-12-10 04:50:51] PASS: Promoted business tables passing reconciliation
+[2026-12-10 04:50:51] PASS: Promoted business record differences
+[2026-12-10 04:50:51] PASS: Promoted production: SQLite sidecars absent
+[2026-12-10 04:50:51] PASS: Preserved development: SQLite sidecars absent
+[2026-12-10 04:50:51] PASS: Preserved original backup: SQLite sidecars absent
+[2026-12-10 04:50:51] PASS: Final promoted production checksum
+[2026-12-10 04:50:51] PASS: Development database unchanged
+[2026-12-10 04:50:52] PASS: Original production backup preserved
+[2026-12-10 04:50:52] PASS: Promotion staging consumed by replacement
+[2026-12-10 04:50:52] PASS: All financial views promoted
+[2026-12-10 04:50:52] REVIEW: Financial reporting currency remains unconfirmed.
+[2026-12-10 04:50:52] REVIEW: Financial account categories and management expense classifications remain provisional.
+[2026-12-10 04:50:52] REVIEW: Budget and BudgetLine reconciliation remains unresolved.
+[2026-12-10 04:50:52] REVIEW: Observed fiscal periods do not independently establish complete fiscal years.
+[2026-12-10 04:50:52] REVIEW: Calculated profit before tax remains subject to accounting definition approval.
+[2026-12-10 04:50:52] REVIEW: Monthly trial balance represents monthly ledger movements, not cumulative closing balances.
+[2026-12-10 04:50:52] REVIEW: JournalEntry.TotalAmount accounting definition remains subject to reconciliation.
+[2026-12-10 04:50:52] Controlled financial database promotion passed.
+[2026-12-10 04:50:53] PASS: Final certified promoted database state
+[2026-12-10 04:50:53] Summary saved: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Validation\116_financial_promotion_summary.txt
+[2026-12-10 04:50:53] Controlled promotion passed: True
+[2026-12-10 04:50:53] Promotion execution lock released.

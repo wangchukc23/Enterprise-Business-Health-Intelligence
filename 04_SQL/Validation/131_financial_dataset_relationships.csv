@@ -1,0 +1,12 @@
+﻿Run_ID,Parent_Dataset,Parent_Key,Child_Dataset,Child_Key,Cardinality,Orphan_Records,Technical_Key_Validation_Passed,Cross_Filter_Direction,Power_BI_Relationship_Created
+20261210_050810_529617,fin_dim_account.csv,AccountID,fin_fact_general_ledger.csv,AccountID,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_general_ledger.csv,PeriodKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_cost_centre.csv,CostCenterKey,fin_fact_general_ledger.csv,CostCenterKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_account.csv,AccountID,fin_fact_account_activity.csv,AccountID,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_account_activity.csv,PeriodKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_monthly_trial_balance.csv,PeriodKey,One-to-one,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_monthly_income_statement.csv,PeriodKey,One-to-one,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_cost_centre_expenses.csv,PeriodKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_cost_centre.csv,CostCenterKey,fin_fact_cost_centre_expenses.csv,CostCenterKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_reporting_period.csv,PeriodKey,fin_fact_management_expenses.csv,PeriodKey,One-to-many,0,True,Single,False
+20261210_050810_529617,fin_dim_cost_centre.csv,CostCenterKey,fin_fact_management_expenses.csv,CostCenterKey,One-to-many,0,True,Single,False

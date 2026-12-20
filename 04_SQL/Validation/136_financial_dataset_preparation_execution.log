@@ -1,0 +1,237 @@
+[2026-12-10 05:08:10] ======================================================================
+[2026-12-10 05:08:10] FINANCIAL ANALYTICAL DATASET PREPARATION
+[2026-12-10 05:08:10] Run ID: 20261210_050810_529617
+[2026-12-10 05:08:10] ======================================================================
+[2026-12-10 05:08:10] PASS: Production database exists
+[2026-12-10 05:08:10] PASS: Financial precision summary exists
+[2026-12-10 05:08:10] PASS: Stage 13: Financial precision validation passed
+[2026-12-10 05:08:10] PASS: Stage 13: Production database unchanged
+[2026-12-10 05:08:10] PASS: Stage 13: Validation execution completed
+[2026-12-10 05:08:10] PASS: Stage 13: Validation controls failed
+[2026-12-10 05:08:10] PASS: Stage 13: Critical exceptions
+[2026-12-10 05:08:10] PASS: Stage 13: Monetary aggregation failures
+[2026-12-10 05:08:10] PASS: Stage 13: Financial ratio validation failures
+[2026-12-10 05:08:10] PASS: Stage 13: Reporting period reconciliation failures
+[2026-12-10 05:08:10] PASS: Stage 13: Ready for financial analytical dataset preparation
+[2026-12-10 05:08:10] PASS: Certified checksum format valid
+[2026-12-10 05:08:10] PASS: Database sidecars absent
+[2026-12-10 05:08:11] PASS: Production database checksum
+[2026-12-10 05:08:11] PASS: Staging directory does not exist
+[2026-12-10 05:08:11] PASS: Read-only query protection enabled
+[2026-12-10 05:08:19] PASS: Database integrity
+[2026-12-10 05:08:23] PASS: Foreign-key violations
+[2026-12-10 05:08:23] PASS: Financial view inventory
+[2026-12-10 05:08:23] PASS: Account mapping record count
+[2026-12-10 05:08:23] Exporting fin_dim_account.csv
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: expected record count
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: unique primary keys
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: exported column order
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: CSV record reconciliation
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: CSV content reconciliation
+[2026-12-10 05:08:23] PASS: fin_dim_account.csv: monetary totals preserved
+[2026-12-10 05:08:23] Dataset validated: fin_dim_account.csv; 104 records
+[2026-12-10 05:08:25] PASS: Observed reporting periods
+[2026-12-10 05:08:25] Exporting fin_dim_reporting_period.csv
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: expected record count
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: unique primary keys
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: exported column order
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: CSV record reconciliation
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: CSV content reconciliation
+[2026-12-10 05:08:25] PASS: fin_dim_reporting_period.csv: monetary totals preserved
+[2026-12-10 05:08:25] Dataset validated: fin_dim_reporting_period.csv; 38 records
+[2026-12-10 05:08:25] PASS: Cost centre source populated
+[2026-12-10 05:08:25] Exporting fin_dim_cost_centre.csv
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: expected record count
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: unique primary keys
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: exported column order
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: CSV record reconciliation
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: CSV content reconciliation
+[2026-12-10 05:08:25] PASS: fin_dim_cost_centre.csv: monetary totals preserved
+[2026-12-10 05:08:25] Dataset validated: fin_dim_cost_centre.csv; 11 records
+[2026-12-10 05:08:25] Exporting fin_fact_general_ledger.csv
+[2026-12-10 05:08:41] fin_fact_general_ledger.csv: 100,000 rows exported
+[2026-12-10 05:08:57] fin_fact_general_ledger.csv: 200,000 rows exported
+[2026-12-10 05:09:13] fin_fact_general_ledger.csv: 300,000 rows exported
+[2026-12-10 05:09:29] fin_fact_general_ledger.csv: 400,000 rows exported
+[2026-12-10 05:09:45] fin_fact_general_ledger.csv: 500,000 rows exported
+[2026-12-10 05:10:00] fin_fact_general_ledger.csv: 600,000 rows exported
+[2026-12-10 05:10:14] fin_fact_general_ledger.csv: 700,000 rows exported
+[2026-12-10 05:10:27] fin_fact_general_ledger.csv: 800,000 rows exported
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: expected record count
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: unique primary keys
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: AccountID orphan records
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: PeriodKey orphan records
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: CostCenterKey orphan records
+[2026-12-10 05:10:29] PASS: fin_fact_general_ledger.csv: exported column order
+[2026-12-10 05:10:54] PASS: fin_fact_general_ledger.csv: CSV record reconciliation
+[2026-12-10 05:10:54] PASS: fin_fact_general_ledger.csv: CSV content reconciliation
+[2026-12-10 05:10:54] PASS: fin_fact_general_ledger.csv: monetary totals preserved
+[2026-12-10 05:10:54] Dataset validated: fin_fact_general_ledger.csv; 815,921 records
+[2026-12-10 05:10:54] PASS: Ledger debit reconciliation
+[2026-12-10 05:10:54] PASS: Ledger credit reconciliation
+[2026-12-10 05:10:54] PASS: Ledger exact balance
+[2026-12-10 05:10:54] PASS: Unallocated ledger records
+[2026-12-10 05:10:54] PASS: Opening ledger records
+[2026-12-10 05:10:55] PASS: Closing ledger records
+[2026-12-10 05:11:02] PASS: Account activity group coverage
+[2026-12-10 05:11:02] PASS: Account activity reconciliation failures
+[2026-12-10 05:11:02] Exporting fin_fact_account_activity.csv
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: expected record count
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: unique primary keys
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: AccountID orphan records
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: PeriodKey orphan records
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: exported column order
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: CSV record reconciliation
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: CSV content reconciliation
+[2026-12-10 05:11:02] PASS: fin_fact_account_activity.csv: monetary totals preserved
+[2026-12-10 05:11:02] Dataset validated: fin_fact_account_activity.csv; 2,247 records
+[2026-12-10 05:11:05] PASS: Monthly trial balance reconciliation failures
+[2026-12-10 05:11:05] Exporting fin_fact_monthly_trial_balance.csv
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: expected record count
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: unique primary keys
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: PeriodKey orphan records
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: exported column order
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: CSV record reconciliation
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: CSV content reconciliation
+[2026-12-10 05:11:05] PASS: fin_fact_monthly_trial_balance.csv: monetary totals preserved
+[2026-12-10 05:11:05] Dataset validated: fin_fact_monthly_trial_balance.csv; 38 records
+[2026-12-10 05:11:10] PASS: Monthly income statement reconciliation failures
+[2026-12-10 05:11:10] Exporting fin_fact_monthly_income_statement.csv
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: expected record count
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: unique primary keys
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: PeriodKey orphan records
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: exported column order
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: CSV record reconciliation
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: CSV content reconciliation
+[2026-12-10 05:11:10] PASS: fin_fact_monthly_income_statement.csv: monetary totals preserved
+[2026-12-10 05:11:10] Dataset validated: fin_fact_monthly_income_statement.csv; 38 records
+[2026-12-10 05:11:10] PASS: Quarterly reporting group coverage
+[2026-12-10 05:11:10] PASS: Quarterly income statement reconciliation failures
+[2026-12-10 05:11:10] Exporting fin_fact_quarterly_income_statement.csv
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: expected record count
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: unique primary keys
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: exported column order
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: CSV record reconciliation
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: CSV content reconciliation
+[2026-12-10 05:11:10] PASS: fin_fact_quarterly_income_statement.csv: monetary totals preserved
+[2026-12-10 05:11:10] Dataset validated: fin_fact_quarterly_income_statement.csv; 13 records
+[2026-12-10 05:11:16] PASS: Annual income statement reconciliation failures
+[2026-12-10 05:11:16] Exporting fin_fact_annual_income_statement.csv
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: expected record count
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: unique primary keys
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: exported column order
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: CSV record reconciliation
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: CSV content reconciliation
+[2026-12-10 05:11:16] PASS: fin_fact_annual_income_statement.csv: monetary totals preserved
+[2026-12-10 05:11:16] Dataset validated: fin_fact_annual_income_statement.csv; 4 records
+[2026-12-10 05:11:29] PASS: Cost centre expense group coverage
+[2026-12-10 05:11:29] PASS: Cost centre expense reconciliation failures
+[2026-12-10 05:11:29] Exporting fin_fact_cost_centre_expenses.csv
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: expected record count
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: unique primary keys
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: PeriodKey orphan records
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: CostCenterKey orphan records
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: exported column order
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: CSV record reconciliation
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: CSV content reconciliation
+[2026-12-10 05:11:29] PASS: fin_fact_cost_centre_expenses.csv: monetary totals preserved
+[2026-12-10 05:11:29] Dataset validated: fin_fact_cost_centre_expenses.csv; 396 records
+[2026-12-10 05:11:29] PASS: Management expense reconciliation failures
+[2026-12-10 05:11:29] Exporting fin_fact_management_expenses.csv
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: expected record count
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: unique primary keys
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: PeriodKey orphan records
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: CostCenterKey orphan records
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: exported column order
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: CSV record reconciliation
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: CSV content reconciliation
+[2026-12-10 05:11:29] PASS: fin_fact_management_expenses.csv: monetary totals preserved
+[2026-12-10 05:11:29] Dataset validated: fin_fact_management_expenses.csv; 1,152 records
+[2026-12-10 05:11:29] PASS: Ledger versus account activity debit
+[2026-12-10 05:11:29] PASS: Ledger versus account activity credit
+[2026-12-10 05:11:29] PASS: Ledger versus trial balance debit
+[2026-12-10 05:11:29] PASS: Ledger versus trial balance credit
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: GrossRevenueMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: GrossRevenueMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: RevenueDeductionsMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: RevenueDeductionsMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: NetRevenueMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: NetRevenueMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: COGSMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: COGSMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: GrossProfitMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: GrossProfitMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: OperatingExpensesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: OperatingExpensesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: OperatingProfitMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: OperatingProfitMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: OtherIncomeMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: OtherIncomeMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: OtherGainsLossesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: OtherGainsLossesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: OtherExpensesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: OtherExpensesMinor
+[2026-12-10 05:11:29] PASS: Monthly versus quarterly: ProfitBeforeTaxMinor
+[2026-12-10 05:11:29] PASS: Monthly versus annual: ProfitBeforeTaxMinor
+[2026-12-10 05:11:29] PASS: Income statement versus cost centre OpEx
+[2026-12-10 05:11:29] PASS: Income statement versus cost centre COGS
+[2026-12-10 05:11:29] PASS: Income statement versus management expenses
+[2026-12-10 05:11:29] PASS: All financial reconciliation comparisons passed
+[2026-12-10 05:11:29] PASS: Analytical dataset count
+[2026-12-10 05:11:29] PASS: Dimension dataset count
+[2026-12-10 05:11:29] PASS: Fact dataset count
+[2026-12-10 05:11:29] PASS: All analytical primary keys valid
+[2026-12-10 05:11:29] PASS: All proposed dimension relationships valid
+[2026-12-10 05:11:29] PASS: Production database record changes
+[2026-12-10 05:11:29] REVIEW: Financial reporting currency remains unconfirmed.
+[2026-12-10 05:11:29] REVIEW: Financial account categories and management expense classifications remain provisional.
+[2026-12-10 05:11:29] REVIEW: Budget and BudgetLine reconciliation remains unresolved. Budget variance is excluded.
+[2026-12-10 05:11:29] REVIEW: Observed reporting periods do not independently establish complete fiscal years.
+[2026-12-10 05:11:29] REVIEW: Calculated profit before tax remains subject to accounting definition approval.
+[2026-12-10 05:11:29] REVIEW: Monthly trial balance represents monthly ledger movements rather than cumulative closing balances.
+[2026-12-10 05:11:29] REVIEW: JournalEntry.TotalAmount accounting definition remains subject to reconciliation.
+[2026-12-10 05:11:29] REVIEW: Actual Excel and Power BI import and calculation testing remains pending.
+[2026-12-10 05:11:29] REVIEW: Formal business rounding policy remains unapproved.
+[2026-12-10 05:11:29] REVIEW: Quarterly and annual income statement facts are standalone aggregate datasets. They must not be joined directly to a non-unique fiscal month dimension using QuarterKey or FiscalYear.
+[2026-12-10 05:11:29] REVIEW: Transaction, account activity, income statement and cost expense facts represent overlapping financial activity at different grains. Do not sum monetary values across these facts.
+[2026-12-10 05:11:29] REVIEW: The unallocated cost centre member is an analytical dimension member, not an original business entity.
+[2026-12-10 05:11:29] Financial analytical dataset preparation completed.
+[2026-12-10 05:11:29] Read-only database connection closed.
+[2026-12-10 05:11:30] PASS: Production database checksum unchanged
+[2026-12-10 05:11:30] PASS: Final production database sidecars absent
+[2026-12-10 05:11:30] PASS: Published file exists: fin_dim_account.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_dim_account.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_dim_reporting_period.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_dim_reporting_period.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_dim_cost_centre.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_dim_cost_centre.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_general_ledger.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_general_ledger.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_account_activity.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_account_activity.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_monthly_trial_balance.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_monthly_trial_balance.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_monthly_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_monthly_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_quarterly_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_quarterly_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_annual_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_annual_income_statement.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_cost_centre_expenses.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_cost_centre_expenses.csv
+[2026-12-10 05:11:30] PASS: Published file exists: fin_fact_management_expenses.csv
+[2026-12-10 05:11:30] PASS: Published checksum: fin_fact_management_expenses.csv
+[2026-12-10 05:11:30] PASS: Published analytical CSV count
+[2026-12-10 05:11:30] Report saved: 127_financial_dataset_inventory.csv
+[2026-12-10 05:11:30] Report saved: 128_financial_dataset_schema.csv
+[2026-12-10 05:11:30] Report saved: 129_financial_dataset_reconciliation.csv
+[2026-12-10 05:11:30] Report saved: 130_financial_dimension_key_validation.csv
+[2026-12-10 05:11:30] Report saved: 131_financial_dataset_relationships.csv
+[2026-12-10 05:11:30] Report saved: 132_financial_dataset_import_type_mapping.csv
+[2026-12-10 05:11:30] Report saved: 133_financial_dataset_preparation_controls.csv
+[2026-12-10 05:11:30] Report saved: 134_financial_dataset_preparation_exceptions.csv
+[2026-12-10 05:11:30] Documentation saved: Financial_Analytical_Data_Model.md
+[2026-12-10 05:11:30] Report saved: 134_financial_dataset_preparation_exceptions.csv
+[2026-12-10 05:11:30] Summary saved: D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Validation\135_financial_dataset_preparation_summary.txt
+[2026-12-10 05:11:30] Financial analytical dataset preparation passed: True
+[2026-12-10 05:11:30] ======================================================================

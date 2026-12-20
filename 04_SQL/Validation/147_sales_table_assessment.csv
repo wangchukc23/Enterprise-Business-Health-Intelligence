@@ -1,0 +1,26 @@
+﻿Run_ID,Table_Name,Record_Count,Column_Count,Business_Group,Total_Cells,Missing_Cells,Missing_Percentage,Entirely_Empty_Columns,Numeric_Columns,Temporal_Columns,Potential_Monetary_Columns,Primary_Key,Primary_Key_Valid,Proposed_Transaction_Grain,Technical_Profile_Completed,Business_Grain_Approved
+20261210_060949_258938,Customer,220,18,Customer Management,3960,0,0.000000,0,2,0,1,CustomerID,True,One customer master record,True,False
+20261210_060949_258938,SalesOrder,5819,11,Sales and Order Management,64009,5580,8.717524,0,1,2,1,SalesOrderID,True,One sales order header,True,False
+20261210_060949_258938,SalesOrderLine,22269,13,Sales and Order Management,289497,42718,14.755939,0,5,0,2,SalesOrderLineID,True,One sales order line,True,False
+20261210_060949_258938,SalesInvoice,20914,12,Sales and Order Management,250968,911,0.362994,0,4,3,3,SalesInvoiceID,True,One sales invoice header,True,False
+20261210_060949_258938,SalesInvoiceLine,27933,15,Sales and Order Management,418995,54122,12.917099,0,5,0,2,SalesInvoiceLineID,True,One sales invoice line,True,False
+20261210_060949_258938,Shipment,9707,11,Shipment and Fulfilment,106777,392,0.367120,0,2,2,2,ShipmentID,True,One shipment header,True,False
+20261210_060949_258938,ShipmentLine,27503,7,Shipment and Fulfilment,192521,0,0.000000,0,2,0,1,ShipmentLineID,True,One shipment line,True,False
+20261210_060949_258938,SalesReturn,612,9,Returns and Refunds,5508,0,0.000000,0,0,1,0,SalesReturnID,True,One sales return header,True,False
+20261210_060949_258938,SalesReturnLine,637,7,Returns and Refunds,4459,0,0.000000,0,2,0,1,SalesReturnLineID,True,One sales return line,True,False
+20261210_060949_258938,CreditMemo,612,14,Returns and Refunds,8568,0,0.000000,0,4,2,3,CreditMemoID,True,One credit memo header,True,False
+20261210_060949_258938,CreditMemoLine,637,14,Returns and Refunds,8918,1205,13.511998,0,5,0,2,CreditMemoLineID,True,One credit memo line,True,False
+20261210_060949_258938,CustomerRefund,222,10,Returns and Refunds,2220,0,0.000000,0,1,2,1,CustomerRefundID,True,One customer refund record,True,False
+20261210_060949_258938,ServiceEngagement,239,12,Service Management,2868,0,0.000000,0,2,2,0,ServiceEngagementID,True,One service engagement,True,False
+20261210_060949_258938,ServiceEngagementAssignment,561,6,Service Management,3366,0,0.000000,0,1,0,0,ServiceEngagementAssignmentID,True,One service engagement assignment,True,False
+20261210_060949_258938,ServiceTimeEntry,2872,12,Service Management,34464,0,0.000000,0,4,2,2,ServiceTimeEntryID,True,One service time entry,True,False
+20261210_060949_258938,ServiceBillingLine,439,9,Service Management,3951,0,0.000000,0,3,2,1,ServiceBillingLineID,True,One service billing line,True,False
+20261210_060949_258938,PromotionProgram,9,13,Pricing and Promotions,117,18,15.384615,0,1,3,0,PromotionID,True,One promotion program,True,False
+20261210_060949_258938,PriceList,14,11,Pricing and Promotions,154,7,4.545455,0,0,3,0,PriceListID,True,One price list header,True,False
+20261210_060949_258938,PriceListLine,2346,7,Pricing and Promotions,16422,0,0.000000,0,3,0,2,PriceListLineID,True,One price list line,True,False
+20261210_060949_258938,PriceOverrideApproval,412,13,Pricing and Promotions,5356,6,0.112024,0,3,2,3,PriceOverrideApprovalID,True,One price override approval,True,False
+20261210_060949_258938,SalesCommissionAccrual,27933,17,Sales Commissions,474861,0,0.000000,0,3,2,2,SalesCommissionAccrualID,True,One sales commission accrual,True,False
+20261210_060949_258938,SalesCommissionAdjustment,637,17,Sales Commissions,10829,0,0.000000,0,3,2,2,SalesCommissionAdjustmentID,True,One sales commission adjustment,True,False
+20261210_060949_258938,SalesCommissionPayment,196,14,Sales Commissions,2744,0,0.000000,0,3,4,3,SalesCommissionPaymentID,True,One commission payment header,True,False
+20261210_060949_258938,SalesCommissionPaymentLine,27795,7,Sales Commissions,194565,0,0.000000,0,1,0,1,SalesCommissionPaymentLineID,True,One commission payment line,True,False
+20261210_060949_258938,SalesCommissionRate,8,9,Sales Commissions,72,0,0.000000,0,1,3,0,SalesCommissionRateID,True,One commission rate record,True,False

@@ -1,0 +1,13 @@
+Metric_ID,Metric_Name,Proposed_Formula,Proposed_Source,Implementation_Status,Business_Formula_Approved,Metric_Validated,SQL_View_Approved
+FIN01,Net operating revenue,Operating and contra revenue credits minus debits,Account | GLEntry,Preliminary formula implemented,False,False,False
+FIN02,Cost of goods sold,COGS debits minus credits,Account | GLEntry,Preliminary formula implemented,False,False,False
+FIN03,Gross profit,FIN01 minus FIN02,FIN01 | FIN02,Preliminary formula implemented,False,False,False
+FIN04,Gross profit margin,FIN03 divided by FIN01 multiplied by 100,FIN01 | FIN03,Preliminary formula implemented,False,False,False
+FIN05,Operating expenses,Operating expense debits minus credits,Account | GLEntry,Preliminary formula implemented,False,False,False
+FIN06,Operating profit,FIN03 minus FIN05,FIN03 | FIN05,Preliminary formula implemented,False,False,False
+FIN07,Budget variance,Actual minus comparable budget,Budget | BudgetLine | GLEntry,Blocked - budget source reconciliation,False,False,False
+FIN08,Accounts receivable,Opening receivables plus net debit movement,Account | GLEntry | SalesInvoice,Pending opening balance and allocation review,False,False,False
+FIN09,Accounts payable,Opening payables plus net credit movement,Account | GLEntry | PurchaseInvoice,Pending opening balance and payment review,False,False,False
+FIN10,Cash balance,Opening cash plus net debit movement,Account | GLEntry,Pending opening balance review,False,False,False
+FIN11,Outstanding debt,Remaining principal at reporting date,DebtAgreement | DebtScheduleLine,Pending repayment reconciliation,False,False,False
+FIN12,Current ratio,Current assets divided by current liabilities,Account | GLEntry,Pending balance sheet validation,False,False,False

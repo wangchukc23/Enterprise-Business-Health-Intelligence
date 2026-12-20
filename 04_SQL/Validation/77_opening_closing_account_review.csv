@@ -1,0 +1,153 @@
+JournalEntryID,EntryType,Journal_Classification,AccountNumber,AccountName,AccountType,AccountSubType,Ledger_Record_Count,Exact_Debit_Total,Exact_Credit_Total,Proposed_PnL_Treatment,Business_Treatment_Approved
+1,Opening,Opening,1010,Cash and Cash Equivalents,Asset,Current Asset,1,2096371.12,0.00,Exclude from period earnings,False
+1,Opening,Opening,1020,Accounts Receivable,Asset,Current Asset,1,380000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1040,Inventory - Finished Goods,Asset,Current Asset,1,4111795.76,0.00,Exclude from period earnings,False
+1,Opening,Opening,1045,Inventory - Materials and Packaging,Asset,Current Asset,1,3587025.70,0.00,Exclude from period earnings,False
+1,Opening,Opening,1050,Prepaid Expenses,Asset,Current Asset,1,60000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1110,Furniture and Fixtures,Asset,Fixed Asset,1,420000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1120,Warehouse Equipment,Asset,Fixed Asset,1,642000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1130,Office Equipment,Asset,Fixed Asset,1,360000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1150,Accumulated Depreciation - Furniture and Fixtures,Asset,Contra Fixed Asset,1,0.00,105000.00,Exclude from period earnings,False
+1,Opening,Opening,1160,Accumulated Depreciation - Warehouse Equipment,Asset,Contra Fixed Asset,1,0.00,160000.00,Exclude from period earnings,False
+1,Opening,Opening,1170,Accumulated Depreciation - Office Equipment,Asset,Contra Fixed Asset,1,0.00,76000.00,Exclude from period earnings,False
+1,Opening,Opening,1185,Manufacturing Equipment,Asset,Fixed Asset,1,2160000.00,0.00,Exclude from period earnings,False
+1,Opening,Opening,1186,Accumulated Depreciation - Manufacturing Equipment,Asset,Contra Fixed Asset,1,0.00,516000.00,Exclude from period earnings,False
+1,Opening,Opening,2010,Accounts Payable,Liability,Current Liability,1,0.00,2096371.12,Exclude from period earnings,False
+1,Opening,Opening,2030,Accrued Payroll,Liability,Current Liability,1,0.00,95000.00,Exclude from period earnings,False
+1,Opening,Opening,2040,Accrued Expenses,Liability,Current Liability,1,0.00,85000.00,Exclude from period earnings,False
+1,Opening,Opening,3010,Common Stock,Equity,Equity,1,0.00,500000.00,Exclude from period earnings,False
+1,Opening,Opening,3030,Retained Earnings,Equity,Equity,1,0.00,10183821.46,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4010,Sales Revenue - Furniture,Revenue,Operating Revenue,1,15673061.54,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4020,Sales Revenue - Lighting,Revenue,Operating Revenue,1,5341114.32,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4030,Sales Revenue - Textiles,Revenue,Operating Revenue,1,3317831.17,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4040,Sales Revenue - Accessories,Revenue,Operating Revenue,1,1935971.80,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4050,Freight Revenue,Revenue,Operating Revenue,1,190813.53,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4060,Sales Returns and Allowances,Revenue,Contra Revenue,1,0.00,145655.35,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,4080,Sales Revenue - Design Services,Revenue,Operating Revenue,1,1045095.60,0.00,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5010,COGS - Furniture,Expense,COGS,1,0.00,8866235.22,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5020,COGS - Lighting,Expense,COGS,1,0.00,2821093.04,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5030,COGS - Textiles,Expense,COGS,1,0.00,1666450.44,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5040,COGS - Accessories,Expense,COGS,1,0.00,961753.47,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5050,Freight-Out Expense,Expense,COGS,1,0.00,464570.60,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5060,Purchase Price Variance,Expense,COGS,1,0.00,106406.50,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,5080,Manufacturing Variance,Expense,COGS,1,0.00,1317927.32,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6010,Salaries Expense - Sales,Expense,Operating Expense,1,0.00,354038.58,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6020,Salaries Expense - Warehouse,Expense,Operating Expense,1,0.00,289829.59,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6030,Salaries Expense - Administration,Expense,Operating Expense,1,0.00,314667.99,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6040,Salaries Expense - Customer Service,Expense,Operating Expense,1,0.00,182985.87,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6050,Salaries Expense - Executive,Expense,Operating Expense,1,0.00,696591.75,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6060,Payroll Taxes and Benefits,Expense,Operating Expense,1,0.00,405420.84,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6070,Rent Expense - Warehouse,Expense,Operating Expense,1,0.00,268131.51,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6080,Rent Expense - Office,Expense,Operating Expense,1,0.00,199394.12,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6090,Utilities Expense,Expense,Operating Expense,1,0.00,112749.33,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6100,Insurance Expense,Expense,Operating Expense,1,0.00,51078.21,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6110,Office Supplies Expense,Expense,Operating Expense,1,0.00,69006.65,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6120,Repairs and Maintenance Expense,Expense,Operating Expense,1,0.00,120169.91,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6130,Depreciation Expense,Expense,Operating Expense,1,0.00,232837.47,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6140,IT and Software Expense,Expense,Operating Expense,1,0.00,66845.59,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6150,Marketing and Promotion Expense,Expense,Operating Expense,1,0.00,336045.71,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6160,Travel and Entertainment Expense,Expense,Operating Expense,1,0.00,105307.69,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6180,Professional Fees Expense,Expense,Operating Expense,1,0.00,54727.65,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6190,Bank Fees Expense,Expense,Operating Expense,1,0.00,39582.60,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6200,Miscellaneous Administrative Expense,Expense,Operating Expense,1,0.00,90516.66,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6210,Warehouse Supplies Expense,Expense,Operating Expense,1,0.00,101432.58,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6220,Research and Development Expense,Expense,Operating Expense,1,0.00,276298.85,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6230,Salaries Expense - Purchasing,Expense,Operating Expense,1,0.00,314614.75,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6240,Salaries Expense - Marketing,Expense,Operating Expense,1,0.00,238227.25,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6250,Salaries Expense - Research and Development,Expense,Operating Expense,1,0.00,171085.75,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6280,Salaries Expense - Design Services,Expense,Operating Expense,1,0.00,422851.98,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,6290,Sales Commission Expense,Expense,Operating Expense,1,0.00,519294.61,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,7030,Interest Expense,Expense,Other Expense,1,0.00,9754.26,Exclude from period earnings,False
+846,Year-End Close - P&L to Income Summary,Closing,8010,Income Summary,Equity,Closing,1,0.00,5110308.27,Exclude from period earnings,False
+847,Year-End Close - Income Summary to Retained Earnings,Closing,3030,Retained Earnings,Equity,Equity,1,0.00,5110308.27,Exclude from period earnings,False
+847,Year-End Close - Income Summary to Retained Earnings,Closing,8010,Income Summary,Equity,Closing,1,5110308.27,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4010,Sales Revenue - Furniture,Revenue,Operating Revenue,1,17482550.65,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4020,Sales Revenue - Lighting,Revenue,Operating Revenue,1,5500216.79,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4030,Sales Revenue - Textiles,Revenue,Operating Revenue,1,3183845.23,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4040,Sales Revenue - Accessories,Revenue,Operating Revenue,1,1944790.34,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4050,Freight Revenue,Revenue,Operating Revenue,1,213499.96,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4060,Sales Returns and Allowances,Revenue,Contra Revenue,1,0.00,201104.38,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,4080,Sales Revenue - Design Services,Revenue,Operating Revenue,1,1261365.95,0.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5010,COGS - Furniture,Expense,COGS,1,0.00,9829267.90,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5020,COGS - Lighting,Expense,COGS,1,0.00,2927326.41,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5030,COGS - Textiles,Expense,COGS,1,0.00,1632998.66,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5040,COGS - Accessories,Expense,COGS,1,0.00,951820.68,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5050,Freight-Out Expense,Expense,COGS,1,0.00,499693.97,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5060,Purchase Price Variance,Expense,COGS,1,0.00,130747.46,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,5080,Manufacturing Variance,Expense,COGS,1,0.00,1861950.08,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6010,Salaries Expense - Sales,Expense,Operating Expense,1,0.00,397632.04,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6020,Salaries Expense - Warehouse,Expense,Operating Expense,1,0.00,304676.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6030,Salaries Expense - Administration,Expense,Operating Expense,1,0.00,320887.13,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6040,Salaries Expense - Customer Service,Expense,Operating Expense,1,0.00,186583.06,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6050,Salaries Expense - Executive,Expense,Operating Expense,1,0.00,724455.42,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6060,Payroll Taxes and Benefits,Expense,Operating Expense,1,0.00,429592.28,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6070,Rent Expense - Warehouse,Expense,Operating Expense,1,0.00,276785.69,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6080,Rent Expense - Office,Expense,Operating Expense,1,0.00,208184.22,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6090,Utilities Expense,Expense,Operating Expense,1,0.00,115189.74,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6100,Insurance Expense,Expense,Operating Expense,1,0.00,53156.04,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6110,Office Supplies Expense,Expense,Operating Expense,1,0.00,71951.71,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6120,Repairs and Maintenance Expense,Expense,Operating Expense,1,0.00,122794.98,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6130,Depreciation Expense,Expense,Operating Expense,1,0.00,246923.80,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6140,IT and Software Expense,Expense,Operating Expense,1,0.00,69260.31,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6150,Marketing and Promotion Expense,Expense,Operating Expense,1,0.00,349212.24,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6160,Travel and Entertainment Expense,Expense,Operating Expense,1,0.00,111165.53,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6180,Professional Fees Expense,Expense,Operating Expense,1,0.00,58695.10,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6190,Bank Fees Expense,Expense,Operating Expense,1,0.00,40106.97,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6200,Miscellaneous Administrative Expense,Expense,Operating Expense,1,0.00,93981.92,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6210,Warehouse Supplies Expense,Expense,Operating Expense,1,0.00,104291.33,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6220,Research and Development Expense,Expense,Operating Expense,1,0.00,281635.96,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6230,Salaries Expense - Purchasing,Expense,Operating Expense,1,0.00,322380.68,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6240,Salaries Expense - Marketing,Expense,Operating Expense,1,0.00,247756.34,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6250,Salaries Expense - Research and Development,Expense,Operating Expense,1,0.00,177929.18,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6280,Salaries Expense - Design Services,Expense,Operating Expense,1,0.00,475133.10,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,6290,Sales Commission Expense,Expense,Operating Expense,1,0.00,565130.78,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,7020,Gain or Loss on Asset Disposal,Revenue,Other Income or Expense,1,0.00,42000.00,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,7030,Interest Expense,Expense,Other Expense,1,0.00,19513.12,Exclude from period earnings,False
+848,Year-End Close - P&L to Income Summary,Closing,8010,Income Summary,Equity,Closing,1,0.00,5134354.71,Exclude from period earnings,False
+849,Year-End Close - Income Summary to Retained Earnings,Closing,3030,Retained Earnings,Equity,Equity,1,0.00,5134354.71,Exclude from period earnings,False
+849,Year-End Close - Income Summary to Retained Earnings,Closing,8010,Income Summary,Equity,Closing,1,5134354.71,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4010,Sales Revenue - Furniture,Revenue,Operating Revenue,1,17398287.56,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4020,Sales Revenue - Lighting,Revenue,Operating Revenue,1,5998649.16,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4030,Sales Revenue - Textiles,Revenue,Operating Revenue,1,3278211.11,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4040,Sales Revenue - Accessories,Revenue,Operating Revenue,1,1872510.62,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4050,Freight Revenue,Revenue,Operating Revenue,1,212820.03,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4060,Sales Returns and Allowances,Revenue,Contra Revenue,1,0.00,242764.56,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,4080,Sales Revenue - Design Services,Revenue,Operating Revenue,1,1213344.00,0.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5010,COGS - Furniture,Expense,COGS,1,0.00,9946838.67,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5020,COGS - Lighting,Expense,COGS,1,0.00,3173782.65,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5030,COGS - Textiles,Expense,COGS,1,0.00,1645532.63,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5040,COGS - Accessories,Expense,COGS,1,0.00,913367.95,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5050,Freight-Out Expense,Expense,COGS,1,0.00,513133.49,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5060,Purchase Price Variance,Expense,COGS,1,0.00,176011.36,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,5080,Manufacturing Variance,Expense,COGS,1,0.00,2265636.88,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6010,Salaries Expense - Sales,Expense,Operating Expense,1,0.00,397632.04,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6020,Salaries Expense - Warehouse,Expense,Operating Expense,1,0.00,303695.45,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6030,Salaries Expense - Administration,Expense,Operating Expense,1,0.00,329526.94,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6040,Salaries Expense - Customer Service,Expense,Operating Expense,1,0.00,196469.38,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6050,Salaries Expense - Executive,Expense,Operating Expense,1,0.00,724455.42,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6060,Payroll Taxes and Benefits,Expense,Operating Expense,1,0.00,427853.43,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6070,Rent Expense - Warehouse,Expense,Operating Expense,1,0.00,288065.60,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6080,Rent Expense - Office,Expense,Operating Expense,1,0.00,216179.72,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6090,Utilities Expense,Expense,Operating Expense,1,0.00,120547.47,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6100,Insurance Expense,Expense,Operating Expense,1,0.00,54010.25,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6110,Office Supplies Expense,Expense,Operating Expense,1,0.00,77966.55,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6120,Repairs and Maintenance Expense,Expense,Operating Expense,1,0.00,123912.01,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6130,Depreciation Expense,Expense,Operating Expense,1,0.00,272578.56,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6140,IT and Software Expense,Expense,Operating Expense,1,0.00,72961.21,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6150,Marketing and Promotion Expense,Expense,Operating Expense,1,0.00,368288.44,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6160,Travel and Entertainment Expense,Expense,Operating Expense,1,0.00,115924.21,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6180,Professional Fees Expense,Expense,Operating Expense,1,0.00,60156.54,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6190,Bank Fees Expense,Expense,Operating Expense,1,0.00,42635.95,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6200,Miscellaneous Administrative Expense,Expense,Operating Expense,1,0.00,97880.07,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6210,Warehouse Supplies Expense,Expense,Operating Expense,1,0.00,109786.82,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6220,Research and Development Expense,Expense,Operating Expense,1,0.00,292601.64,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6230,Salaries Expense - Purchasing,Expense,Operating Expense,1,0.00,326306.50,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6240,Salaries Expense - Marketing,Expense,Operating Expense,1,0.00,242283.47,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6250,Salaries Expense - Research and Development,Expense,Operating Expense,1,0.00,172416.10,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6280,Salaries Expense - Design Services,Expense,Operating Expense,1,0.00,471214.88,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,6290,Sales Commission Expense,Expense,Operating Expense,1,0.00,566347.93,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,7020,Gain or Loss on Asset Disposal,Revenue,Other Income or Expense,1,0.00,92500.00,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,7030,Interest Expense,Expense,Other Expense,1,0.00,28946.47,Exclude from period earnings,False
+850,Year-End Close - P&L to Income Summary,Closing,8010,Income Summary,Equity,Closing,1,0.00,4503611.24,Exclude from period earnings,False
+851,Year-End Close - Income Summary to Retained Earnings,Closing,3030,Retained Earnings,Equity,Equity,1,0.00,4503611.24,Exclude from period earnings,False
+851,Year-End Close - Income Summary to Retained Earnings,Closing,8010,Income Summary,Equity,Closing,1,4503611.24,0.00,Exclude from period earnings,False

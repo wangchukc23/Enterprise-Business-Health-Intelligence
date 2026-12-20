@@ -1,0 +1,5 @@
+Database_Name,Database_Path,Size_MB,Total_Tables,Business_Tables,Business_Records,Ledger_Records,Financial_Views,Integrity_Passed,Foreign_Key_Violations,Recovery_Candidate,Error
+before_financial_views_20261209_190317_708806.db,D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\before_financial_views_20261209_190317_708806.db,271.34,85,82,2270230,815921,0,True,0,True,
+before_financial_views_20261209_192332_387348.db,D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\before_financial_views_20261209_192332_387348.db,0.01,0,0,0,0,0,True,0,False,
+enterprise_business_health_before_loading_20261209_052126_842711.db,D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\Backups\enterprise_business_health_before_loading_20261209_052126_842711.db,0.02,3,0,0,0,0,True,0,False,
+enterprise_business_health.db,D:\Academic\Project\Enterprise_Business_Health_Intelligence\04_SQL\Database\enterprise_business_health.db,0.01,0,0,0,0,0,True,0,False,

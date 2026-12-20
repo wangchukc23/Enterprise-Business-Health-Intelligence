@@ -1,0 +1,105 @@
+﻿Phase,Validation_Control,Expected_Result,Actual_Result,Passed
+Preimplementation checks,Required file: enterprise_business_health.db,True,True,True
+Preimplementation checks,Required file: enterprise_business_health_dev.db,True,True,True
+Preimplementation checks,Required file: 64_financial_account_mapping.csv,True,True,True
+Preimplementation checks,Required file: 97_financial_view_development_summary.txt,True,True,True
+Preimplementation checks,Required file: 64_processed_dataset_manifest.csv,True,True,True
+Preimplementation checks,Separate database files,False,False,True
+Preimplementation checks,Stage 12D previously passed,True,True,True
+Preimplementation checks,Stage 12D committed eight views,True,True,True
+Preimplementation checks,Original database sidecars absent,[],[],True
+Preimplementation checks,Development database sidecars absent,[],[],True
+Preimplementation checks,Original certified checksum,09830195C350F6175CFA194C5E91B957872328D514D6FFCD9781BD9DC02BC988,09830195C350F6175CFA194C5E91B957872328D514D6FFCD9781BD9DC02BC988,True
+Preimplementation checks,Original connection query-only,1,1,True
+Preimplementation checks,Development connection query-only,1,1,True
+Database integrity,Original database integrity,"[('ok',)]","[('ok',)]",True
+Database integrity,Original foreign-key violations,0,0,True
+Database integrity,Development database integrity,"[('ok',)]","[('ok',)]",True
+Database integrity,Development foreign-key violations,0,0,True
+Database integrity,Original financial views,[],[],True
+Database integrity,Development financial view inventory,"['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']","['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']",True
+Database integrity,Development total view inventory,"['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']","['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']",True
+Business data preservation,Manifest table count,82,82,True
+Business data preservation,Manifest unique table count,82,82,True
+Business data preservation,Original business table inventory,True,True,True
+Business data preservation,Development table inventory preserved,"['Account', 'AttendanceException', 'BillOfMaterial', 'BillOfMaterialLine', 'Budget', 'BudgetLine', 'CashReceipt', 'CashReceiptApplication', 'CostCenter', 'CreditMemo', 'CreditMemoLine', 'Customer', 'CustomerRefund', 'DebtAgreement', 'DebtScheduleLine', 'DemandForecast', 'DisbursementPayment', 'Employee', 'EmployeeAbsence', 'EmployeeShiftAssignment', 'EmployeeShiftRoster', 'FixedAsset', 'FixedAssetEvent', 'GLEntry', 'GoodsReceipt', 'GoodsReceiptLine', 'InventoryPolicy', 'Item', 'JournalEntry', 'LaborTimeEntry', 'MaterialIssue', 'MaterialIssueLine', 'MaterialRequirementPlan', 'OvertimeApproval', 'PayrollLiabilityRemittance', 'PayrollPayment', 'PayrollPeriod', 'PayrollRegister', 'PayrollRegisterLine', 'PriceList', 'PriceListLine', 'PriceOverrideApproval', 'ProductionCompletion', 'ProductionCompletionLine', 'PromotionProgram', 'PurchaseInvoice', 'PurchaseInvoiceLine', 'PurchaseOrder', 'PurchaseOrderLine', 'PurchaseRequisition', 'RoughCutCapacityPlan', 'Routing', 'RoutingOperation', 'SalesCommissionAccrual', 'SalesCommissionAdjustment', 'SalesCommissionPayment', 'SalesCommissionPaymentLine', 'SalesCommissionRate', 'SalesInvoice', 'SalesInvoiceLine', 'SalesOrder', 'SalesOrderLine', 'SalesReturn', 'SalesReturnLine', 'ServiceBillingLine', 'ServiceEngagement', 'ServiceEngagementAssignment', 'ServiceTimeEntry', 'ShiftDefinition', 'Shipment', 'ShipmentLine', 'Supplier', 'SupplyPlanRecommendation', 'TimeClockEntry', 'TimeClockPunch', 'Warehouse', 'WorkCenter', 'WorkCenterCalendar', 'WorkOrder', 'WorkOrderClose', 'WorkOrderOperation', 'WorkOrderOperationSchedule', 'audit_data_loading', 'audit_database_validation', 'audit_project_metadata']","['Account', 'AttendanceException', 'BillOfMaterial', 'BillOfMaterialLine', 'Budget', 'BudgetLine', 'CashReceipt', 'CashReceiptApplication', 'CostCenter', 'CreditMemo', 'CreditMemoLine', 'Customer', 'CustomerRefund', 'DebtAgreement', 'DebtScheduleLine', 'DemandForecast', 'DisbursementPayment', 'Employee', 'EmployeeAbsence', 'EmployeeShiftAssignment', 'EmployeeShiftRoster', 'FixedAsset', 'FixedAssetEvent', 'GLEntry', 'GoodsReceipt', 'GoodsReceiptLine', 'InventoryPolicy', 'Item', 'JournalEntry', 'LaborTimeEntry', 'MaterialIssue', 'MaterialIssueLine', 'MaterialRequirementPlan', 'OvertimeApproval', 'PayrollLiabilityRemittance', 'PayrollPayment', 'PayrollPeriod', 'PayrollRegister', 'PayrollRegisterLine', 'PriceList', 'PriceListLine', 'PriceOverrideApproval', 'ProductionCompletion', 'ProductionCompletionLine', 'PromotionProgram', 'PurchaseInvoice', 'PurchaseInvoiceLine', 'PurchaseOrder', 'PurchaseOrderLine', 'PurchaseRequisition', 'RoughCutCapacityPlan', 'Routing', 'RoutingOperation', 'SalesCommissionAccrual', 'SalesCommissionAdjustment', 'SalesCommissionPayment', 'SalesCommissionPaymentLine', 'SalesCommissionRate', 'SalesInvoice', 'SalesInvoiceLine', 'SalesOrder', 'SalesOrderLine', 'SalesReturn', 'SalesReturnLine', 'ServiceBillingLine', 'ServiceEngagement', 'ServiceEngagementAssignment', 'ServiceTimeEntry', 'ShiftDefinition', 'Shipment', 'ShipmentLine', 'Supplier', 'SupplyPlanRecommendation', 'TimeClockEntry', 'TimeClockPunch', 'Warehouse', 'WorkCenter', 'WorkCenterCalendar', 'WorkOrder', 'WorkOrderClose', 'WorkOrderOperation', 'WorkOrderOperationSchedule', 'audit_data_loading', 'audit_database_validation', 'audit_project_metadata']",True
+Business data preservation,Original total table count,85,85,True
+Business data preservation,Existing database schema preserved,True,True,True
+Business data preservation,Business records preserved,2270230,2270230,True
+Business data preservation,Business columns preserved,922,922,True
+Business data preservation,All original tables preserved,True,True,True
+Account mapping validation,Account mapping count,104,104,True
+Account mapping validation,Unique account mapping identifiers,104,104,True
+Account mapping validation,Original account records,104,104,True
+Account mapping validation,vw_fin_account_mapping: record count,104,104,True
+Account mapping validation,vw_fin_account_mapping: mismatches,0,0,True
+Journal classification validation,Original journal records,851,851,True
+Journal classification validation,Opening journals,1,1,True
+Journal classification validation,Closing journals,6,6,True
+Journal classification validation,Ordinary journals,844,844,True
+Journal classification validation,vw_fin_journal_classification: record count,851,851,True
+Journal classification validation,vw_fin_journal_classification: mismatches,0,0,True
+General ledger reconciliation,vw_fin_general_ledger: record count,815921,815921,True
+General ledger reconciliation,vw_fin_general_ledger: mismatches,0,0,True
+General ledger reconciliation,Original general ledger records,815921,815921,True
+General ledger reconciliation,Original exact debit total,73194990831,73194990831,True
+General ledger reconciliation,Original exact credit total,73194990831,73194990831,True
+General ledger reconciliation,View exact debit total,73194990831,73194990831,True
+General ledger reconciliation,View exact credit total,73194990831,73194990831,True
+General ledger reconciliation,Original ledger balance,0,0,True
+General ledger reconciliation,View ledger balance,0,0,True
+General ledger reconciliation,Monetary conversion mismatches,0,0,True
+General ledger reconciliation,Opening ledger records,18,18,True
+General ledger reconciliation,Closing ledger records,134,134,True
+General ledger reconciliation,Ledger classifications preserved,"{'Opening': 18, 'Ordinary': 815769, 'Closing': 134}","{'Opening': 18, 'Ordinary': 815769, 'Closing': 134}",True
+General ledger reconciliation,Unmatched journal records,0,0,True
+General ledger reconciliation,Unmatched account records,0,0,True
+General ledger reconciliation,Unmatched cost centre records,0,0,True
+General ledger reconciliation,Unallocated cost centre records,115623,115623,True
+General ledger reconciliation,Journal posting date mismatches,0,0,True
+General ledger reconciliation,Journal voucher number mismatches,0,0,True
+General ledger reconciliation,Distinct journals linked to ledger,851,851,True
+General ledger reconciliation,Journal-linked ledger records,2821,2821,True
+General ledger reconciliation,Unbalanced individual journals,0,0,True
+Account activity validation,Independent account-period groups,2247,2247,True
+Account activity validation,vw_fin_account_activity: record count,2247,2247,True
+Account activity validation,vw_fin_account_activity: mismatches,0,0,True
+Account activity validation,Account activity debit reconciliation,73194990831,73194990831,True
+Account activity validation,Account activity credit reconciliation,73194990831,73194990831,True
+Account activity validation,Account movement classification differences,0,0,True
+Monthly trial balance validation,Independent monthly trial balance groups,38,38,True
+Monthly trial balance validation,Unbalanced monthly periods,0,0,True
+Monthly trial balance validation,vw_fin_monthly_trial_balance: record count,38,38,True
+Monthly trial balance validation,vw_fin_monthly_trial_balance: mismatches,0,0,True
+Monthly income statement validation,Independent monthly income statements,38,38,True
+Monthly income statement validation,vw_fin_monthly_income_statement: record count,38,38,True
+Monthly income statement validation,vw_fin_monthly_income_statement: mismatches,0,0,True
+Annual income statement validation,Independent annual reporting groups,4,4,True
+Annual income statement validation,vw_fin_annual_income_statement: record count,4,4,True
+Annual income statement validation,vw_fin_annual_income_statement: mismatches,0,0,True
+Annual income statement validation,Monthly-to-annual reconciliation: GrossRevenueMinor,8706397936,8706397936,True
+Annual income statement validation,Monthly-to-annual reconciliation: RevenueDeductionsMinor,58952429,58952429,True
+Annual income statement validation,Monthly-to-annual reconciliation: COGSMinor,5267254538,5267254538,True
+Annual income statement validation,Monthly-to-annual reconciliation: OperatingExpensesMinor,1886092162,1886092162,True
+Annual income statement validation,Monthly-to-annual reconciliation: OtherIncomeMinor,0,0,True
+Annual income statement validation,Monthly-to-annual reconciliation: OtherGainsLossesMinor,-13450000,-13450000,True
+Annual income statement validation,Monthly-to-annual reconciliation: OtherExpensesMinor,5821385,5821385,True
+Annual income statement validation,Monthly-to-annual reconciliation: NetRevenueMinor,8647445507,8647445507,True
+Annual income statement validation,Monthly-to-annual reconciliation: GrossProfitMinor,3380190969,3380190969,True
+Annual income statement validation,Monthly-to-annual reconciliation: OperatingProfitMinor,1494098807,1494098807,True
+Annual income statement validation,Monthly-to-annual reconciliation: ProfitBeforeTaxMinor,1474827422,1474827422,True
+Annual earnings reconciliation,Recorded earnings transfer journals,3,3,True
+Annual earnings reconciliation,Recorded earnings transfer total,1474827422,1474827422,True
+Cost centre expense validation,vw_fin_cost_centre_expenses: record count,396,396,True
+Cost centre expense validation,vw_fin_cost_centre_expenses: mismatches,0,0,True
+Cost centre expense validation,Cost centre monthly reconciliation failures,0,0,True
+Cost centre expense validation,Total operating expenses reconciliation,1886092162,1886092162,True
+Cost centre expense validation,Total cost of goods sold reconciliation,5267254538,5267254538,True
+Final technical controls,All eight financial views independently validated,"['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']","['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']",True
+Final technical controls,Original connection data changes,0,0,True
+Final technical controls,Development connection data changes,0,0,True
+Final technical controls,Signed 64-bit financial aggregation safety,True,True,True
+Final database protection,Original database unchanged,True,True,True
+Final database protection,Development database unchanged,True,True,True
+Final database protection,Final original database sidecars,[],[],True
+Final database protection,Final development database sidecars,[],[],True

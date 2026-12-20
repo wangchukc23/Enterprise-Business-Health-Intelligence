@@ -1,0 +1,3 @@
+Candidate,Ledger_Key,Journal_Key,Ledger_Records,Matched_Records,Unmatched_Records,Matched_Journals,Unmatched_Journals,Posting_Date_Mismatches,Match_Rate_Percentage,Row_Count_Preserved,Technical_Join_Passed,Selected_For_Further_Review
+A,SourceDocumentID,JournalEntryID,2821,2821,0,851,0,0,100.0,True,True,True
+B,VoucherNumber,EntryNumber,2821,2821,0,851,0,0,100.0,True,True,False

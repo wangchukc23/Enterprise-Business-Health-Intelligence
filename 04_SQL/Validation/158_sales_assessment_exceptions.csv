@@ -1,0 +1,19 @@
+﻿Run_ID,Phase,Priority,Issue
+20261210_060949_258938,Preliminary financial reconciliation,Review,SalesReturn: monetary measure requires mapping.
+20261210_060949_258938,Preliminary financial reconciliation,Review,ServiceBillingLine: reporting date requires mapping.
+20261210_060949_258938,Business review requirements,Review,"Sales orders, invoices and recognised revenue are distinct measures."
+20261210_060949_258938,Business review requirements,Review,Header and line monetary amounts must not be combined without reconciliation.
+20261210_060949_258938,Business review requirements,Review,Transaction status eligibility requires business definition.
+20261210_060949_258938,Business review requirements,Review,Customer activity includes all observed matched orders without approved status filters.
+20261210_060949_258938,Business review requirements,Review,Customer retention requires comparable periods and approved customer cohorts.
+20261210_060949_258938,Business review requirements,Review,"Discount rates, amounts and unit prices require separate aggregation treatment."
+20261210_060949_258938,Business review requirements,Review,"Returns, credit memos and refunds may represent overlapping commercial events."
+20261210_060949_258938,Business review requirements,Review,Partial shipments and cancelled quantities require fulfilment treatment.
+20261210_060949_258938,Business review requirements,Review,Service billing may overlap with invoice revenue.
+20261210_060949_258938,Business review requirements,Review,"Commission accruals, adjustments and payments represent different transaction stages."
+20261210_060949_258938,Business review requirements,Review,Observed reporting periods do not establish complete fiscal years.
+20261210_060949_258938,Business review requirements,Review,Financial reporting currency remains unconfirmed.
+20261210_060949_258938,Business review requirements,Review,Same-name identifier matches do not establish approved analytical joins.
+20261210_060949_258938,Business review requirements,Review,Monetary scaling compatibility does not establish a formal rounding policy.
+20261210_060949_258938,Business review requirements,Review,Customer order concentration is not equivalent to customer revenue concentration.
+20261210_060949_258938,Business review requirements,Review,The causes of the 2026 profitability decline have not yet been established.

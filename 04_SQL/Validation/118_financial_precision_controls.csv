@@ -1,0 +1,59 @@
+﻿Run_ID,Phase,Validation_Control,Expected_Result,Actual_Result,Passed
+20261210_045902_902821,Prerequisite validation,Production database exists,True,True,True
+20261210_045902_902821,Prerequisite validation,Production promotion summary exists,True,True,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Controlled promotion passed,True,True,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Production database promotion performed,True,True,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Validation controls failed,0,0,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Critical exceptions,0,0,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Financial views promoted,8,8,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Original backup preserved,True,True,True
+20261210_045902_902821,Prerequisite validation,Stage 12F: Development database unchanged,True,True,True
+20261210_045902_902821,Prerequisite validation,Production database sidecars absent,[],[],True
+20261210_045902_902821,Prerequisite validation,Certified production database checksum,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,True
+20261210_045902_902821,Prerequisite validation,Promotion summary checksum agrees,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,True
+20261210_045902_902821,Database integrity,Read-only query protection enabled,1,1,True
+20261210_045902_902821,Database integrity,Database integrity,['ok'],['ok'],True
+20261210_045902_902821,Database integrity,Foreign-key violations,0,0,True
+20261210_045902_902821,Database integrity,Financial view inventory,"['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']","['vw_fin_account_activity', 'vw_fin_account_mapping', 'vw_fin_annual_income_statement', 'vw_fin_cost_centre_expenses', 'vw_fin_general_ledger', 'vw_fin_journal_classification', 'vw_fin_monthly_income_statement', 'vw_fin_monthly_trial_balance']",True
+20261210_045902_902821,Financial classification preparation,Unique financial account mappings,104,104,True
+20261210_045902_902821,Financial classification preparation,Unique journal classifications,851,851,True
+20261210_045902_902821,Financial classification preparation,Opening journals,1,1,True
+20261210_045902_902821,Financial classification preparation,Closing journals,6,6,True
+20261210_045902_902821,Financial classification preparation,Ordinary journals,844,844,True
+20261210_045902_902821,Transaction-level monetary precision,General ledger records assessed,815921,815921,True
+20261210_045902_902821,Transaction-level monetary precision,Monetary values assessed,1631842,1631842,True
+20261210_045902_902821,Transaction-level monetary precision,Negative debit or credit records,0,0,True
+20261210_045902_902821,Transaction-level monetary precision,Decimal-to-integer roundtrip failures,0,0,True
+20261210_045902_902821,Transaction-level monetary precision,SQLite scaled integer conversion failures,0,0,True
+20261210_045902_902821,Transaction-level monetary precision,Exact general ledger debit,731949908.31,731949908.31,True
+20261210_045902_902821,Transaction-level monetary precision,Exact general ledger credit,731949908.31,731949908.31,True
+20261210_045902_902821,Transaction-level monetary precision,Exact general ledger balance,0,0.00,True
+20261210_045902_902821,Transaction-level monetary precision,Scaled integer debit agrees with Decimal,731949908.31,731949908.31,True
+20261210_045902_902821,Transaction-level monetary precision,Scaled integer credit agrees with Decimal,731949908.31,731949908.31,True
+20261210_045902_902821,Transaction-level monetary precision,Opening ledger records,18,18,True
+20261210_045902_902821,Transaction-level monetary precision,Closing ledger records,134,134,True
+20261210_045902_902821,Transaction-level monetary precision,Ordinary ledger records,815769,815769,True
+20261210_045902_902821,Transaction-level monetary precision,Conservative ledger integer overflow safety,True,True,True
+20261210_045902_902821,Transaction-level monetary precision,Observed fiscal periods,38,38,True
+20261210_045902_902821,Transaction-level monetary precision,Observed fiscal years,4,4,True
+20261210_045902_902821,Monetary aggregation comparison,SQLite exact debit aggregation,73194990831,73194990831,True
+20261210_045902_902821,Monetary aggregation comparison,SQLite exact credit aggregation,73194990831,73194990831,True
+20261210_045902_902821,Monthly trial balance reconciliation,Monthly trial balance record count,38,38,True
+20261210_045902_902821,Monthly trial balance reconciliation,Trial balance period coverage,"[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2024, 5), (2024, 6), (2024, 7), (2024, 8), (2024, 9), (2024, 10), (2024, 11), (2024, 12), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2025, 5), (2025, 6), (2025, 7), (2025, 8), (2025, 9), (2025, 10), (2025, 11), (2025, 12), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2)]","[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2024, 5), (2024, 6), (2024, 7), (2024, 8), (2024, 9), (2024, 10), (2024, 11), (2024, 12), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2025, 5), (2025, 6), (2025, 7), (2025, 8), (2025, 9), (2025, 10), (2025, 11), (2025, 12), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2)]",True
+20261210_045902_902821,Monthly trial balance reconciliation,Monthly trial balance mismatches,0,0,True
+20261210_045902_902821,Monthly financial aggregation,Monthly income statement record count,38,38,True
+20261210_045902_902821,Monthly financial aggregation,Monthly income statement period coverage,"[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2024, 5), (2024, 6), (2024, 7), (2024, 8), (2024, 9), (2024, 10), (2024, 11), (2024, 12), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2025, 5), (2025, 6), (2025, 7), (2025, 8), (2025, 9), (2025, 10), (2025, 11), (2025, 12), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2)]","[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2024, 5), (2024, 6), (2024, 7), (2024, 8), (2024, 9), (2024, 10), (2024, 11), (2024, 12), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2025, 5), (2025, 6), (2025, 7), (2025, 8), (2025, 9), (2025, 10), (2025, 11), (2025, 12), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2)]",True
+20261210_045902_902821,Monthly financial aggregation,Monthly income statement mismatches,0,0,True
+20261210_045902_902821,Quarterly financial aggregation,Quarterly reporting group coverage,"[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2027, 1)]","[(2024, 1), (2024, 2), (2024, 3), (2024, 4), (2025, 1), (2025, 2), (2025, 3), (2025, 4), (2026, 1), (2026, 2), (2026, 3), (2026, 4), (2027, 1)]",True
+20261210_045902_902821,Quarterly financial aggregation,Quarterly aggregation mismatches,0,0,True
+20261210_045902_902821,Annual financial aggregation,Annual income statement record count,4,4,True
+20261210_045902_902821,Annual financial aggregation,Annual reporting year coverage,"[2024, 2025, 2026, 2027]","[2024, 2025, 2026, 2027]",True
+20261210_045902_902821,Annual financial aggregation,Annual aggregation mismatches,0,0,True
+20261210_045902_902821,Cross-platform numeric compatibility,IEEE 754 exact integer range compatibility,True,True,True
+20261210_045902_902821,Cross-platform numeric compatibility,Recommended numeric types compatible,True,True,True
+20261210_045902_902821,Final aggregation controls,Exact monetary aggregation failures,0,0,True
+20261210_045902_902821,Final aggregation controls,Financial ratio validation failures,0,0,True
+20261210_045902_902821,Final aggregation controls,Reporting period reconciliation failures,0,0,True
+20261210_045902_902821,Final aggregation controls,Database record changes,0,0,True
+20261210_045902_902821,Final database protection,Production database checksum unchanged,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0,True
+20261210_045902_902821,Final database protection,Final production database sidecars absent,[],[],True

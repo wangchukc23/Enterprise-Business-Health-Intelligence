@@ -1,0 +1,91 @@
+﻿Run_ID,Table_Name,Column_Name,Observed_Value,Record_Count,Business_Group,Is_Null,Percentage_Of_Table,Eligible_For_KPI,Business_Status_Approved
+20261210_060949_258938,Customer,State,MA,19,Customer Management,False,8.636364,Pending definition,False
+20261210_060949_258938,Customer,State,NY,18,Customer Management,False,8.181818,Pending definition,False
+20261210_060949_258938,Customer,State,IN,16,Customer Management,False,7.272727,Pending definition,False
+20261210_060949_258938,Customer,State,OH,14,Customer Management,False,6.363636,Pending definition,False
+20261210_060949_258938,Customer,State,MI,13,Customer Management,False,5.909091,Pending definition,False
+20261210_060949_258938,Customer,State,FL,13,Customer Management,False,5.909091,Pending definition,False
+20261210_060949_258938,Customer,State,WI,12,Customer Management,False,5.454545,Pending definition,False
+20261210_060949_258938,Customer,State,NJ,12,Customer Management,False,5.454545,Pending definition,False
+20261210_060949_258938,Customer,State,IL,12,Customer Management,False,5.454545,Pending definition,False
+20261210_060949_258938,Customer,State,AZ,12,Customer Management,False,5.454545,Pending definition,False
+20261210_060949_258938,Customer,State,TN,11,Customer Management,False,5.000000,Pending definition,False
+20261210_060949_258938,Customer,State,PA,11,Customer Management,False,5.000000,Pending definition,False
+20261210_060949_258938,Customer,State,NC,11,Customer Management,False,5.000000,Pending definition,False
+20261210_060949_258938,Customer,State,CO,10,Customer Management,False,4.545455,Pending definition,False
+20261210_060949_258938,Customer,State,WA,9,Customer Management,False,4.090909,Pending definition,False
+20261210_060949_258938,Customer,State,OR,8,Customer Management,False,3.636364,Pending definition,False
+20261210_060949_258938,Customer,State,GA,8,Customer Management,False,3.636364,Pending definition,False
+20261210_060949_258938,Customer,State,KY,7,Customer Management,False,3.181818,Pending definition,False
+20261210_060949_258938,Customer,State,CA,4,Customer Management,False,1.818182,Pending definition,False
+20261210_060949_258938,Customer,IsActive,1,211,Customer Management,False,95.909091,Pending definition,False
+20261210_060949_258938,Customer,IsActive,0,9,Customer Management,False,4.090909,Pending definition,False
+20261210_060949_258938,SalesOrder,Status,Closed,5289,Sales and Order Management,False,90.891906,Pending definition,False
+20261210_060949_258938,SalesOrder,Status,Invoiced,337,Sales and Order Management,False,5.791373,Pending definition,False
+20261210_060949_258938,SalesOrder,Status,Partially Invoiced,142,Sales and Order Management,False,2.440282,Pending definition,False
+20261210_060949_258938,SalesOrder,Status,Backordered,38,Sales and Order Management,False,0.653033,Pending definition,False
+20261210_060949_258938,SalesOrder,Status,Open,13,Sales and Order Management,False,0.223406,Pending definition,False
+20261210_060949_258938,SalesOrderLine,PricingMethod,Segment Price List,19808,Sales and Order Management,False,88.948763,Pending definition,False
+20261210_060949_258938,SalesOrderLine,PricingMethod,Customer Price List,1813,Sales and Order Management,False,8.141362,Pending definition,False
+20261210_060949_258938,SalesOrderLine,PricingMethod,Approved Override,409,Sales and Order Management,False,1.836634,Pending definition,False
+20261210_060949_258938,SalesOrderLine,PricingMethod,Base List,239,Sales and Order Management,False,1.073241,Pending definition,False
+20261210_060949_258938,SalesInvoice,Status,Settled,19835,Sales and Order Management,False,94.840777,Pending definition,False
+20261210_060949_258938,SalesInvoice,Status,Submitted,866,Sales and Order Management,False,4.140767,Pending definition,False
+20261210_060949_258938,SalesInvoice,Status,Partially Settled,213,Sales and Order Management,False,1.018457,Pending definition,False
+20261210_060949_258938,SalesInvoiceLine,PricingMethod,Segment Price List,24697,Sales and Order Management,False,88.415136,Pending definition,False
+20261210_060949_258938,SalesInvoiceLine,PricingMethod,Customer Price List,2283,Sales and Order Management,False,8.173129,Pending definition,False
+20261210_060949_258938,SalesInvoiceLine,PricingMethod,Approved Override,514,Sales and Order Management,False,1.840117,Pending definition,False
+20261210_060949_258938,SalesInvoiceLine,PricingMethod,Base List,439,Sales and Order Management,False,1.571618,Pending definition,False
+20261210_060949_258938,Shipment,Status,Delivered,8967,Shipment and Fulfilment,False,92.376635,Pending definition,False
+20261210_060949_258938,Shipment,Status,In Transit,740,Shipment and Fulfilment,False,7.623365,Pending definition,False
+20261210_060949_258938,SalesReturn,ReasonCode,Late Delivery,141,Returns and Refunds,False,23.039216,Pending definition,False
+20261210_060949_258938,SalesReturn,ReasonCode,Wrong Item,120,Returns and Refunds,False,19.607843,Pending definition,False
+20261210_060949_258938,SalesReturn,ReasonCode,Customer Remorse,119,Returns and Refunds,False,19.444444,Pending definition,False
+20261210_060949_258938,SalesReturn,ReasonCode,Damaged,117,Returns and Refunds,False,19.117647,Pending definition,False
+20261210_060949_258938,SalesReturn,ReasonCode,Quality Concern,115,Returns and Refunds,False,18.790850,Pending definition,False
+20261210_060949_258938,SalesReturn,Status,Credited,390,Returns and Refunds,False,63.725490,Pending definition,False
+20261210_060949_258938,SalesReturn,Status,Refunded,222,Returns and Refunds,False,36.274510,Pending definition,False
+20261210_060949_258938,CreditMemo,Status,Applied,387,Returns and Refunds,False,63.235294,Pending definition,False
+20261210_060949_258938,CreditMemo,Status,Refunded,222,Returns and Refunds,False,36.274510,Pending definition,False
+20261210_060949_258938,CreditMemo,Status,Issued,3,Returns and Refunds,False,0.490196,Pending definition,False
+20261210_060949_258938,CreditMemoLine,PricingMethod,Segment Price List,568,Returns and Refunds,False,89.167975,Pending definition,False
+20261210_060949_258938,CreditMemoLine,PricingMethod,Customer Price List,53,Returns and Refunds,False,8.320251,Pending definition,False
+20261210_060949_258938,CreditMemoLine,PricingMethod,Approved Override,16,Returns and Refunds,False,2.511774,Pending definition,False
+20261210_060949_258938,CustomerRefund,PaymentMethod,ACH,60,Returns and Refunds,False,27.027027,Pending definition,False
+20261210_060949_258938,CustomerRefund,PaymentMethod,Credit Card,58,Returns and Refunds,False,26.126126,Pending definition,False
+20261210_060949_258938,CustomerRefund,PaymentMethod,Wire Transfer,56,Returns and Refunds,False,25.225225,Pending definition,False
+20261210_060949_258938,CustomerRefund,PaymentMethod,Check,48,Returns and Refunds,False,21.621622,Pending definition,False
+20261210_060949_258938,ServiceEngagement,Status,Billed,238,Service Management,False,99.581590,Pending definition,False
+20261210_060949_258938,ServiceEngagement,Status,In Progress,1,Service Management,False,0.418410,Pending definition,False
+20261210_060949_258938,ServiceEngagementAssignment,Status,Completed,560,Service Management,False,99.821747,Pending definition,False
+20261210_060949_258938,ServiceEngagementAssignment,Status,In Progress,1,Service Management,False,0.178253,Pending definition,False
+20261210_060949_258938,ServiceTimeEntry,BillingStatus,Billed,2869,Service Management,False,99.895543,Pending definition,False
+20261210_060949_258938,ServiceTimeEntry,BillingStatus,Unbilled,3,Service Management,False,0.104457,Pending definition,False
+20261210_060949_258938,ServiceBillingLine,Status,Invoiced,439,Service Management,False,100.000000,Pending definition,False
+20261210_060949_258938,PromotionProgram,ScopeType,Segment,3,Pricing and Promotions,False,33.333333,Pending definition,False
+20261210_060949_258938,PromotionProgram,ScopeType,ItemGroup,3,Pricing and Promotions,False,33.333333,Pending definition,False
+20261210_060949_258938,PromotionProgram,ScopeType,Collection,3,Pricing and Promotions,False,33.333333,Pending definition,False
+20261210_060949_258938,PromotionProgram,Status,Expired,9,Pricing and Promotions,False,100.000000,Pending definition,False
+20261210_060949_258938,PriceList,ScopeType,Segment,7,Pricing and Promotions,False,50.000000,Pending definition,False
+20261210_060949_258938,PriceList,ScopeType,Customer,7,Pricing and Promotions,False,50.000000,Pending definition,False
+20261210_060949_258938,PriceList,Status,Active,11,Pricing and Promotions,False,78.571429,Pending definition,False
+20261210_060949_258938,PriceList,Status,Expired,3,Pricing and Promotions,False,21.428571,Pending definition,False
+20261210_060949_258938,PriceListLine,Status,Active,2346,Pricing and Promotions,False,100.000000,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,ReasonCode,Strategic Renewal,120,Pricing and Promotions,False,29.126214,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,ReasonCode,Competitive Match,99,Pricing and Promotions,False,24.029126,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,ReasonCode,Project Package,98,Pricing and Promotions,False,23.786408,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,ReasonCode,Service Recovery,95,Pricing and Promotions,False,23.058252,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,Status,Approved,409,Pricing and Promotions,False,99.271845,Pending definition,False
+20261210_060949_258938,PriceOverrideApproval,Status,Pending,3,Pricing and Promotions,False,0.728155,Pending definition,False
+20261210_060949_258938,SalesCommissionAccrual,RevenueType,Merchandise,27494,Sales Commissions,False,98.428382,Pending definition,False
+20261210_060949_258938,SalesCommissionAccrual,RevenueType,Design Service,439,Sales Commissions,False,1.571618,Pending definition,False
+20261210_060949_258938,SalesCommissionAccrual,Status,Accrued,27933,Sales Commissions,False,100.000000,Pending definition,False
+20261210_060949_258938,SalesCommissionAdjustment,Status,Clawback,637,Sales Commissions,False,100.000000,Pending definition,False
+20261210_060949_258938,SalesCommissionPayment,PaymentMethod,Direct Deposit,99,Sales Commissions,False,50.510204,Pending definition,False
+20261210_060949_258938,SalesCommissionPayment,PaymentMethod,ACH,97,Sales Commissions,False,49.489796,Pending definition,False
+20261210_060949_258938,SalesCommissionPayment,Status,Paid,196,Sales Commissions,False,100.000000,Pending definition,False
+20261210_060949_258938,SalesCommissionPaymentLine,SourceDocumentType,SalesCommissionAccrual,27176,Sales Commissions,False,97.772981,Pending definition,False
+20261210_060949_258938,SalesCommissionPaymentLine,SourceDocumentType,SalesCommissionAdjustment,619,Sales Commissions,False,2.227019,Pending definition,False
+20261210_060949_258938,SalesCommissionRate,RevenueType,Merchandise,4,Sales Commissions,False,50.000000,Pending definition,False
+20261210_060949_258938,SalesCommissionRate,RevenueType,Design Service,4,Sales Commissions,False,50.000000,Pending definition,False
+20261210_060949_258938,SalesCommissionRate,Status,Active,8,Sales Commissions,False,100.000000,Pending definition,False

@@ -1,0 +1,289 @@
+﻿Run_ID,Table_Name,Column_Name,Validated_Source_Type,Business_Group,Column_Position,SQLite_Storage_Type,Primary_Key,Declared_Foreign_Key,Record_Count,Null_Records,Blank_Text_Records,Missing_Records,Missing_Percentage,Populated_Records,Distinct_Populated_Values,Entirely_Empty,Proposed_Analytical_Role,Business_Semantics_Approved
+20261210_060949_258938,Customer,CustomerID,TEXT,Customer Management,1,TEXT,True,False,220,0,0,0,0.000000,220,220,False,Primary key,False
+20261210_060949_258938,Customer,CustomerName,TEXT,Customer Management,2,TEXT,False,False,220,0,0,0,0.000000,220,218,False,Descriptive attribute,False
+20261210_060949_258938,Customer,ContactName,TEXT,Customer Management,3,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Address,TEXT,Customer Management,4,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Descriptive attribute,False
+20261210_060949_258938,Customer,City,TEXT,Customer Management,5,TEXT,False,False,220,0,0,0,0.000000,220,219,False,Descriptive attribute,False
+20261210_060949_258938,Customer,State,TEXT,Customer Management,6,TEXT,False,False,220,0,0,0,0.000000,220,19,False,Categorical attribute candidate,False
+20261210_060949_258938,Customer,PostalCode,TEXT,Customer Management,7,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Country,TEXT,Customer Management,8,TEXT,False,False,220,0,0,0,0.000000,220,1,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Phone,TEXT,Customer Management,9,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Email,TEXT,Customer Management,10,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Descriptive attribute,False
+20261210_060949_258938,Customer,CreditLimit,"DECIMAL(8,2)",Customer Management,11,TEXT,False,False,220,0,0,0,0.000000,220,220,False,Monetary value candidate,False
+20261210_060949_258938,Customer,PaymentTerms,TEXT,Customer Management,12,TEXT,False,False,220,0,0,0,0.000000,220,4,False,Descriptive attribute,False
+20261210_060949_258938,Customer,CustomerSince,TEXT,Customer Management,13,TEXT,False,False,220,0,0,0,0.000000,220,210,False,Descriptive attribute,False
+20261210_060949_258938,Customer,SalesRepEmployeeID,TEXT,Customer Management,14,TEXT,False,False,220,0,0,0,0.000000,220,6,False,Identifier candidate,False
+20261210_060949_258938,Customer,CustomerSegment,TEXT,Customer Management,15,TEXT,False,False,220,0,0,0,0.000000,220,5,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Industry,TEXT,Customer Management,16,TEXT,False,False,220,0,0,0,0.000000,220,5,False,Descriptive attribute,False
+20261210_060949_258938,Customer,Region,TEXT,Customer Management,17,TEXT,False,False,220,0,0,0,0.000000,220,4,False,Descriptive attribute,False
+20261210_060949_258938,Customer,IsActive,BIGINT,Customer Management,18,INTEGER,False,False,220,0,0,0,0.000000,220,2,False,Other numeric attribute,False
+20261210_060949_258938,SalesOrder,SalesOrderID,TEXT,Sales and Order Management,1,TEXT,True,False,5819,0,0,0,0.000000,5819,5819,False,Primary key,False
+20261210_060949_258938,SalesOrder,OrderNumber,TEXT,Sales and Order Management,2,TEXT,False,False,5819,0,0,0,0.000000,5819,5819,False,Descriptive attribute,False
+20261210_060949_258938,SalesOrder,OrderDate,DATE,Sales and Order Management,3,TEXT,False,False,5819,0,0,0,0.000000,5819,1090,False,Temporal attribute,False
+20261210_060949_258938,SalesOrder,CustomerID,TEXT,Sales and Order Management,4,TEXT,False,True,5819,0,0,0,0.000000,5819,211,False,Identifier candidate,False
+20261210_060949_258938,SalesOrder,RequestedDeliveryDate,DATE,Sales and Order Management,5,TEXT,False,False,5819,0,0,0,0.000000,5819,1102,False,Temporal attribute,False
+20261210_060949_258938,SalesOrder,Status,TEXT,Sales and Order Management,6,TEXT,False,False,5819,0,0,0,0.000000,5819,5,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesOrder,SalesRepEmployeeID,TEXT,Sales and Order Management,7,TEXT,False,False,5819,0,0,0,0.000000,5819,6,False,Identifier candidate,False
+20261210_060949_258938,SalesOrder,CostCenterID,TEXT,Sales and Order Management,8,TEXT,False,True,5819,0,0,0,0.000000,5819,2,False,Identifier candidate,False
+20261210_060949_258938,SalesOrder,OrderTotal,"DECIMAL(7,2)",Sales and Order Management,9,TEXT,False,False,5819,0,0,0,0.000000,5819,5807,False,Monetary value candidate,False
+20261210_060949_258938,SalesOrder,FreightTerms,TEXT,Sales and Order Management,10,TEXT,False,False,5819,0,0,0,0.000000,5819,2,False,Descriptive attribute,False
+20261210_060949_258938,SalesOrder,Notes,TEXT,Sales and Order Management,11,TEXT,False,False,5819,5580,0,5580,95.892765,239,4,False,Descriptive attribute,False
+20261210_060949_258938,SalesOrderLine,SalesOrderLineID,TEXT,Sales and Order Management,1,TEXT,True,False,22269,0,0,0,0.000000,22269,22269,False,Primary key,False
+20261210_060949_258938,SalesOrderLine,SalesOrderID,TEXT,Sales and Order Management,2,TEXT,False,True,22269,0,0,0,0.000000,22269,5819,False,Identifier candidate,False
+20261210_060949_258938,SalesOrderLine,LineNumber,TEXT,Sales and Order Management,3,TEXT,False,False,22269,0,0,0,0.000000,22269,7,False,Descriptive attribute,False
+20261210_060949_258938,SalesOrderLine,ItemID,TEXT,Sales and Order Management,4,TEXT,False,True,22269,0,0,0,0.000000,22269,211,False,Identifier candidate,False
+20261210_060949_258938,SalesOrderLine,Quantity,"DECIMAL(5,2)",Sales and Order Management,5,TEXT,False,False,22269,0,0,0,0.000000,22269,1871,False,Operational quantity candidate,False
+20261210_060949_258938,SalesOrderLine,BaseListPrice,"DECIMAL(6,2)",Sales and Order Management,6,TEXT,False,False,22269,0,0,0,0.000000,22269,211,False,Monetary value candidate,False
+20261210_060949_258938,SalesOrderLine,UnitPrice,"DECIMAL(6,2)",Sales and Order Management,7,TEXT,False,False,22269,0,0,0,0.000000,22269,1628,False,Unit monetary value candidate,False
+20261210_060949_258938,SalesOrderLine,Discount,"DECIMAL(2,2)",Sales and Order Management,8,TEXT,False,False,22269,0,0,0,0.000000,22269,4,False,Operational quantity candidate,False
+20261210_060949_258938,SalesOrderLine,LineTotal,"DECIMAL(7,2)",Sales and Order Management,9,TEXT,False,False,22269,0,0,0,0.000000,22269,20991,False,Other numeric attribute,False
+20261210_060949_258938,SalesOrderLine,PriceListLineID,TEXT,Sales and Order Management,10,TEXT,False,False,22269,239,0,239,1.073241,22030,1860,False,Identifier candidate,False
+20261210_060949_258938,SalesOrderLine,PromotionID,TEXT,Sales and Order Management,11,TEXT,False,False,22269,20619,0,20619,92.590597,1650,9,False,Identifier candidate,False
+20261210_060949_258938,SalesOrderLine,PriceOverrideApprovalID,TEXT,Sales and Order Management,12,TEXT,False,False,22269,21860,0,21860,98.163366,409,409,False,Identifier candidate,False
+20261210_060949_258938,SalesOrderLine,PricingMethod,TEXT,Sales and Order Management,13,TEXT,False,False,22269,0,0,0,0.000000,22269,4,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesInvoice,SalesInvoiceID,TEXT,Sales and Order Management,1,TEXT,True,False,20914,0,0,0,0.000000,20914,20914,False,Primary key,False
+20261210_060949_258938,SalesInvoice,InvoiceNumber,TEXT,Sales and Order Management,2,TEXT,False,False,20914,0,0,0,0.000000,20914,20914,False,Descriptive attribute,False
+20261210_060949_258938,SalesInvoice,InvoiceDate,DATE,Sales and Order Management,3,TEXT,False,False,20914,0,0,0,0.000000,20914,1092,False,Temporal attribute,False
+20261210_060949_258938,SalesInvoice,DueDate,DATE,Sales and Order Management,4,TEXT,False,False,20914,0,0,0,0.000000,20914,1139,False,Temporal attribute,False
+20261210_060949_258938,SalesInvoice,SalesOrderID,TEXT,Sales and Order Management,5,TEXT,False,True,20914,0,0,0,0.000000,20914,5768,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoice,CustomerID,TEXT,Sales and Order Management,6,TEXT,False,True,20914,0,0,0,0.000000,20914,211,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoice,SubTotal,"DECIMAL(7,2)",Sales and Order Management,7,TEXT,False,False,20914,0,0,0,0.000000,20914,20336,False,Monetary value candidate,False
+20261210_060949_258938,SalesInvoice,FreightAmount,"DECIMAL(5,2)",Sales and Order Management,8,TEXT,False,False,20914,0,0,0,0.000000,20914,901,False,Monetary value candidate,False
+20261210_060949_258938,SalesInvoice,TaxAmount,"DECIMAL(6,2)",Sales and Order Management,9,TEXT,False,False,20914,0,0,0,0.000000,20914,17205,False,Monetary value candidate,False
+20261210_060949_258938,SalesInvoice,GrandTotal,"DECIMAL(7,2)",Sales and Order Management,10,TEXT,False,False,20914,0,0,0,0.000000,20914,20456,False,Other numeric attribute,False
+20261210_060949_258938,SalesInvoice,Status,TEXT,Sales and Order Management,11,TEXT,False,False,20914,0,0,0,0.000000,20914,3,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesInvoice,PaymentDate,DATE,Sales and Order Management,12,TEXT,False,False,20914,911,0,911,4.355934,20003,784,False,Temporal attribute,False
+20261210_060949_258938,SalesInvoiceLine,SalesInvoiceLineID,TEXT,Sales and Order Management,1,TEXT,True,False,27933,0,0,0,0.000000,27933,27933,False,Primary key,False
+20261210_060949_258938,SalesInvoiceLine,SalesInvoiceID,TEXT,Sales and Order Management,2,TEXT,False,True,27933,0,0,0,0.000000,27933,20914,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,SalesOrderLineID,TEXT,Sales and Order Management,3,TEXT,False,True,27933,0,0,0,0.000000,27933,22049,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,ShipmentLineID,TEXT,Sales and Order Management,4,TEXT,False,False,27933,439,0,439,1.571618,27494,27494,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,LineNumber,TEXT,Sales and Order Management,5,TEXT,False,False,27933,0,0,0,0.000000,27933,7,False,Descriptive attribute,False
+20261210_060949_258938,SalesInvoiceLine,ItemID,TEXT,Sales and Order Management,6,TEXT,False,True,27933,0,0,0,0.000000,27933,211,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,Quantity,"DECIMAL(5,2)",Sales and Order Management,7,TEXT,False,False,27933,0,0,0,0.000000,27933,2201,False,Operational quantity candidate,False
+20261210_060949_258938,SalesInvoiceLine,BaseListPrice,"DECIMAL(6,2)",Sales and Order Management,8,TEXT,False,False,27933,0,0,0,0.000000,27933,211,False,Monetary value candidate,False
+20261210_060949_258938,SalesInvoiceLine,UnitPrice,"DECIMAL(6,2)",Sales and Order Management,9,TEXT,False,False,27933,0,0,0,0.000000,27933,1625,False,Unit monetary value candidate,False
+20261210_060949_258938,SalesInvoiceLine,Discount,"DECIMAL(2,2)",Sales and Order Management,10,TEXT,False,False,27933,0,0,0,0.000000,27933,4,False,Operational quantity candidate,False
+20261210_060949_258938,SalesInvoiceLine,LineTotal,"DECIMAL(7,2)",Sales and Order Management,11,TEXT,False,False,27933,0,0,0,0.000000,27933,26487,False,Other numeric attribute,False
+20261210_060949_258938,SalesInvoiceLine,PriceListLineID,TEXT,Sales and Order Management,12,TEXT,False,False,27933,439,0,439,1.571618,27494,2742,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,PromotionID,TEXT,Sales and Order Management,13,TEXT,False,False,27933,25825,0,25825,92.453371,2108,9,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,PriceOverrideApprovalID,TEXT,Sales and Order Management,14,TEXT,False,False,27933,27419,0,27419,98.159883,514,408,False,Identifier candidate,False
+20261210_060949_258938,SalesInvoiceLine,PricingMethod,TEXT,Sales and Order Management,15,TEXT,False,False,27933,0,0,0,0.000000,27933,4,False,Categorical attribute candidate,False
+20261210_060949_258938,Shipment,ShipmentID,TEXT,Shipment and Fulfilment,1,TEXT,True,False,9707,0,0,0,0.000000,9707,9707,False,Primary key,False
+20261210_060949_258938,Shipment,ShipmentNumber,TEXT,Shipment and Fulfilment,2,TEXT,False,False,9707,0,0,0,0.000000,9707,9707,False,Descriptive attribute,False
+20261210_060949_258938,Shipment,SalesOrderID,TEXT,Shipment and Fulfilment,3,TEXT,False,True,9707,0,0,0,0.000000,9707,5529,False,Identifier candidate,False
+20261210_060949_258938,Shipment,ShipmentDate,DATE,Shipment and Fulfilment,4,TEXT,False,False,9707,0,0,0,0.000000,9707,1081,False,Temporal attribute,False
+20261210_060949_258938,Shipment,WarehouseID,TEXT,Shipment and Fulfilment,5,TEXT,False,False,9707,0,0,0,0.000000,9707,2,False,Identifier candidate,False
+20261210_060949_258938,Shipment,ShippedBy,TEXT,Shipment and Fulfilment,6,TEXT,False,False,9707,0,0,0,0.000000,9707,4,False,Descriptive attribute,False
+20261210_060949_258938,Shipment,TrackingNumber,TEXT,Shipment and Fulfilment,7,TEXT,False,False,9707,392,0,392,4.038323,9315,9315,False,Descriptive attribute,False
+20261210_060949_258938,Shipment,Status,TEXT,Shipment and Fulfilment,8,TEXT,False,False,9707,0,0,0,0.000000,9707,2,False,Categorical attribute candidate,False
+20261210_060949_258938,Shipment,DeliveryDate,DATE,Shipment and Fulfilment,9,TEXT,False,False,9707,0,0,0,0.000000,9707,1038,False,Temporal attribute,False
+20261210_060949_258938,Shipment,FreightCost,"DECIMAL(5,2)",Shipment and Fulfilment,10,TEXT,False,False,9707,0,0,0,0.000000,9707,7764,False,Monetary value candidate,False
+20261210_060949_258938,Shipment,BillableFreightAmount,"DECIMAL(5,2)",Shipment and Fulfilment,11,TEXT,False,False,9707,0,0,0,0.000000,9707,901,False,Monetary value candidate,False
+20261210_060949_258938,ShipmentLine,ShipmentLineID,TEXT,Shipment and Fulfilment,1,TEXT,True,False,27503,0,0,0,0.000000,27503,27503,False,Primary key,False
+20261210_060949_258938,ShipmentLine,ShipmentID,TEXT,Shipment and Fulfilment,2,TEXT,False,True,27503,0,0,0,0.000000,27503,9707,False,Identifier candidate,False
+20261210_060949_258938,ShipmentLine,SalesOrderLineID,TEXT,Shipment and Fulfilment,3,TEXT,False,True,27503,0,0,0,0.000000,27503,21817,False,Identifier candidate,False
+20261210_060949_258938,ShipmentLine,LineNumber,TEXT,Shipment and Fulfilment,4,TEXT,False,False,27503,0,0,0,0.000000,27503,7,False,Descriptive attribute,False
+20261210_060949_258938,ShipmentLine,ItemID,TEXT,Shipment and Fulfilment,5,TEXT,False,True,27503,0,0,0,0.000000,27503,207,False,Identifier candidate,False
+20261210_060949_258938,ShipmentLine,QuantityShipped,"DECIMAL(4,2)",Shipment and Fulfilment,6,TEXT,False,False,27503,0,0,0,0.000000,27503,1794,False,Operational quantity candidate,False
+20261210_060949_258938,ShipmentLine,ExtendedStandardCost,"DECIMAL(7,2)",Shipment and Fulfilment,7,TEXT,False,False,27503,0,0,0,0.000000,27503,24738,False,Monetary value candidate,False
+20261210_060949_258938,SalesReturn,SalesReturnID,TEXT,Returns and Refunds,1,TEXT,True,False,612,0,0,0,0.000000,612,612,False,Primary key,False
+20261210_060949_258938,SalesReturn,ReturnNumber,TEXT,Returns and Refunds,2,TEXT,False,False,612,0,0,0,0.000000,612,612,False,Descriptive attribute,False
+20261210_060949_258938,SalesReturn,ReturnDate,DATE,Returns and Refunds,3,TEXT,False,False,612,0,0,0,0.000000,612,447,False,Temporal attribute,False
+20261210_060949_258938,SalesReturn,CustomerID,TEXT,Returns and Refunds,4,TEXT,False,False,612,0,0,0,0.000000,612,162,False,Identifier candidate,False
+20261210_060949_258938,SalesReturn,SalesOrderID,TEXT,Returns and Refunds,5,TEXT,False,False,612,0,0,0,0.000000,612,583,False,Identifier candidate,False
+20261210_060949_258938,SalesReturn,WarehouseID,TEXT,Returns and Refunds,6,TEXT,False,False,612,0,0,0,0.000000,612,2,False,Identifier candidate,False
+20261210_060949_258938,SalesReturn,ReceivedByEmployeeID,TEXT,Returns and Refunds,7,TEXT,False,False,612,0,0,0,0.000000,612,7,False,Identifier candidate,False
+20261210_060949_258938,SalesReturn,ReasonCode,TEXT,Returns and Refunds,8,TEXT,False,False,612,0,0,0,0.000000,612,5,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesReturn,Status,TEXT,Returns and Refunds,9,TEXT,False,False,612,0,0,0,0.000000,612,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesReturnLine,SalesReturnLineID,TEXT,Returns and Refunds,1,TEXT,True,False,637,0,0,0,0.000000,637,637,False,Primary key,False
+20261210_060949_258938,SalesReturnLine,SalesReturnID,TEXT,Returns and Refunds,2,TEXT,False,True,637,0,0,0,0.000000,637,612,False,Identifier candidate,False
+20261210_060949_258938,SalesReturnLine,ShipmentLineID,TEXT,Returns and Refunds,3,TEXT,False,False,637,0,0,0,0.000000,637,637,False,Identifier candidate,False
+20261210_060949_258938,SalesReturnLine,LineNumber,TEXT,Returns and Refunds,4,TEXT,False,False,637,0,0,0,0.000000,637,2,False,Descriptive attribute,False
+20261210_060949_258938,SalesReturnLine,ItemID,TEXT,Returns and Refunds,5,TEXT,False,True,637,0,0,0,0.000000,637,184,False,Identifier candidate,False
+20261210_060949_258938,SalesReturnLine,QuantityReturned,"DECIMAL(4,2)",Returns and Refunds,6,TEXT,False,False,637,0,0,0,0.000000,637,298,False,Operational quantity candidate,False
+20261210_060949_258938,SalesReturnLine,ExtendedStandardCost,"DECIMAL(6,2)",Returns and Refunds,7,TEXT,False,False,637,0,0,0,0.000000,637,589,False,Monetary value candidate,False
+20261210_060949_258938,CreditMemo,CreditMemoID,TEXT,Returns and Refunds,1,TEXT,True,False,612,0,0,0,0.000000,612,612,False,Primary key,False
+20261210_060949_258938,CreditMemo,CreditMemoNumber,TEXT,Returns and Refunds,2,TEXT,False,False,612,0,0,0,0.000000,612,612,False,Descriptive attribute,False
+20261210_060949_258938,CreditMemo,CreditMemoDate,DATE,Returns and Refunds,3,TEXT,False,False,612,0,0,0,0.000000,612,469,False,Temporal attribute,False
+20261210_060949_258938,CreditMemo,SalesReturnID,TEXT,Returns and Refunds,4,TEXT,False,False,612,0,0,0,0.000000,612,612,False,Identifier candidate,False
+20261210_060949_258938,CreditMemo,SalesOrderID,TEXT,Returns and Refunds,5,TEXT,False,False,612,0,0,0,0.000000,612,583,False,Identifier candidate,False
+20261210_060949_258938,CreditMemo,CustomerID,TEXT,Returns and Refunds,6,TEXT,False,False,612,0,0,0,0.000000,612,162,False,Identifier candidate,False
+20261210_060949_258938,CreditMemo,OriginalSalesInvoiceID,TEXT,Returns and Refunds,7,TEXT,False,False,612,0,0,0,0.000000,612,612,False,Identifier candidate,False
+20261210_060949_258938,CreditMemo,SubTotal,"DECIMAL(7,2)",Returns and Refunds,8,TEXT,False,False,612,0,0,0,0.000000,612,604,False,Monetary value candidate,False
+20261210_060949_258938,CreditMemo,FreightCreditAmount,"DECIMAL(5,2)",Returns and Refunds,9,TEXT,False,False,612,0,0,0,0.000000,612,99,False,Monetary value candidate,False
+20261210_060949_258938,CreditMemo,TaxAmount,"DECIMAL(6,2)",Returns and Refunds,10,TEXT,False,False,612,0,0,0,0.000000,612,595,False,Monetary value candidate,False
+20261210_060949_258938,CreditMemo,GrandTotal,"DECIMAL(7,2)",Returns and Refunds,11,TEXT,False,False,612,0,0,0,0.000000,612,607,False,Other numeric attribute,False
+20261210_060949_258938,CreditMemo,Status,TEXT,Returns and Refunds,12,TEXT,False,False,612,0,0,0,0.000000,612,3,False,Categorical attribute candidate,False
+20261210_060949_258938,CreditMemo,ApprovedByEmployeeID,TEXT,Returns and Refunds,13,TEXT,False,False,612,0,0,0,0.000000,612,4,False,Identifier candidate,False
+20261210_060949_258938,CreditMemo,ApprovedDate,DATE,Returns and Refunds,14,TEXT,False,False,612,0,0,0,0.000000,612,469,False,Temporal attribute,False
+20261210_060949_258938,CreditMemoLine,CreditMemoLineID,TEXT,Returns and Refunds,1,TEXT,True,False,637,0,0,0,0.000000,637,637,False,Primary key,False
+20261210_060949_258938,CreditMemoLine,CreditMemoID,TEXT,Returns and Refunds,2,TEXT,False,True,637,0,0,0,0.000000,637,612,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,SalesReturnLineID,TEXT,Returns and Refunds,3,TEXT,False,False,637,0,0,0,0.000000,637,637,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,LineNumber,TEXT,Returns and Refunds,4,TEXT,False,False,637,0,0,0,0.000000,637,2,False,Descriptive attribute,False
+20261210_060949_258938,CreditMemoLine,ItemID,TEXT,Returns and Refunds,5,TEXT,False,False,637,0,0,0,0.000000,637,184,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,Quantity,"DECIMAL(4,2)",Returns and Refunds,6,TEXT,False,False,637,0,0,0,0.000000,637,298,False,Operational quantity candidate,False
+20261210_060949_258938,CreditMemoLine,BaseListPrice,"DECIMAL(6,2)",Returns and Refunds,7,TEXT,False,False,637,0,0,0,0.000000,637,184,False,Monetary value candidate,False
+20261210_060949_258938,CreditMemoLine,UnitPrice,"DECIMAL(6,2)",Returns and Refunds,8,TEXT,False,False,637,0,0,0,0.000000,637,422,False,Unit monetary value candidate,False
+20261210_060949_258938,CreditMemoLine,Discount,"DECIMAL(2,2)",Returns and Refunds,9,TEXT,False,False,637,0,0,0,0.000000,637,4,False,Operational quantity candidate,False
+20261210_060949_258938,CreditMemoLine,LineTotal,"DECIMAL(7,2)",Returns and Refunds,10,TEXT,False,False,637,0,0,0,0.000000,637,628,False,Other numeric attribute,False
+20261210_060949_258938,CreditMemoLine,PriceListLineID,TEXT,Returns and Refunds,11,TEXT,False,False,637,0,0,0,0.000000,637,419,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,PromotionID,TEXT,Returns and Refunds,12,TEXT,False,False,637,584,0,584,91.679749,53,8,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,PriceOverrideApprovalID,TEXT,Returns and Refunds,13,TEXT,False,False,637,621,0,621,97.488226,16,15,False,Identifier candidate,False
+20261210_060949_258938,CreditMemoLine,PricingMethod,TEXT,Returns and Refunds,14,TEXT,False,False,637,0,0,0,0.000000,637,3,False,Categorical attribute candidate,False
+20261210_060949_258938,CustomerRefund,CustomerRefundID,TEXT,Returns and Refunds,1,TEXT,True,False,222,0,0,0,0.000000,222,222,False,Primary key,False
+20261210_060949_258938,CustomerRefund,RefundNumber,TEXT,Returns and Refunds,2,TEXT,False,False,222,0,0,0,0.000000,222,222,False,Descriptive attribute,False
+20261210_060949_258938,CustomerRefund,RefundDate,DATE,Returns and Refunds,3,TEXT,False,False,222,0,0,0,0.000000,222,202,False,Temporal attribute,False
+20261210_060949_258938,CustomerRefund,CustomerID,TEXT,Returns and Refunds,4,TEXT,False,True,222,0,0,0,0.000000,222,103,False,Identifier candidate,False
+20261210_060949_258938,CustomerRefund,CreditMemoID,TEXT,Returns and Refunds,5,TEXT,False,True,222,0,0,0,0.000000,222,222,False,Identifier candidate,False
+20261210_060949_258938,CustomerRefund,Amount,"DECIMAL(7,2)",Returns and Refunds,6,TEXT,False,False,222,0,0,0,0.000000,222,222,False,Monetary value candidate,False
+20261210_060949_258938,CustomerRefund,PaymentMethod,TEXT,Returns and Refunds,7,TEXT,False,False,222,0,0,0,0.000000,222,4,False,Categorical attribute candidate,False
+20261210_060949_258938,CustomerRefund,ReferenceNumber,TEXT,Returns and Refunds,8,TEXT,False,False,222,0,0,0,0.000000,222,222,False,Descriptive attribute,False
+20261210_060949_258938,CustomerRefund,ApprovedByEmployeeID,TEXT,Returns and Refunds,9,TEXT,False,False,222,0,0,0,0.000000,222,7,False,Identifier candidate,False
+20261210_060949_258938,CustomerRefund,ClearedDate,DATE,Returns and Refunds,10,TEXT,False,False,222,0,0,0,0.000000,222,196,False,Temporal attribute,False
+20261210_060949_258938,ServiceEngagement,ServiceEngagementID,TEXT,Service Management,1,TEXT,True,False,239,0,0,0,0.000000,239,239,False,Primary key,False
+20261210_060949_258938,ServiceEngagement,EngagementNumber,TEXT,Service Management,2,TEXT,False,False,239,0,0,0,0.000000,239,239,False,Descriptive attribute,False
+20261210_060949_258938,ServiceEngagement,CustomerID,TEXT,Service Management,3,TEXT,False,True,239,0,0,0,0.000000,239,19,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagement,SalesOrderID,TEXT,Service Management,4,TEXT,False,False,239,0,0,0,0.000000,239,239,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagement,SalesOrderLineID,TEXT,Service Management,5,TEXT,False,False,239,0,0,0,0.000000,239,239,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagement,ItemID,TEXT,Service Management,6,TEXT,False,False,239,0,0,0,0.000000,239,4,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagement,LeadEmployeeID,TEXT,Service Management,7,TEXT,False,False,239,0,0,0,0.000000,239,9,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagement,StartDate,DATE,Service Management,8,TEXT,False,False,239,0,0,0,0.000000,239,221,False,Temporal attribute,False
+20261210_060949_258938,ServiceEngagement,EndDate,DATE,Service Management,9,TEXT,False,False,239,0,0,0,0.000000,239,36,False,Temporal attribute,False
+20261210_060949_258938,ServiceEngagement,PlannedHours,"DECIMAL(5,2)",Service Management,10,TEXT,False,False,239,0,0,0,0.000000,239,238,False,Operational quantity candidate,False
+20261210_060949_258938,ServiceEngagement,HourlyRate,"DECIMAL(4,1)",Service Management,11,TEXT,False,False,239,0,0,0,0.000000,239,4,False,Rate candidate,False
+20261210_060949_258938,ServiceEngagement,Status,TEXT,Service Management,12,TEXT,False,False,239,0,0,0,0.000000,239,2,False,Categorical attribute candidate,False
+20261210_060949_258938,ServiceEngagementAssignment,ServiceEngagementAssignmentID,TEXT,Service Management,1,TEXT,True,False,561,0,0,0,0.000000,561,561,False,Primary key,False
+20261210_060949_258938,ServiceEngagementAssignment,ServiceEngagementID,TEXT,Service Management,2,TEXT,False,True,561,0,0,0,0.000000,561,239,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagementAssignment,EmployeeID,TEXT,Service Management,3,TEXT,False,True,561,0,0,0,0.000000,561,9,False,Identifier candidate,False
+20261210_060949_258938,ServiceEngagementAssignment,AssignedRole,TEXT,Service Management,4,TEXT,False,False,561,0,0,0,0.000000,561,3,False,Descriptive attribute,False
+20261210_060949_258938,ServiceEngagementAssignment,AssignedHours,"DECIMAL(5,2)",Service Management,5,TEXT,False,False,561,0,0,0,0.000000,561,540,False,Operational quantity candidate,False
+20261210_060949_258938,ServiceEngagementAssignment,Status,TEXT,Service Management,6,TEXT,False,False,561,0,0,0,0.000000,561,2,False,Categorical attribute candidate,False
+20261210_060949_258938,ServiceTimeEntry,ServiceTimeEntryID,TEXT,Service Management,1,TEXT,True,False,2872,0,0,0,0.000000,2872,2872,False,Primary key,False
+20261210_060949_258938,ServiceTimeEntry,ServiceEngagementID,TEXT,Service Management,2,TEXT,False,True,2872,0,0,0,0.000000,2872,239,False,Identifier candidate,False
+20261210_060949_258938,ServiceTimeEntry,ServiceEngagementAssignmentID,TEXT,Service Management,3,TEXT,False,False,2872,0,0,0,0.000000,2872,561,False,Identifier candidate,False
+20261210_060949_258938,ServiceTimeEntry,EmployeeID,TEXT,Service Management,4,TEXT,False,True,2872,0,0,0,0.000000,2872,9,False,Identifier candidate,False
+20261210_060949_258938,ServiceTimeEntry,WorkDate,DATE,Service Management,5,TEXT,False,False,2872,0,0,0,0.000000,2872,737,False,Temporal attribute,False
+20261210_060949_258938,ServiceTimeEntry,BillableHours,"DECIMAL(4,2)",Service Management,6,TEXT,False,False,2872,0,0,0,0.000000,2872,1389,False,Operational quantity candidate,False
+20261210_060949_258938,ServiceTimeEntry,NonBillableHours,"DECIMAL(3,2)",Service Management,7,TEXT,False,False,2872,0,0,0,0.000000,2872,193,False,Operational quantity candidate,False
+20261210_060949_258938,ServiceTimeEntry,CostRateUsed,"DECIMAL(4,2)",Service Management,8,TEXT,False,False,2872,0,0,0,0.000000,2872,9,False,Monetary value candidate,False
+20261210_060949_258938,ServiceTimeEntry,ExtendedCost,"DECIMAL(6,2)",Service Management,9,TEXT,False,False,2872,0,0,0,0.000000,2872,2488,False,Monetary value candidate,False
+20261210_060949_258938,ServiceTimeEntry,ApprovedByEmployeeID,TEXT,Service Management,10,TEXT,False,False,2872,0,0,0,0.000000,2872,1,False,Identifier candidate,False
+20261210_060949_258938,ServiceTimeEntry,ApprovedDate,DATE,Service Management,11,TEXT,False,False,2872,0,0,0,0.000000,2872,903,False,Temporal attribute,False
+20261210_060949_258938,ServiceTimeEntry,BillingStatus,TEXT,Service Management,12,TEXT,False,False,2872,0,0,0,0.000000,2872,2,False,Categorical attribute candidate,False
+20261210_060949_258938,ServiceBillingLine,ServiceBillingLineID,TEXT,Service Management,1,TEXT,True,False,439,0,0,0,0.000000,439,439,False,Primary key,False
+20261210_060949_258938,ServiceBillingLine,ServiceEngagementID,TEXT,Service Management,2,TEXT,False,True,439,0,0,0,0.000000,439,239,False,Identifier candidate,False
+20261210_060949_258938,ServiceBillingLine,SalesInvoiceLineID,TEXT,Service Management,3,TEXT,False,False,439,0,0,0,0.000000,439,439,False,Identifier candidate,False
+20261210_060949_258938,ServiceBillingLine,BillingPeriodStartDate,DATE,Service Management,4,TEXT,False,False,439,0,0,0,0.000000,439,315,False,Temporal attribute,False
+20261210_060949_258938,ServiceBillingLine,BillingPeriodEndDate,DATE,Service Management,5,TEXT,False,False,439,0,0,0,0.000000,439,184,False,Temporal attribute,False
+20261210_060949_258938,ServiceBillingLine,BilledHours,"DECIMAL(5,2)",Service Management,6,TEXT,False,False,439,0,0,0,0.000000,439,407,False,Operational quantity candidate,False
+20261210_060949_258938,ServiceBillingLine,HourlyRate,"DECIMAL(4,1)",Service Management,7,TEXT,False,False,439,0,0,0,0.000000,439,4,False,Rate candidate,False
+20261210_060949_258938,ServiceBillingLine,LineAmount,"DECIMAL(7,2)",Service Management,8,TEXT,False,False,439,0,0,0,0.000000,439,434,False,Monetary value candidate,False
+20261210_060949_258938,ServiceBillingLine,Status,TEXT,Service Management,9,TEXT,False,False,439,0,0,0,0.000000,439,1,False,Categorical attribute candidate,False
+20261210_060949_258938,PromotionProgram,PromotionID,TEXT,Pricing and Promotions,1,TEXT,True,False,9,0,0,0,0.000000,9,9,False,Primary key,False
+20261210_060949_258938,PromotionProgram,PromotionCode,TEXT,Pricing and Promotions,2,TEXT,False,False,9,0,0,0,0.000000,9,9,False,Descriptive attribute,False
+20261210_060949_258938,PromotionProgram,PromotionName,TEXT,Pricing and Promotions,3,TEXT,False,False,9,0,0,0,0.000000,9,9,False,Descriptive attribute,False
+20261210_060949_258938,PromotionProgram,ScopeType,TEXT,Pricing and Promotions,4,TEXT,False,False,9,0,0,0,0.000000,9,3,False,Categorical attribute candidate,False
+20261210_060949_258938,PromotionProgram,CustomerSegment,TEXT,Pricing and Promotions,5,TEXT,False,False,9,6,0,6,66.666667,3,3,False,Descriptive attribute,False
+20261210_060949_258938,PromotionProgram,ItemGroup,TEXT,Pricing and Promotions,6,TEXT,False,False,9,6,0,6,66.666667,3,3,False,Descriptive attribute,False
+20261210_060949_258938,PromotionProgram,CollectionName,TEXT,Pricing and Promotions,7,TEXT,False,False,9,6,0,6,66.666667,3,3,False,Descriptive attribute,False
+20261210_060949_258938,PromotionProgram,DiscountPct,"DECIMAL(2,2)",Pricing and Promotions,8,TEXT,False,False,9,0,0,0,0.000000,9,3,False,Operational quantity candidate,False
+20261210_060949_258938,PromotionProgram,EffectiveStartDate,DATE,Pricing and Promotions,9,TEXT,False,False,9,0,0,0,0.000000,9,9,False,Temporal attribute,False
+20261210_060949_258938,PromotionProgram,EffectiveEndDate,DATE,Pricing and Promotions,10,TEXT,False,False,9,0,0,0,0.000000,9,9,False,Temporal attribute,False
+20261210_060949_258938,PromotionProgram,Status,TEXT,Pricing and Promotions,11,TEXT,False,False,9,0,0,0,0.000000,9,1,False,Categorical attribute candidate,False
+20261210_060949_258938,PromotionProgram,ApprovedByEmployeeID,TEXT,Pricing and Promotions,12,TEXT,False,False,9,0,0,0,0.000000,9,1,False,Identifier candidate,False
+20261210_060949_258938,PromotionProgram,ApprovedDate,DATE,Pricing and Promotions,13,TEXT,False,False,9,0,0,0,0.000000,9,9,False,Temporal attribute,False
+20261210_060949_258938,PriceList,PriceListID,TEXT,Pricing and Promotions,1,TEXT,True,False,14,0,0,0,0.000000,14,14,False,Primary key,False
+20261210_060949_258938,PriceList,PriceListName,TEXT,Pricing and Promotions,2,TEXT,False,False,14,0,0,0,0.000000,14,12,False,Descriptive attribute,False
+20261210_060949_258938,PriceList,ScopeType,TEXT,Pricing and Promotions,3,TEXT,False,False,14,0,0,0,0.000000,14,2,False,Categorical attribute candidate,False
+20261210_060949_258938,PriceList,CustomerID,TEXT,Pricing and Promotions,4,TEXT,False,False,14,7,0,7,50.000000,7,7,False,Identifier candidate,False
+20261210_060949_258938,PriceList,CustomerSegment,TEXT,Pricing and Promotions,5,TEXT,False,False,14,0,0,0,0.000000,14,4,False,Descriptive attribute,False
+20261210_060949_258938,PriceList,EffectiveStartDate,DATE,Pricing and Promotions,6,TEXT,False,False,14,0,0,0,0.000000,14,1,False,Temporal attribute,False
+20261210_060949_258938,PriceList,EffectiveEndDate,DATE,Pricing and Promotions,7,TEXT,False,False,14,0,0,0,0.000000,14,4,False,Temporal attribute,False
+20261210_060949_258938,PriceList,CurrencyCode,TEXT,Pricing and Promotions,8,TEXT,False,False,14,0,0,0,0.000000,14,1,False,Descriptive attribute,False
+20261210_060949_258938,PriceList,Status,TEXT,Pricing and Promotions,9,TEXT,False,False,14,0,0,0,0.000000,14,2,False,Categorical attribute candidate,False
+20261210_060949_258938,PriceList,ApprovedByEmployeeID,TEXT,Pricing and Promotions,10,TEXT,False,False,14,0,0,0,0.000000,14,1,False,Identifier candidate,False
+20261210_060949_258938,PriceList,ApprovedDate,DATE,Pricing and Promotions,11,TEXT,False,False,14,0,0,0,0.000000,14,1,False,Temporal attribute,False
+20261210_060949_258938,PriceListLine,PriceListLineID,TEXT,Pricing and Promotions,1,TEXT,True,False,2346,0,0,0,0.000000,2346,2346,False,Primary key,False
+20261210_060949_258938,PriceListLine,PriceListID,TEXT,Pricing and Promotions,2,TEXT,False,True,2346,0,0,0,0.000000,2346,11,False,Identifier candidate,False
+20261210_060949_258938,PriceListLine,ItemID,TEXT,Pricing and Promotions,3,TEXT,False,True,2346,0,0,0,0.000000,2346,207,False,Identifier candidate,False
+20261210_060949_258938,PriceListLine,MinimumQuantity,BIGINT,Pricing and Promotions,4,INTEGER,False,False,2346,0,0,0,0.000000,2346,3,False,Operational quantity candidate,False
+20261210_060949_258938,PriceListLine,UnitPrice,"DECIMAL(6,2)",Pricing and Promotions,5,TEXT,False,False,2346,0,0,0,0.000000,2346,1506,False,Unit monetary value candidate,False
+20261210_060949_258938,PriceListLine,MinimumUnitPrice,"DECIMAL(6,2)",Pricing and Promotions,6,TEXT,False,False,2346,0,0,0,0.000000,2346,823,False,Unit monetary value candidate,False
+20261210_060949_258938,PriceListLine,Status,TEXT,Pricing and Promotions,7,TEXT,False,False,2346,0,0,0,0.000000,2346,1,False,Categorical attribute candidate,False
+20261210_060949_258938,PriceOverrideApproval,PriceOverrideApprovalID,TEXT,Pricing and Promotions,1,TEXT,True,False,412,0,0,0,0.000000,412,412,False,Primary key,False
+20261210_060949_258938,PriceOverrideApproval,SalesOrderLineID,TEXT,Pricing and Promotions,2,TEXT,False,False,412,0,0,0,0.000000,412,412,False,Identifier candidate,False
+20261210_060949_258938,PriceOverrideApproval,CustomerID,TEXT,Pricing and Promotions,3,TEXT,False,False,412,0,0,0,0.000000,412,97,False,Identifier candidate,False
+20261210_060949_258938,PriceOverrideApproval,ItemID,TEXT,Pricing and Promotions,4,TEXT,False,False,412,0,0,0,0.000000,412,165,False,Identifier candidate,False
+20261210_060949_258938,PriceOverrideApproval,RequestedByEmployeeID,TEXT,Pricing and Promotions,5,TEXT,False,False,412,0,0,0,0.000000,412,6,False,Identifier candidate,False
+20261210_060949_258938,PriceOverrideApproval,ApprovedByEmployeeID,TEXT,Pricing and Promotions,6,TEXT,False,False,412,3,0,3,0.728155,409,1,False,Identifier candidate,False
+20261210_060949_258938,PriceOverrideApproval,RequestDate,DATE,Pricing and Promotions,7,TEXT,False,False,412,0,0,0,0.000000,412,335,False,Temporal attribute,False
+20261210_060949_258938,PriceOverrideApproval,ApprovedDate,DATE,Pricing and Promotions,8,TEXT,False,False,412,3,0,3,0.728155,409,333,False,Temporal attribute,False
+20261210_060949_258938,PriceOverrideApproval,ReferenceUnitPrice,"DECIMAL(6,2)",Pricing and Promotions,9,TEXT,False,False,412,0,0,0,0.000000,412,291,False,Unit monetary value candidate,False
+20261210_060949_258938,PriceOverrideApproval,RequestedUnitPrice,"DECIMAL(6,2)",Pricing and Promotions,10,TEXT,False,False,412,0,0,0,0.000000,412,247,False,Unit monetary value candidate,False
+20261210_060949_258938,PriceOverrideApproval,ApprovedUnitPrice,"DECIMAL(6,2)",Pricing and Promotions,11,TEXT,False,False,412,0,0,0,0.000000,412,247,False,Unit monetary value candidate,False
+20261210_060949_258938,PriceOverrideApproval,ReasonCode,TEXT,Pricing and Promotions,12,TEXT,False,False,412,0,0,0,0.000000,412,4,False,Categorical attribute candidate,False
+20261210_060949_258938,PriceOverrideApproval,Status,TEXT,Pricing and Promotions,13,TEXT,False,False,412,0,0,0,0.000000,412,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionAccrual,SalesCommissionAccrualID,TEXT,Sales Commissions,1,TEXT,True,False,27933,0,0,0,0.000000,27933,27933,False,Primary key,False
+20261210_060949_258938,SalesCommissionAccrual,AccrualNumber,TEXT,Sales Commissions,2,TEXT,False,False,27933,0,0,0,0.000000,27933,27933,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionAccrual,AccrualDate,DATE,Sales Commissions,3,TEXT,False,False,27933,0,0,0,0.000000,27933,1092,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionAccrual,SalesInvoiceID,TEXT,Sales Commissions,4,TEXT,False,True,27933,0,0,0,0.000000,27933,20914,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,SalesInvoiceLineID,TEXT,Sales Commissions,5,TEXT,False,False,27933,0,0,0,0.000000,27933,27933,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,SalesOrderID,TEXT,Sales Commissions,6,TEXT,False,False,27933,0,0,0,0.000000,27933,5768,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CustomerID,TEXT,Sales Commissions,7,TEXT,False,False,27933,0,0,0,0.000000,27933,211,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,SalesRepEmployeeID,TEXT,Sales Commissions,8,TEXT,False,False,27933,0,0,0,0.000000,27933,6,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,SalesCommissionRateID,TEXT,Sales Commissions,9,TEXT,False,True,27933,0,0,0,0.000000,27933,5,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,RevenueType,TEXT,Sales Commissions,10,TEXT,False,False,27933,0,0,0,0.000000,27933,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CustomerSegment,TEXT,Sales Commissions,11,TEXT,False,False,27933,0,0,0,0.000000,27933,5,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionAccrual,CommissionBaseAmount,"DECIMAL(7,2)",Sales Commissions,12,TEXT,False,False,27933,0,0,0,0.000000,27933,26487,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CommissionRatePct,"DECIMAL(3,3)",Sales Commissions,13,TEXT,False,False,27933,0,0,0,0.000000,27933,5,False,Rate or percentage candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CommissionAmount,"DECIMAL(6,2)",Sales Commissions,14,TEXT,False,False,27933,0,0,0,0.000000,27933,12225,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionAccrual,Status,TEXT,Sales Commissions,15,TEXT,False,False,27933,0,0,0,0.000000,27933,1,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CreatedByEmployeeID,TEXT,Sales Commissions,16,TEXT,False,False,27933,0,0,0,0.000000,27933,1,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAccrual,CreatedDate,TIMESTAMP,Sales Commissions,17,TEXT,False,False,27933,0,0,0,0.000000,27933,1092,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesCommissionAdjustmentID,TEXT,Sales Commissions,1,TEXT,True,False,637,0,0,0,0.000000,637,637,False,Primary key,False
+20261210_060949_258938,SalesCommissionAdjustment,AdjustmentNumber,TEXT,Sales Commissions,2,TEXT,False,False,637,0,0,0,0.000000,637,637,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionAdjustment,AdjustmentDate,DATE,Sales Commissions,3,TEXT,False,False,637,0,0,0,0.000000,637,469,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesCommissionAccrualID,TEXT,Sales Commissions,4,TEXT,False,True,637,0,0,0,0.000000,637,637,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CreditMemoID,TEXT,Sales Commissions,5,TEXT,False,False,637,0,0,0,0.000000,637,612,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CreditMemoLineID,TEXT,Sales Commissions,6,TEXT,False,False,637,0,0,0,0.000000,637,637,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesInvoiceID,TEXT,Sales Commissions,7,TEXT,False,False,637,0,0,0,0.000000,637,612,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesInvoiceLineID,TEXT,Sales Commissions,8,TEXT,False,False,637,0,0,0,0.000000,637,637,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesOrderID,TEXT,Sales Commissions,9,TEXT,False,False,637,0,0,0,0.000000,637,583,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CustomerID,TEXT,Sales Commissions,10,TEXT,False,False,637,0,0,0,0.000000,637,162,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,SalesRepEmployeeID,TEXT,Sales Commissions,11,TEXT,False,False,637,0,0,0,0.000000,637,6,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CommissionBaseReductionAmount,"DECIMAL(7,2)",Sales Commissions,12,TEXT,False,False,637,0,0,0,0.000000,637,628,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CommissionRatePct,"DECIMAL(3,3)",Sales Commissions,13,TEXT,False,False,637,0,0,0,0.000000,637,4,False,Rate or percentage candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,CommissionAdjustmentAmount,"DECIMAL(5,2)",Sales Commissions,14,TEXT,False,False,637,0,0,0,0.000000,637,575,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,Status,TEXT,Sales Commissions,15,TEXT,False,False,637,0,0,0,0.000000,637,1,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,ApprovedByEmployeeID,TEXT,Sales Commissions,16,TEXT,False,False,637,0,0,0,0.000000,637,4,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionAdjustment,ApprovedDate,DATE,Sales Commissions,17,TEXT,False,False,637,0,0,0,0.000000,637,469,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionPayment,SalesCommissionPaymentID,TEXT,Sales Commissions,1,TEXT,True,False,196,0,0,0,0.000000,196,196,False,Primary key,False
+20261210_060949_258938,SalesCommissionPayment,PaymentNumber,TEXT,Sales Commissions,2,TEXT,False,False,196,0,0,0,0.000000,196,196,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionPayment,PaymentDate,DATE,Sales Commissions,3,TEXT,False,False,196,0,0,0,0.000000,196,35,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionPayment,SalesRepEmployeeID,TEXT,Sales Commissions,4,TEXT,False,False,196,0,0,0,0.000000,196,6,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPayment,PeriodStartDate,DATE,Sales Commissions,5,TEXT,False,False,196,0,0,0,0.000000,196,35,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionPayment,PeriodEndDate,DATE,Sales Commissions,6,TEXT,False,False,196,0,0,0,0.000000,196,35,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionPayment,GrossAccrualAmount,"DECIMAL(7,2)",Sales Commissions,7,TEXT,False,False,196,0,0,0,0.000000,196,196,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionPayment,AdjustmentAmount,"DECIMAL(5,2)",Sales Commissions,8,TEXT,False,False,196,0,0,0,0.000000,196,179,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionPayment,NetPaymentAmount,"DECIMAL(7,2)",Sales Commissions,9,TEXT,False,False,196,0,0,0,0.000000,196,196,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionPayment,PaymentMethod,TEXT,Sales Commissions,10,TEXT,False,False,196,0,0,0,0.000000,196,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionPayment,ReferenceNumber,TEXT,Sales Commissions,11,TEXT,False,False,196,0,0,0,0.000000,196,196,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionPayment,Status,TEXT,Sales Commissions,12,TEXT,False,False,196,0,0,0,0.000000,196,1,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionPayment,ApprovedByEmployeeID,TEXT,Sales Commissions,13,TEXT,False,False,196,0,0,0,0.000000,196,1,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPayment,ClearedDate,DATE,Sales Commissions,14,TEXT,False,False,196,0,0,0,0.000000,196,82,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionPaymentLine,SalesCommissionPaymentLineID,TEXT,Sales Commissions,1,TEXT,True,False,27795,0,0,0,0.000000,27795,27795,False,Primary key,False
+20261210_060949_258938,SalesCommissionPaymentLine,SalesCommissionPaymentID,TEXT,Sales Commissions,2,TEXT,False,True,27795,0,0,0,0.000000,27795,196,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPaymentLine,SourceDocumentType,TEXT,Sales Commissions,3,TEXT,False,False,27795,0,0,0,0.000000,27795,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionPaymentLine,SourceDocumentID,TEXT,Sales Commissions,4,TEXT,False,False,27795,0,0,0,0.000000,27795,27176,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPaymentLine,SourceLineID,TEXT,Sales Commissions,5,TEXT,False,False,27795,0,0,0,0.000000,27795,27176,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPaymentLine,SalesRepEmployeeID,TEXT,Sales Commissions,6,TEXT,False,False,27795,0,0,0,0.000000,27795,6,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionPaymentLine,Amount,"DECIMAL(5,2)",Sales Commissions,7,TEXT,False,False,27795,0,0,0,0.000000,27795,12620,False,Monetary value candidate,False
+20261210_060949_258938,SalesCommissionRate,SalesCommissionRateID,TEXT,Sales Commissions,1,TEXT,True,False,8,0,0,0,0.000000,8,8,False,Primary key,False
+20261210_060949_258938,SalesCommissionRate,RevenueType,TEXT,Sales Commissions,2,TEXT,False,False,8,0,0,0,0.000000,8,2,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionRate,CustomerSegment,TEXT,Sales Commissions,3,TEXT,False,False,8,0,0,0,0.000000,8,4,False,Descriptive attribute,False
+20261210_060949_258938,SalesCommissionRate,RatePct,"DECIMAL(3,3)",Sales Commissions,4,TEXT,False,False,8,0,0,0,0.000000,8,6,False,Other numeric attribute,False
+20261210_060949_258938,SalesCommissionRate,EffectiveStartDate,DATE,Sales Commissions,5,TEXT,False,False,8,0,0,0,0.000000,8,1,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionRate,EffectiveEndDate,DATE,Sales Commissions,6,TEXT,False,False,8,0,0,0,0.000000,8,1,False,Temporal attribute,False
+20261210_060949_258938,SalesCommissionRate,Status,TEXT,Sales Commissions,7,TEXT,False,False,8,0,0,0,0.000000,8,1,False,Categorical attribute candidate,False
+20261210_060949_258938,SalesCommissionRate,ApprovedByEmployeeID,TEXT,Sales Commissions,8,TEXT,False,False,8,0,0,0,0.000000,8,1,False,Identifier candidate,False
+20261210_060949_258938,SalesCommissionRate,ApprovedDate,DATE,Sales Commissions,9,TEXT,False,False,8,0,0,0,0.000000,8,1,False,Temporal attribute,False

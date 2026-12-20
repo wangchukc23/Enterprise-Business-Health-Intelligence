@@ -1,0 +1,9 @@
+﻿Run_ID,View_Name,Independently_Validated_Record_Count,Present_In_Production,SQL_Definition_Preserved,Certified_Database_Checksum_Matched,Technical_Promotion_Passed,Record_Count_Validation_Basis,Financial_Reporting_Approved
+20261210_044859_690529,vw_fin_account_mapping,104,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_journal_classification,851,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_general_ledger,815921,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_account_activity,2247,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_monthly_trial_balance,38,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_monthly_income_statement,38,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_annual_income_statement,4,True,True,True,True,Stage 12E and exact database checksum,False
+20261210_044859_690529,vw_fin_cost_centre_expenses,396,True,True,True,True,Stage 12E and exact database checksum,False

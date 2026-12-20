@@ -1,0 +1,103 @@
+======================================================================
+ENTERPRISE BUSINESS HEALTH INTELLIGENCE
+SALES AND CUSTOMER DATA STRUCTURE ASSESSMENT
+STAGE 4.7.3.1
+======================================================================
+Run ID: 20261210_060949_258938
+
+PRODUCTION DATABASE PROTECTION
+----------------------------------------------------------------------
+Database checksum before: 794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0
+Database checksum after: 794BCDD9B343EC053C5C9E93867D4696189E071962FD3255E2AAF14FEB3C53B0
+Production database unchanged: True
+
+SALES BUSINESS PROCESS COVERAGE
+----------------------------------------------------------------------
+Customer Management: 1 tables; 220 records
+Sales and Order Management: 4 tables; 76,935 records
+Shipment and Fulfilment: 2 tables; 37,210 records
+Returns and Refunds: 5 tables; 2,720 records
+Service Management: 4 tables; 4,111 records
+Pricing and Promotions: 4 tables; 2,781 records
+Sales Commissions: 5 tables; 56,569 records
+
+SALES DATA STRUCTURE
+----------------------------------------------------------------------
+Sales tables assessed: 25
+Sales source records: 180,546
+Sales source columns: 288
+Sales missing cells: 104,959
+Entirely empty sales columns: 0
+Valid sales primary keys: 25
+Transaction grain definitions proposed: 25
+Business transaction grains approved: 0
+
+STATUS AND TEMPORAL ASSESSMENT
+----------------------------------------------------------------------
+Categorical value profiles: 90
+Temporal attributes assessed: 37
+Temporal parse failures: 0
+
+NUMERIC AND MONETARY ASSESSMENT
+----------------------------------------------------------------------
+Numeric attributes assessed: 61
+Potential monetary attributes: 35
+Potential monetary attributes compatible with two-decimal integer scaling: 35
+Numeric parse failures: 0
+SQLite REAL nonzero diagnostic differences: 1
+Financial reporting currency confirmed: False
+Commercial monetary aggregations approved: 0
+
+CUSTOMER ACTIVITY PROFILE
+----------------------------------------------------------------------
+Customer master records: 220
+Customers with observed orders: 211
+Customers without observed orders: 9
+Customers with multiple observed orders: 211
+Orders linked to customer master: 5,819
+Observed customer participation percentage: 95.909091
+Observed multiple-order customer percentage: 100.000000
+Approved order status filters applied: False
+Customer activity measures are diagnostic only.
+
+RELATIONSHIP ASSESSMENT
+----------------------------------------------------------------------
+Relationship candidates assessed: 71
+Declared sales-related foreign keys assessed: 32
+Technically compatible relationships: 66
+Cross-department relationship candidates: 16
+Potential parent measure duplication risks: 53
+Analytical joins approved: 0
+
+SALES AND FINANCIAL INTEGRATION
+----------------------------------------------------------------------
+Financial reconciliation assessment records: 52
+Sales-to-financial business reconciliation approved: False
+
+SALES KPI FEASIBILITY
+----------------------------------------------------------------------
+Proposed sales KPIs assessed: 12
+KPIs with required source tables available: 12
+Sales KPI formulas approved: 0
+Sales KPIs validated: 0
+Sales KPIs certified: 0
+
+======================================================================
+FINAL SALES DATA ASSESSMENT STATUS
+======================================================================
+Validation controls assessed: 395
+Validation controls passed: 395
+Validation controls failed: 0
+Validation success rate: 100.00%
+Critical exceptions: 0
+Review exceptions: 18
+Production database unchanged: True
+Validation execution completed: True
+Validation reports generated: True
+Production database modified: False
+Sales analytical views created: 0
+Sales technical assessment passed: True
+Ready for Stage 4.7.3.2: True
+Assessment scope: Technical profiling and preliminary analytical feasibility
+Execution time in seconds: 45.68
+Completion date: 2026-12-10 06:10:34

@@ -1,0 +1,13 @@
+﻿Run_ID,KPI_ID,KPI_Name,Proposed_Formula,Technical_Readiness,Business_Approved,KPI_Certified,Analytical_Source,Technically_Reconciled,Limitation
+20261210_052911_894336,FIN01,Recognised revenue,NetRevenueMinor / 100,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Revenue recognition policy and currency unconfirmed.
+20261210_052911_894336,FIN02,Cost of goods sold,COGSMinor / 100,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Account classification requires business approval.
+20261210_052911_894336,FIN03,Gross profit,GrossProfitMinor / 100,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Depends on provisional revenue and COGS definitions.
+20261210_052911_894336,FIN04,Gross profit margin,GrossProfitMinor / NetRevenueMinor,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Recalculate from aggregated values; undefined for nonpositive net revenue.
+20261210_052911_894336,FIN05,Operating expenses,OperatingExpensesMinor / 100,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Management expense categories remain provisional.
+20261210_052911_894336,FIN06,Operating profit,OperatingProfitMinor / 100,Technically reconciled - provisional,False,False,fin_fact_monthly_income_statement.csv,True,Financial classification approval pending.
+20261210_052911_894336,FIN07,Budget variance,Not approved,Deferred,False,False,Budget; BudgetLine; GLEntry,False,Budget sources remain unreconciled.
+20261210_052911_894336,FIN08,Accounts receivable outstanding,Not approved,Deferred,False,False,SalesInvoice; CashReceiptApplication; CreditMemo,False,As-of balances and settlement treatment require additional reconciliation.
+20261210_052911_894336,FIN09,Accounts payable outstanding,Not approved,Deferred,False,False,PurchaseInvoice; DisbursementPayment,False,Payment allocations and as-of balances require additional reconciliation.
+20261210_052911_894336,FIN10,Cash balance,Not approved,Deferred,False,False,Account; GLEntry,False,Cumulative cash balance and opening treatment require dedicated validation.
+20261210_052911_894336,FIN11,Outstanding debt,Not approved,Deferred,False,False,DebtAgreement; DebtScheduleLine; GLEntry,False,Debt principal and accounting balances require dedicated reconciliation.
+20261210_052911_894336,FIN12,Current ratio,Not approved,Deferred,False,False,Account; GLEntry,False,Validated cumulative current asset and current liability balances are unavailable.
