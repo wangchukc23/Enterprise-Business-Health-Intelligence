@@ -1,3 +1,0 @@
-Column_Name,Records_Assessed,Exact_Decimal_Total,Scale_Factor,Scaled_Integer_Total,Reconstructed_Total,Maximum_Scaled_Value,Absolute_Scaled_Total,Roundtrip_Failures,Integer_Aggregation_Safe
-Debit,815921,731949908.31,100,73194990831,731949908.31,1748255065,73194990831,0,True
-Credit,815921,731949908.31,100,73194990831,731949908.31,1018382146,73194990831,0,True

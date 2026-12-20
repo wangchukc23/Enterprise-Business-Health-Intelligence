@@ -1,9 +1,0 @@
-﻿View_Name,Expected_Record_Count,Actual_Record_Count,Record_Count_Difference,Mismatch_Count,Validation_Passed,Business_Approval
-vw_fin_account_mapping,104,104,0,0,True,False
-vw_fin_journal_classification,851,851,0,0,True,False
-vw_fin_general_ledger,815921,815921,0,0,True,False
-vw_fin_account_activity,2247,2247,0,0,True,False
-vw_fin_monthly_trial_balance,38,38,0,0,True,False
-vw_fin_monthly_income_statement,38,38,0,0,True,False
-vw_fin_annual_income_statement,4,4,0,0,True,False
-vw_fin_cost_centre_expenses,396,396,0,0,True,False

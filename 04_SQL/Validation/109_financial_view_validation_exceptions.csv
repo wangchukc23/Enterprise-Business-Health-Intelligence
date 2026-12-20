@@ -1,8 +1,0 @@
-﻿Phase,Priority,Issue
-Business interpretation review,Review,Financial reporting currency remains unconfirmed.
-Business interpretation review,Review,Financial account categories and management expense classifications remain provisional.
-Business interpretation review,Review,Budget and BudgetLine reconciliation remains unresolved. Budget variance is not certified.
-Business interpretation review,Review,"Annual period coverage represents observed fiscal periods, not independently confirmed complete fiscal years."
-Business interpretation review,Review,Calculated profit before tax has not been independently approved as an accounting reporting measure.
-Business interpretation review,Review,"Monthly trial balance represents monthly ledger movements, not cumulative account closing balances."
-Business interpretation review,Review,JournalEntry.TotalAmount is preserved but its accounting definition has not been independently reconciled.

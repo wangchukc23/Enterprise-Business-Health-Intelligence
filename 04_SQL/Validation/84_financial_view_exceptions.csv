@@ -1,4 +1,0 @@
-Implementation_Phase,Validation_Test,Expected_Result,Actual_Result,Priority
-Protected transaction initialization,Original business table count,82,0,Critical
-Protected transaction initialization,Original business record count,2270230,0,Critical
-Protected transaction initialization,Implementation exception,Successful implementation,2 blocking validation controls failed.,Critical

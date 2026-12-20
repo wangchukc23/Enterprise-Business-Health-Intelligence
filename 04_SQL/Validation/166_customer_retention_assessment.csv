@@ -1,4 +1,0 @@
-﻿Run_ID,Calendar_Year,Observed_Purchasing_Customers,Observed_Months,Observed_Order_Count,Observed_Repeat_Customers,Observed_Repeat_Rate_Pct,Prior_Year_Observed,Prior_Year_Customers,Retained_Customers,Prior_Customers_Not_Observed_Current_Year,Customers_Not_In_Prior_Year,First_Observed_Customers,Reactivated_Observed_Customers,Diagnostic_Retention_Rate_Pct,Both_Years_Have_12_Observed_Months,Complete_Reporting_Period_Confirmed,Approved_Status_Filter_Applied,Retention_KPI_Approved
-20261210_062329_357662,2024,210,12,1941,208,99.047619,False,,,,,210,,,False,False,False,False
-20261210_062329_357662,2025,210,12,1942,208,99.047619,True,210,209,1,1,1,0,99.523810,True,False,False,False
-20261210_062329_357662,2026,209,12,1936,204,97.607656,True,210,208,2,1,0,1,99.047619,True,False,False,False

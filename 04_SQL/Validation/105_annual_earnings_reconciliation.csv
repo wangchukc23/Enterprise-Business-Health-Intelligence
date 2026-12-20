@@ -1,5 +1,0 @@
-﻿FiscalYear,ObservedReportingPeriods,PeriodCoverage,CalculatedProfitBeforeTaxMinor,CalculatedProfitBeforeTax,RecordedEarningsTransferMinor,RecordedEarningsTransfer,DifferenceMinor,Difference,ReconciliationStatus,BusinessDefinitionConfirmed
-2024,12,12 periods observed,511030827,5110308.27,511030827,5110308.27,0,0.00,Exact numerical agreement,False
-2025,12,12 periods observed,513435471,5134354.71,513435471,5134354.71,0,0.00,Exact numerical agreement,False
-2026,12,12 periods observed,450361124,4503611.24,450361124,4503611.24,0,0.00,Exact numerical agreement,False
-2027,2,Partial year coverage,0,0.00,,,,,No recorded earnings transfer,False

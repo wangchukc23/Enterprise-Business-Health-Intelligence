@@ -1,2 +1,0 @@
-Table_Name,Error_Type,Error_Message,Recorded_At
-,RuntimeError,Expected only the three existing audit tables. Do not rerun this script on an already loaded database.,2026-12-09T05:32:44

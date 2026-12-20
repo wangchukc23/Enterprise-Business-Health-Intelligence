@@ -1,7 +1,0 @@
-Business_Process,Business_Tables,Business_Columns,Manifest_Records,Internal_Relationships,Incoming_Cross_Department_Relationships,Outgoing_Cross_Department_Relationships,Connected_Departments,Connected_Department_Names
-"Finance, Accounting & Corporate Assets",12,136,884371,8,2,4,3,"Human Resources, Time & Payroll | Manufacturing & Production | Sales, Customer & Service Management"
-"Sales, Customer & Service Management",25,288,180546,22,8,2,3,"Finance, Accounting & Corporate Assets | Human Resources, Time & Payroll | Inventory, Demand & Supply Planning"
-Procurement & Accounts Payable,9,95,247407,12,3,0,1,"Inventory, Demand & Supply Planning"
-Manufacturing & Production,15,131,329249,14,5,1,3,"Finance, Accounting & Corporate Assets | Human Resources, Time & Payroll | Inventory, Demand & Supply Planning"
-"Inventory, Demand & Supply Planning",7,106,194877,7,1,11,3,"Manufacturing & Production | Procurement & Accounts Payable | Sales, Customer & Service Management"
-"Human Resources, Time & Payroll",14,166,433780,14,2,3,3,"Finance, Accounting & Corporate Assets | Manufacturing & Production | Sales, Customer & Service Management"
