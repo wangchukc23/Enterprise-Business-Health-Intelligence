@@ -1,0 +1,9 @@
+﻿Risk,ProposedResponsibleRole,RequiredEvidence,Status,ActualOwnerApproval
+As-of leakage or revisions,Data owner,Immutable prediction-time values and source replay,OPEN,FALSE
+Completed-only selection,Analytics lead,Prospective cohort definition and censoring protocol,OPEN,FALSE
+Weak procurement discrimination and calibration,Procurement owner,Prespecified metric and utility targets; new prospective validation,OPEN,FALSE
+Constant manufacturing model and underprediction,Manufacturing owner,Release-time feature audit and prospective baseline improvement,OPEN,FALSE
+Unmeasured financial utility,Finance owner,Approved unit costs and measured intervention outcomes,OPEN,FALSE
+Unknown staffing and workflow capacity,Operations owner,"Document capacity, review timing and escalation",OPEN,FALSE
+Privacy and inappropriate individual ranking,Data governance owner,"Access, purpose limitation and review controls",OPEN,FALSE
+Model drift and release governance,Technical and business owners,"Monitoring, audit trails, change control, rollback and separate approval",OPEN,FALSE

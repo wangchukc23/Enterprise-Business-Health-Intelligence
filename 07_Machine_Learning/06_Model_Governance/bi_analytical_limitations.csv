@@ -1,0 +1,10 @@
+﻿Department,Issue,Status,RequiredForOperationalUse
+enterprise,No independently verified historical prediction-time availability or due-date revisions,OPEN,TRUE
+enterprise,Completed-outcome selection and cutoff censoring,OPEN,TRUE
+enterprise,Previously explored chronological holdout and no prospective external validation,OPEN,TRUE
+enterprise,"Unapproved KPI thresholds, business policies, health scoring and reporting cutoff",OPEN,TRUE
+enterprise,Weak procurement discrimination and poor probability reliability,OPEN,TRUE
+enterprise,Constant manufacturing median without incremental performance,OPEN,TRUE
+enterprise,"No measured monetary costs, benefits or intervention effectiveness",OPEN,TRUE
+enterprise,"No approved operating threshold, staffing capacity, or operational workflow",OPEN,TRUE
+enterprise,No formal authorization for deployment or public release,OPEN,TRUE

@@ -1,0 +1,13 @@
+﻿Control,Allowed,Reason
+Business KPI certification,FALSE,No business policy approval; not certified
+Enterprise health scoring,FALSE,"No approved thresholds, weights or health score"
+Model training or tuning,FALSE,Historical experimental fits only; no new fitting
+Prediction or inference,FALSE,No new scores or record-level risk ranking
+Operational deployment,FALSE,20 of 22 gates blocked or unverified
+Financial benefits,FALSE,Hypothetical dimensionless scenarios only
+Causal claims,FALSE,"Associations, not causal determinants"
+Historical feature availability,FALSE,As-of and revision history unverified
+Untouched holdout,FALSE,Holdout has already been explored
+Public release,FALSE,Separate data-owner and release authorization required
+Database writes,FALSE,SQLite read-only and query-only
+Technical reporting preparation,TRUE,"Internal, retrospective, restricted; verify final summary before using handover"
