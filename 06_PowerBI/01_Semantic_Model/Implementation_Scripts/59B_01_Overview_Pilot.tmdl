@@ -1,0 +1,33 @@
+createOrReplace
+
+	/// Internal retrospective overview; no certified business KPIs
+	table Overview
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Value
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Value
+
+		column Unit
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Unit
+
+		column Qualification
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Qualification
+
+		partition Overview = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Overview")
+				in
+					Source
+

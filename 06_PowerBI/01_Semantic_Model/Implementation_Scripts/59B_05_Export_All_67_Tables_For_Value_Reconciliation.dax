@@ -1,0 +1,953 @@
+EVALUATE
+UNION (
+    SELECTCOLUMNS (
+        'Overview',
+        "Table", "Overview",
+        "RowPayload",
+            IF ( ISBLANK ( 'Overview'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Overview'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Overview'[Value] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Overview'[Value], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Overview'[Unit] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Overview'[Unit], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Overview'[Qualification] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Overview'[Qualification], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Departments',
+        "Table", "Departments",
+        "RowPayload",
+            IF ( ISBLANK ( 'Departments'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[DepartmentName] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[DepartmentName], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[AnalyticalSource] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[AnalyticalSource], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[Question] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[Question], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[SourceRows] ), "N", "V" & FORMAT ( 'Departments'[SourceRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[HistoricalDatedRows] ), "N", "V" & FORMAT ( 'Departments'[HistoricalDatedRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[UndatedRows] ), "N", "V" & FORMAT ( 'Departments'[UndatedRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[AfterCutoff] ), "N", "V" & FORMAT ( 'Departments'[AfterCutoff], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[FirstRecordedDate] ), "N", "V" & FORMAT ( 'Departments'[FirstRecordedDate], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[LastRecordedDate] ), "N", "V" & FORMAT ( 'Departments'[LastRecordedDate], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[MonthlyRows] ), "N", "V" & FORMAT ( 'Departments'[MonthlyRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[QuarterlyRows] ), "N", "V" & FORMAT ( 'Departments'[QuarterlyRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[PredictiveCandidate] ), "N", "V" & IF ( 'Departments'[PredictiveCandidate], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[OperationalApproval] ), "N", "V" & IF ( 'Departments'[OperationalApproval], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[Restriction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[Restriction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Departments'[Recommendation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Departments'[Recommendation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feasibility',
+        "Table", "Feasibility",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feasibility'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Question] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Question], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Source] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Source], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Grain] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Grain], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Rows] ), "N", "V" & FORMAT ( 'Feasibility'[Rows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Distinct_Keys] ), "N", "V" & FORMAT ( 'Feasibility'[Distinct_Keys], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Null_Keys] ), "N", "V" & FORMAT ( 'Feasibility'[Null_Keys], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Duplicate_Keys] ), "N", "V" & FORMAT ( 'Feasibility'[Duplicate_Keys], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Fields] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Fields], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Missing] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Missing], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Storage_Types] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Storage_Types], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Temporal_Field] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Temporal_Field], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[First_Date] ), "N", "V" & FORMAT ( 'Feasibility'[First_Date], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Last_Date] ), "N", "V" & FORMAT ( 'Feasibility'[Last_Date], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Invalid_Or_Missing_Date] ), "N", "V" & FORMAT ( 'Feasibility'[Invalid_Or_Missing_Date], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Monthly_Counts] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Monthly_Counts], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Candidate_Features] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Candidate_Features], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Complete_Feature_Rows] ), "N", "V" & FORMAT ( 'Feasibility'[Complete_Feature_Rows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Excluded_Outcome_Fields] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Excluded_Outcome_Fields], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Target_Kind] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Target_Kind], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Target_Eligible_Rows] ), "N", "V" & FORMAT ( 'Feasibility'[Target_Eligible_Rows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Missing_Completion] ), "N", "V" & FORMAT ( 'Feasibility'[Missing_Completion], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Invalid_Target] ), "N", "V" & FORMAT ( 'Feasibility'[Invalid_Target], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Target_Class_Counts] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Target_Class_Counts], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Duration_Summary] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Duration_Summary], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Target_Months] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Target_Months], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Candidate_Split] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Candidate_Split], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Restriction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feasibility'[Restriction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Feature_AsOf_Verified] ), "N", "V" & IF ( 'Feasibility'[Feature_AsOf_Verified], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Feasibility'[Model_Training_Authorized] ), "N", "V" & IF ( 'Feasibility'[Model_Training_Authorized], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Missingness',
+        "Table", "Missingness",
+        "RowPayload",
+            IF ( ISBLANK ( 'Missingness'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Missingness'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Missingness'[Field] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Missingness'[Field], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Missingness'[SourceRows] ), "N", "V" & FORMAT ( 'Missingness'[SourceRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Missingness'[Missing] ), "N", "V" & FORMAT ( 'Missingness'[Missing], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Missingness'[InvalidNumeric] ), "N", "V" & FORMAT ( 'Missingness'[InvalidNumeric], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Distributions',
+        "Table", "Distributions",
+        "RowPayload",
+            IF ( ISBLANK ( 'Distributions'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Distributions'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Distributions'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[N] ), "N", "V" & FORMAT ( 'Distributions'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Min] ), "N", "V" & FORMAT ( 'Distributions'[Min], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Max] ), "N", "V" & FORMAT ( 'Distributions'[Max], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Mean] ), "N", "V" & FORMAT ( 'Distributions'[Mean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Median] ), "N", "V" & FORMAT ( 'Distributions'[Median], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Q1] ), "N", "V" & FORMAT ( 'Distributions'[Q1], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Q3] ), "N", "V" & FORMAT ( 'Distributions'[Q3], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[P95] ), "N", "V" & FORMAT ( 'Distributions'[P95], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Std_Population] ), "N", "V" & FORMAT ( 'Distributions'[Std_Population], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Skewness] ), "N", "V" & FORMAT ( 'Distributions'[Skewness], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[IQR] ), "N", "V" & FORMAT ( 'Distributions'[IQR], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Lower_Fence] ), "N", "V" & FORMAT ( 'Distributions'[Lower_Fence], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Upper_Fence] ), "N", "V" & FORMAT ( 'Distributions'[Upper_Fence], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[IQR_Flags] ), "N", "V" & FORMAT ( 'Distributions'[IQR_Flags], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Zero] ), "N", "V" & FORMAT ( 'Distributions'[Zero], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Distributions'[Negative] ), "N", "V" & FORMAT ( 'Distributions'[Negative], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Outlier_profiles',
+        "Table", "Outlier_profiles",
+        "RowPayload",
+            IF ( ISBLANK ( 'Outlier_profiles'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Outlier_profiles'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Outlier_profiles'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[N] ), "N", "V" & FORMAT ( 'Outlier_profiles'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[Lower_Fence] ), "N", "V" & FORMAT ( 'Outlier_profiles'[Lower_Fence], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[Upper_Fence] ), "N", "V" & FORMAT ( 'Outlier_profiles'[Upper_Fence], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[IQR_Flags] ), "N", "V" & FORMAT ( 'Outlier_profiles'[IQR_Flags], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[Min] ), "N", "V" & FORMAT ( 'Outlier_profiles'[Min], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outlier_profiles'[Max] ), "N", "V" & FORMAT ( 'Outlier_profiles'[Max], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_correlations',
+        "Table", "Feature_correlations",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_correlations'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_correlations'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[Pair] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_correlations'[Pair], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[N] ), "N", "V" & FORMAT ( 'Feature_correlations'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[Pearson] ), "N", "V" & FORMAT ( 'Feature_correlations'[Pearson], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[Spearman] ), "N", "V" & FORMAT ( 'Feature_correlations'[Spearman], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[Causal] ), "N", "V" & IF ( 'Feature_correlations'[Causal], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_correlations'[Feature_AsOf_Verified] ), "N", "V" & IF ( 'Feature_correlations'[Feature_AsOf_Verified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'EDA_findings',
+        "Table", "EDA_findings",
+        "RowPayload",
+            IF ( ISBLANK ( 'EDA_findings'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'EDA_findings'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'EDA_findings'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'EDA_findings'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'EDA_findings'[Evidence] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'EDA_findings'[Evidence], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'EDA_findings'[Interpretation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'EDA_findings'[Interpretation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'EDA_findings'[Restriction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'EDA_findings'[Restriction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'EDA_findings'[Certified] ), "N", "V" & IF ( 'EDA_findings'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Target_accounting',
+        "Table", "Target_accounting",
+        "RowPayload",
+            IF ( ISBLANK ( 'Target_accounting'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Target_accounting'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Eligible] ), "N", "V" & FORMAT ( 'Target_accounting'[Eligible], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Historical_eligible] ), "N", "V" & FORMAT ( 'Target_accounting'[Historical_eligible], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Historical_outcome_after_cutoff] ), "N", "V" & FORMAT ( 'Target_accounting'[Historical_outcome_after_cutoff], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Missing_completion] ), "N", "V" & FORMAT ( 'Target_accounting'[Missing_completion], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Historical_missing_or_invalid] ), "N", "V" & FORMAT ( 'Target_accounting'[Historical_missing_or_invalid], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Target_accounting'[Invalid] ), "N", "V" & FORMAT ( 'Target_accounting'[Invalid], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Monthly',
+        "Table", "Monthly",
+        "RowPayload",
+            IF ( ISBLANK ( 'Monthly'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Monthly'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Index] ), "N", "V" & FORMAT ( 'Monthly'[Index], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Monthly'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Value] ), "N", "V" & FORMAT ( 'Monthly'[Value], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[N] ), "N", "V" & FORMAT ( 'Monthly'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[SourceRows] ), "N", "V" & FORMAT ( 'Monthly'[SourceRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Complete] ), "N", "V" & IF ( 'Monthly'[Complete], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Eligible] ), "N", "V" & IF ( 'Monthly'[Eligible], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[PeriodEnd] ), "N", "V" & FORMAT ( 'Monthly'[PeriodEnd], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Monthly'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Monthly'[Unit] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Monthly'[Unit], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Quarterly',
+        "Table", "Quarterly",
+        "RowPayload",
+            IF ( ISBLANK ( 'Quarterly'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Quarterly'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Index] ), "N", "V" & FORMAT ( 'Quarterly'[Index], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Quarterly'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Value] ), "N", "V" & FORMAT ( 'Quarterly'[Value], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[N] ), "N", "V" & FORMAT ( 'Quarterly'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[SourceRows] ), "N", "V" & FORMAT ( 'Quarterly'[SourceRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Complete] ), "N", "V" & IF ( 'Quarterly'[Complete], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Eligible] ), "N", "V" & IF ( 'Quarterly'[Eligible], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[PeriodEnd] ), "N", "V" & FORMAT ( 'Quarterly'[PeriodEnd], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Quarterly'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Quarterly'[Unit] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Quarterly'[Unit], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Period_comparisons',
+        "Table", "Period_comparisons",
+        "RowPayload",
+            IF ( ISBLANK ( 'Period_comparisons'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Period_comparisons'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[Frequency] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Period_comparisons'[Frequency], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Period_comparisons'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Period_comparisons'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[Lag] ), "N", "V" & FORMAT ( 'Period_comparisons'[Lag], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[Change] ), "N", "V" & FORMAT ( 'Period_comparisons'[Change], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[PercentChange] ), "N", "V" & FORMAT ( 'Period_comparisons'[PercentChange], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Period_comparisons'[PercentagePointChange] ), "N", "V" & FORMAT ( 'Period_comparisons'[PercentagePointChange], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Rolling_averages',
+        "Table", "Rolling_averages",
+        "RowPayload",
+            IF ( ISBLANK ( 'Rolling_averages'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Rolling_averages'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Rolling_averages'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Rolling_averages'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Rolling_averages'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Rolling_averages'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Rolling_averages'[Rolling3] ), "N", "V" & FORMAT ( 'Rolling_averages'[Rolling3], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Trend_estimates',
+        "Table", "Trend_estimates",
+        "RowPayload",
+            IF ( ISBLANK ( 'Trend_estimates'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Trend_estimates'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Trend_estimates'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Trend_estimates'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Trend_estimates'[N] ), "N", "V" & FORMAT ( 'Trend_estimates'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Trend_estimates'[SlopePerMonth] ), "N", "V" & FORMAT ( 'Trend_estimates'[SlopePerMonth], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Trend_estimates'[Certified] ), "N", "V" & IF ( 'Trend_estimates'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Seasonality',
+        "Table", "Seasonality",
+        "RowPayload",
+            IF ( ISBLANK ( 'Seasonality'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Seasonality'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Seasonality'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Seasonality'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Seasonality'[Month] ), "N", "V" & FORMAT ( 'Seasonality'[Month], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Seasonality'[N] ), "N", "V" & FORMAT ( 'Seasonality'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Seasonality'[MeanDetrended] ), "N", "V" & FORMAT ( 'Seasonality'[MeanDetrended], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Deterioration',
+        "Table", "Deterioration",
+        "RowPayload",
+            IF ( ISBLANK ( 'Deterioration'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Deterioration'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Deterioration'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Deterioration'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Deterioration'[Direction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Deterioration'[Direction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Deterioration'[Recent3VsPrior3] ), "N", "V" & FORMAT ( 'Deterioration'[Recent3VsPrior3], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Deterioration'[Flag] ), "N", "V" & IF ( 'Deterioration'[Flag], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Deterioration'[ThresholdApproved] ), "N", "V" & IF ( 'Deterioration'[ThresholdApproved], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Temporal_findings',
+        "Table", "Temporal_findings",
+        "RowPayload",
+            IF ( ISBLANK ( 'Temporal_findings'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_findings'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_findings'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[CompleteMonths] ), "N", "V" & FORMAT ( 'Temporal_findings'[CompleteMonths], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[SlopePerMonth] ), "N", "V" & FORMAT ( 'Temporal_findings'[SlopePerMonth], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[Recent3VsPrior3] ), "N", "V" & FORMAT ( 'Temporal_findings'[Recent3VsPrior3], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[Interpretation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_findings'[Interpretation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_findings'[Certified] ), "N", "V" & IF ( 'Temporal_findings'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Anomaly_risk',
+        "Table", "Anomaly_risk",
+        "RowPayload",
+            IF ( ISBLANK ( 'Anomaly_risk'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_risk'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_risk'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[Population] ), "N", "V" & FORMAT ( 'Anomaly_risk'[Population], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[UniqueFlagged] ), "N", "V" & FORMAT ( 'Anomaly_risk'[UniqueFlagged], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[FlagRate] ), "N", "V" & FORMAT ( 'Anomaly_risk'[FlagRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[MethodCounts] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_risk'[MethodCounts], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[TemporalFlags] ), "N", "V" & FORMAT ( 'Anomaly_risk'[TemporalFlags], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_risk'[Certified] ), "N", "V" & IF ( 'Anomaly_risk'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Robust_baselines',
+        "Table", "Robust_baselines",
+        "RowPayload",
+            IF ( ISBLANK ( 'Robust_baselines'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Robust_baselines'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Robust_baselines'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[N] ), "N", "V" & FORMAT ( 'Robust_baselines'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Robust_baselines'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[Median] ), "N", "V" & FORMAT ( 'Robust_baselines'[Median], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[IQR] ), "N", "V" & FORMAT ( 'Robust_baselines'[IQR], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[MAD] ), "N", "V" & FORMAT ( 'Robust_baselines'[MAD], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[Lower] ), "N", "V" & FORMAT ( 'Robust_baselines'[Lower], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[Upper] ), "N", "V" & FORMAT ( 'Robust_baselines'[Upper], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Robust_baselines'[P99] ), "N", "V" & FORMAT ( 'Robust_baselines'[P99], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Anomaly_method_counts',
+        "Table", "Anomaly_method_counts",
+        "RowPayload",
+            IF ( ISBLANK ( 'Anomaly_method_counts'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_method_counts'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_method_counts'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_method_counts'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_method_counts'[Method] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_method_counts'[Method], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_method_counts'[MethodFlags] ), "N", "V" & FORMAT ( 'Anomaly_method_counts'[MethodFlags], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Temporal_anomalies',
+        "Table", "Temporal_anomalies",
+        "RowPayload",
+            IF ( ISBLANK ( 'Temporal_anomalies'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_anomalies'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_anomalies'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_anomalies'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_anomalies'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_anomalies'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_anomalies'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_anomalies'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_anomalies'[Methods] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Temporal_anomalies'[Methods], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Temporal_anomalies'[Certified] ), "N", "V" & IF ( 'Temporal_anomalies'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Anomaly_findings',
+        "Table", "Anomaly_findings",
+        "RowPayload",
+            IF ( ISBLANK ( 'Anomaly_findings'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_findings'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_findings'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[Population] ), "N", "V" & FORMAT ( 'Anomaly_findings'[Population], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[UniqueFlagged] ), "N", "V" & FORMAT ( 'Anomaly_findings'[UniqueFlagged], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[FlagRate] ), "N", "V" & FORMAT ( 'Anomaly_findings'[FlagRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[MethodCounts] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_findings'[MethodCounts], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[TemporalFlags] ), "N", "V" & FORMAT ( 'Anomaly_findings'[TemporalFlags], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[Certified] ), "N", "V" & IF ( 'Anomaly_findings'[Certified], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Anomaly_findings'[Recommendation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Anomaly_findings'[Recommendation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Outcome_censoring',
+        "Table", "Outcome_censoring",
+        "RowPayload",
+            IF ( ISBLANK ( 'Outcome_censoring'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Outcome_censoring'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Outcome_censoring'[Period] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Outcome_censoring'[Period], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Outcome_censoring'[SourceRows] ), "N", "V" & FORMAT ( 'Outcome_censoring'[SourceRows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outcome_censoring'[Eligible] ), "N", "V" & FORMAT ( 'Outcome_censoring'[Eligible], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outcome_censoring'[UnavailableOutcome] ), "N", "V" & FORMAT ( 'Outcome_censoring'[UnavailableOutcome], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Outcome_censoring'[AvailabilityRate] ), "N", "V" & FORMAT ( 'Outcome_censoring'[AvailabilityRate], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Drivers',
+        "Table", "Drivers",
+        "RowPayload",
+            IF ( ISBLANK ( 'Drivers'[PairID] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Drivers'[PairID], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[FirstDepartment] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Drivers'[FirstDepartment], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[FirstMeasure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Drivers'[FirstMeasure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[SecondDepartment] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Drivers'[SecondDepartment], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[SecondMeasure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Drivers'[SecondMeasure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[N] ), "N", "V" & FORMAT ( 'Drivers'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[Pearson] ), "N", "V" & FORMAT ( 'Drivers'[Pearson], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[Spearman] ), "N", "V" & FORMAT ( 'Drivers'[Spearman], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Drivers'[Causal] ), "N", "V" & IF ( 'Drivers'[Causal], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Driver_lags',
+        "Table", "Driver_lags",
+        "RowPayload",
+            IF ( ISBLANK ( 'Driver_lags'[PairID] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_lags'[PairID], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_lags'[Lag] ), "N", "V" & FORMAT ( 'Driver_lags'[Lag], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_lags'[N] ), "N", "V" & FORMAT ( 'Driver_lags'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_lags'[Pearson] ), "N", "V" & FORMAT ( 'Driver_lags'[Pearson], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_lags'[Spearman] ), "N", "V" & FORMAT ( 'Driver_lags'[Spearman], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Driver_sensitivity',
+        "Table", "Driver_sensitivity",
+        "RowPayload",
+            IF ( ISBLANK ( 'Driver_sensitivity'[PairID] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_sensitivity'[PairID], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_sensitivity'[Scenario] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_sensitivity'[Scenario], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_sensitivity'[N] ), "N", "V" & FORMAT ( 'Driver_sensitivity'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_sensitivity'[Pearson] ), "N", "V" & FORMAT ( 'Driver_sensitivity'[Pearson], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_sensitivity'[Spearman] ), "N", "V" & FORMAT ( 'Driver_sensitivity'[Spearman], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Multicollinearity',
+        "Table", "Multicollinearity",
+        "RowPayload",
+            IF ( ISBLANK ( 'Multicollinearity'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Multicollinearity'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Multicollinearity'[Measure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Multicollinearity'[Measure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Multicollinearity'[N] ), "N", "V" & FORMAT ( 'Multicollinearity'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Multicollinearity'[VIF] ), "N", "V" & FORMAT ( 'Multicollinearity'[VIF], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Multicollinearity'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Multicollinearity'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Driver_recommendations',
+        "Table", "Driver_recommendations",
+        "RowPayload",
+            IF ( ISBLANK ( 'Driver_recommendations'[PairID] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[PairID], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[FirstDepartment] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[FirstDepartment], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[FirstMeasure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[FirstMeasure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[SecondDepartment] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[SecondDepartment], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[SecondMeasure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[SecondMeasure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[N] ), "N", "V" & FORMAT ( 'Driver_recommendations'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[Pearson] ), "N", "V" & FORMAT ( 'Driver_recommendations'[Pearson], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[Spearman] ), "N", "V" & FORMAT ( 'Driver_recommendations'[Spearman], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[Causal] ), "N", "V" & IF ( 'Driver_recommendations'[Causal], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[Recommendation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Driver_recommendations'[Recommendation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Driver_recommendations'[Certified] ), "N", "V" & IF ( 'Driver_recommendations'[Certified], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Dataset_partitions',
+        "Table", "Dataset_partitions",
+        "RowPayload",
+            IF ( ISBLANK ( 'Dataset_partitions'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Dataset_partitions'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_partitions'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Dataset_partitions'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_partitions'[Rows] ), "N", "V" & FORMAT ( 'Dataset_partitions'[Rows], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_partitions'[First] ), "N", "V" & FORMAT ( 'Dataset_partitions'[First], "yyyy-MM-dd", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_partitions'[Last] ), "N", "V" & FORMAT ( 'Dataset_partitions'[Last], "yyyy-MM-dd", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Dataset_censoring',
+        "Table", "Dataset_censoring",
+        "RowPayload",
+            IF ( ISBLANK ( 'Dataset_censoring'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Dataset_censoring'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[Eligible] ), "N", "V" & FORMAT ( 'Dataset_censoring'[Eligible], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[AfterCutoff] ), "N", "V" & FORMAT ( 'Dataset_censoring'[AfterCutoff], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[MissingOrInvalid] ), "N", "V" & FORMAT ( 'Dataset_censoring'[MissingOrInvalid], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[OutsideScope] ), "N", "V" & FORMAT ( 'Dataset_censoring'[OutsideScope], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[PurgedTrain] ), "N", "V" & FORMAT ( 'Dataset_censoring'[PurgedTrain], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Dataset_censoring'[PurgedValidation] ), "N", "V" & FORMAT ( 'Dataset_censoring'[PurgedValidation], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_dictionary',
+        "Table", "Feature_dictionary",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_dictionary'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_dictionary'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_dictionary'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_dictionary'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_dictionary'[Role] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_dictionary'[Role], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_dictionary'[Definition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_dictionary'[Definition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_dictionary'[AsOfVerified] ), "N", "V" & IF ( 'Feature_dictionary'[AsOfVerified], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_dictionary'[Approved] ), "N", "V" & IF ( 'Feature_dictionary'[Approved], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_missingness',
+        "Table", "Feature_missingness",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_missingness'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_missingness'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_missingness'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_missingness'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_missingness'[Missing] ), "N", "V" & FORMAT ( 'Feature_missingness'[Missing], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_missingness'[TrainingMissing] ), "N", "V" & FORMAT ( 'Feature_missingness'[TrainingMissing], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_redundancy',
+        "Table", "Feature_redundancy",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_redundancy'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_redundancy'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_redundancy'[First] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_redundancy'[First], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_redundancy'[Second] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_redundancy'[Second], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_redundancy'[Spearman] ), "N", "V" & FORMAT ( 'Feature_redundancy'[Spearman], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_shift',
+        "Table", "Feature_shift",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_shift'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_shift'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_shift'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_shift'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[TrainN] ), "N", "V" & FORMAT ( 'Feature_shift'[TrainN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[ComparisonN] ), "N", "V" & FORMAT ( 'Feature_shift'[ComparisonN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[TrainMean] ), "N", "V" & FORMAT ( 'Feature_shift'[TrainMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[ComparisonMean] ), "N", "V" & FORMAT ( 'Feature_shift'[ComparisonMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_shift'[StandardizedMeanShift] ), "N", "V" & FORMAT ( 'Feature_shift'[StandardizedMeanShift], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Frozen_models',
+        "Table", "Frozen_models",
+        "RowPayload",
+            IF ( ISBLANK ( 'Frozen_models'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Frozen_models'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Frozen_models'[Model] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Frozen_models'[Model], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Frozen_models'[Artifact] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Frozen_models'[Artifact], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Frozen_models'[SHA256] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Frozen_models'[SHA256], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Frozen_models'[FeatureOrder] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Frozen_models'[FeatureOrder], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Frozen_models'[SelectionUnchanged] ), "N", "V" & IF ( 'Frozen_models'[SelectionUnchanged], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Model_comparison',
+        "Table", "Model_comparison",
+        "RowPayload",
+            IF ( ISBLANK ( 'Model_comparison'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_comparison'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Model] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_comparison'[Model], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[FeatureSet] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_comparison'[FeatureSet], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Accuracy] ), "N", "V" & FORMAT ( 'Model_comparison'[Accuracy], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[BalancedAccuracy] ), "N", "V" & FORMAT ( 'Model_comparison'[BalancedAccuracy], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Precision] ), "N", "V" & FORMAT ( 'Model_comparison'[Precision], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Recall] ), "N", "V" & FORMAT ( 'Model_comparison'[Recall], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[MacroF1] ), "N", "V" & FORMAT ( 'Model_comparison'[MacroF1], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[ROC_AUC] ), "N", "V" & FORMAT ( 'Model_comparison'[ROC_AUC], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[AveragePrecision] ), "N", "V" & FORMAT ( 'Model_comparison'[AveragePrecision], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Brier] ), "N", "V" & FORMAT ( 'Model_comparison'[Brier], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Confusion] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_comparison'[Confusion], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[MAE] ), "N", "V" & FORMAT ( 'Model_comparison'[MAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[RMSE] ), "N", "V" & FORMAT ( 'Model_comparison'[RMSE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[MedianAE] ), "N", "V" & FORMAT ( 'Model_comparison'[MedianAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[R2] ), "N", "V" & FORMAT ( 'Model_comparison'[R2], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_comparison'[Bias] ), "N", "V" & FORMAT ( 'Model_comparison'[Bias], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Feature_ablation',
+        "Table", "Feature_ablation",
+        "RowPayload",
+            IF ( ISBLANK ( 'Feature_ablation'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_ablation'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Model] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_ablation'[Model], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[FeatureSet] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_ablation'[FeatureSet], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Accuracy] ), "N", "V" & FORMAT ( 'Feature_ablation'[Accuracy], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[BalancedAccuracy] ), "N", "V" & FORMAT ( 'Feature_ablation'[BalancedAccuracy], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Precision] ), "N", "V" & FORMAT ( 'Feature_ablation'[Precision], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Recall] ), "N", "V" & FORMAT ( 'Feature_ablation'[Recall], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[MacroF1] ), "N", "V" & FORMAT ( 'Feature_ablation'[MacroF1], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[ROC_AUC] ), "N", "V" & FORMAT ( 'Feature_ablation'[ROC_AUC], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[AveragePrecision] ), "N", "V" & FORMAT ( 'Feature_ablation'[AveragePrecision], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Brier] ), "N", "V" & FORMAT ( 'Feature_ablation'[Brier], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Confusion] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Feature_ablation'[Confusion], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[MAE] ), "N", "V" & FORMAT ( 'Feature_ablation'[MAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[RMSE] ), "N", "V" & FORMAT ( 'Feature_ablation'[RMSE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[MedianAE] ), "N", "V" & FORMAT ( 'Feature_ablation'[MedianAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[R2] ), "N", "V" & FORMAT ( 'Feature_ablation'[R2], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Feature_ablation'[Bias] ), "N", "V" & FORMAT ( 'Feature_ablation'[Bias], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Model_metrics',
+        "Table", "Model_metrics",
+        "RowPayload",
+            IF ( ISBLANK ( 'Model_metrics'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_metrics'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_metrics'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_metrics'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[Metric] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_metrics'[Metric], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[Value] ), "N", "V" & FORMAT ( 'Model_metrics'[Value], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[Unit] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Model_metrics'[Unit], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[CohortN] ), "N", "V" & FORMAT ( 'Model_metrics'[CohortN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Model_metrics'[OperationalApproval] ), "N", "V" & IF ( 'Model_metrics'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Confusion_matrix',
+        "Table", "Confusion_matrix",
+        "RowPayload",
+            IF ( ISBLANK ( 'Confusion_matrix'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Confusion_matrix'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Confusion_matrix'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Confusion_matrix'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Cell] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Confusion_matrix'[Cell], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Actual] ), "N", "V" & FORMAT ( 'Confusion_matrix'[Actual], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Predicted] ), "N", "V" & FORMAT ( 'Confusion_matrix'[Predicted], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[Count] ), "N", "V" & FORMAT ( 'Confusion_matrix'[Count], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Confusion_matrix'[CohortN] ), "N", "V" & FORMAT ( 'Confusion_matrix'[CohortN], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Generalization',
+        "Table", "Generalization",
+        "RowPayload",
+            IF ( ISBLANK ( 'Generalization'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Generalization'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[Metric] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Generalization'[Metric], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[ValidationSelected] ), "N", "V" & FORMAT ( 'Generalization'[ValidationSelected], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[ValidationBaseline] ), "N", "V" & FORMAT ( 'Generalization'[ValidationBaseline], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[TestSelected] ), "N", "V" & FORMAT ( 'Generalization'[TestSelected], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[TestBaseline] ), "N", "V" & FORMAT ( 'Generalization'[TestBaseline], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[TestMinusValidation] ), "N", "V" & FORMAT ( 'Generalization'[TestMinusValidation], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Generalization'[TestSelectedMinusBaseline] ), "N", "V" & FORMAT ( 'Generalization'[TestSelectedMinusBaseline], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Calibration_summary',
+        "Table", "Calibration_summary",
+        "RowPayload",
+            IF ( ISBLANK ( 'Calibration_summary'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Calibration_summary'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Calibration_summary'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[ECE] ), "N", "V" & FORMAT ( 'Calibration_summary'[ECE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[Brier] ), "N", "V" & FORMAT ( 'Calibration_summary'[Brier], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[MeanProbability] ), "N", "V" & FORMAT ( 'Calibration_summary'[MeanProbability], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[ObservedRate] ), "N", "V" & FORMAT ( 'Calibration_summary'[ObservedRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_summary'[OperationalApproval] ), "N", "V" & IF ( 'Calibration_summary'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Calibration_bins',
+        "Table", "Calibration_bins",
+        "RowPayload",
+            IF ( ISBLANK ( 'Calibration_bins'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Calibration_bins'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_bins'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Calibration_bins'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_bins'[Bin] ), "N", "V" & FORMAT ( 'Calibration_bins'[Bin], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_bins'[N] ), "N", "V" & FORMAT ( 'Calibration_bins'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_bins'[MeanProbability] ), "N", "V" & FORMAT ( 'Calibration_bins'[MeanProbability], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Calibration_bins'[ObservedRate] ), "N", "V" & FORMAT ( 'Calibration_bins'[ObservedRate], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Manufacturing_errors',
+        "Table", "Manufacturing_errors",
+        "RowPayload",
+            IF ( ISBLANK ( 'Manufacturing_errors'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_errors'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_errors'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[N] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[ActualMean] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[ActualMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[PredictedMean] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[PredictedMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[UnderCount] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[UnderCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[OverCount] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[OverCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[ExactCount] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[ExactCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[TotalUnderDays] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[TotalUnderDays], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[TotalOverDays] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[TotalOverDays], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[MeanUnderDaysAll] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[MeanUnderDaysAll], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[MeanOverDaysAll] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[MeanOverDaysAll], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[MeanUnderDaysConditional] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[MeanUnderDaysConditional], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[MeanOverDaysConditional] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[MeanOverDaysConditional], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[MAE] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[MAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_errors'[Bias] ), "N", "V" & FORMAT ( 'Manufacturing_errors'[Bias], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Coefficients',
+        "Table", "Coefficients",
+        "RowPayload",
+            IF ( ISBLANK ( 'Coefficients'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Coefficients'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[StandardizedCoefficient] ), "N", "V" & FORMAT ( 'Coefficients'[StandardizedCoefficient], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[OddsRatioPerScalerUnit] ), "N", "V" & FORMAT ( 'Coefficients'[OddsRatioPerScalerUnit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[RawUnitCoefficient] ), "N", "V" & FORMAT ( 'Coefficients'[RawUnitCoefficient], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[OddsRatioPerRawUnit] ), "N", "V" & FORMAT ( 'Coefficients'[OddsRatioPerRawUnit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[TrainingImputationMedian] ), "N", "V" & FORMAT ( 'Coefficients'[TrainingImputationMedian], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[TrainingMean] ), "N", "V" & FORMAT ( 'Coefficients'[TrainingMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[TrainingScale] ), "N", "V" & FORMAT ( 'Coefficients'[TrainingScale], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[TrainingVariance] ), "N", "V" & FORMAT ( 'Coefficients'[TrainingVariance], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[Direction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Coefficients'[Direction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Coefficients'[Interpretation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Coefficients'[Interpretation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Global_attributions',
+        "Table", "Global_attributions",
+        "RowPayload",
+            IF ( ISBLANK ( 'Global_attributions'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Global_attributions'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Global_attributions'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[Reference] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Global_attributions'[Reference], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Global_attributions'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[N] ), "N", "V" & FORMAT ( 'Global_attributions'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[MeanLogit] ), "N", "V" & FORMAT ( 'Global_attributions'[MeanLogit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[MeanAbsLogit] ), "N", "V" & FORMAT ( 'Global_attributions'[MeanAbsLogit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[MeanProbabilityContribution] ), "N", "V" & FORMAT ( 'Global_attributions'[MeanProbabilityContribution], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[MeanAbsProbabilityContribution] ), "N", "V" & FORMAT ( 'Global_attributions'[MeanAbsProbabilityContribution], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[P05ProbabilityContribution] ), "N", "V" & FORMAT ( 'Global_attributions'[P05ProbabilityContribution], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[P50ProbabilityContribution] ), "N", "V" & FORMAT ( 'Global_attributions'[P50ProbabilityContribution], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[P95ProbabilityContribution] ), "N", "V" & FORMAT ( 'Global_attributions'[P95ProbabilityContribution], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[PositiveContributionRate] ), "N", "V" & FORMAT ( 'Global_attributions'[PositiveContributionRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[NegativeContributionRate] ), "N", "V" & FORMAT ( 'Global_attributions'[NegativeContributionRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Global_attributions'[DescriptiveRank] ), "N", "V" & FORMAT ( 'Global_attributions'[DescriptiveRank], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Attribution_reconciliation',
+        "Table", "Attribution_reconciliation",
+        "RowPayload",
+            IF ( ISBLANK ( 'Attribution_reconciliation'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Attribution_reconciliation'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[Reference] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Attribution_reconciliation'[Reference], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[N] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[Coalitions] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[Coalitions], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[ReferenceStandardized] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Attribution_reconciliation'[ReferenceStandardized], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[ReferenceLogit] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[ReferenceLogit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[ReferenceProbability] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[ReferenceProbability], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[MaxProbabilityAdditivityError] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[MaxProbabilityAdditivityError], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Attribution_reconciliation'[MaxLogitAdditivityError] ), "N", "V" & FORMAT ( 'Attribution_reconciliation'[MaxLogitAdditivityError], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Reference_sensitivity',
+        "Table", "Reference_sensitivity",
+        "RowPayload",
+            IF ( ISBLANK ( 'Reference_sensitivity'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Reference_sensitivity'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[Feature] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Reference_sensitivity'[Feature], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[N] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[MeanReferenceImportance] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[MeanReferenceImportance], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[MedianReferenceImportance] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[MedianReferenceImportance], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[MeanAbsoluteAttributionDifference] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[MeanAbsoluteAttributionDifference], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[SignAgreement] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[SignAgreement], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[RankMean] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[RankMean], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Reference_sensitivity'[RankMedian] ), "N", "V" & FORMAT ( 'Reference_sensitivity'[RankMedian], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'PRC_individual_trials',
+        "Table", "PRC_individual_trials",
+        "RowPayload",
+            IF ( ISBLANK ( 'PRC_individual_trials'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_individual_trials'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[Group] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_individual_trials'[Group], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[Features] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_individual_trials'[Features], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[Repeat] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[Repeat], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[Seed] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[Seed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[MaxAbsolutePredictionChange] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[MaxAbsolutePredictionChange], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[AUCDecrease] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[AUCDecrease], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[BalancedAccuracyDecrease] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[BalancedAccuracyDecrease], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_individual_trials'[BrierIncrease] ), "N", "V" & FORMAT ( 'PRC_individual_trials'[BrierIncrease], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'PRC_grouped_trials',
+        "Table", "PRC_grouped_trials",
+        "RowPayload",
+            IF ( ISBLANK ( 'PRC_grouped_trials'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_grouped_trials'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[Group] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_grouped_trials'[Group], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[Features] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'PRC_grouped_trials'[Features], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[Repeat] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[Repeat], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[Seed] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[Seed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[MaxAbsolutePredictionChange] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[MaxAbsolutePredictionChange], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[AUCDecrease] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[AUCDecrease], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[BalancedAccuracyDecrease] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[BalancedAccuracyDecrease], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'PRC_grouped_trials'[BrierIncrease] ), "N", "V" & FORMAT ( 'PRC_grouped_trials'[BrierIncrease], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'MFG_permutation_trials',
+        "Table", "MFG_permutation_trials",
+        "RowPayload",
+            IF ( ISBLANK ( 'MFG_permutation_trials'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_permutation_trials'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[Group] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_permutation_trials'[Group], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[Features] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_permutation_trials'[Features], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[Repeat] ), "N", "V" & FORMAT ( 'MFG_permutation_trials'[Repeat], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[Seed] ), "N", "V" & FORMAT ( 'MFG_permutation_trials'[Seed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[MaxAbsolutePredictionChange] ), "N", "V" & FORMAT ( 'MFG_permutation_trials'[MaxAbsolutePredictionChange], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_permutation_trials'[MAEIncrease] ), "N", "V" & FORMAT ( 'MFG_permutation_trials'[MAEIncrease], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'MFG_constant_explanation',
+        "Table", "MFG_constant_explanation",
+        "RowPayload",
+            IF ( ISBLANK ( 'MFG_constant_explanation'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_constant_explanation'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[N] ), "N", "V" & FORMAT ( 'MFG_constant_explanation'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[ConstantPrediction] ), "N", "V" & FORMAT ( 'MFG_constant_explanation'[ConstantPrediction], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[ActualMean] ), "N", "V" & FORMAT ( 'MFG_constant_explanation'[ActualMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[Metrics] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_constant_explanation'[Metrics], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[FeatureDependent] ), "N", "V" & IF ( 'MFG_constant_explanation'[FeatureDependent], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[AllFeatureContributionsDays] ), "N", "V" & FORMAT ( 'MFG_constant_explanation'[AllFeatureContributionsDays], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'MFG_constant_explanation'[Explanation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'MFG_constant_explanation'[Explanation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Procurement_decisions',
+        "Table", "Procurement_decisions",
+        "RowPayload",
+            IF ( ISBLANK ( 'Procurement_decisions'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_decisions'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_decisions'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[N] ), "N", "V" & FORMAT ( 'Procurement_decisions'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[TN] ), "N", "V" & FORMAT ( 'Procurement_decisions'[TN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[FP] ), "N", "V" & FORMAT ( 'Procurement_decisions'[FP], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[FN] ), "N", "V" & FORMAT ( 'Procurement_decisions'[FN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[TP] ), "N", "V" & FORMAT ( 'Procurement_decisions'[TP], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[Alerts] ), "N", "V" & FORMAT ( 'Procurement_decisions'[Alerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[NoAlerts] ), "N", "V" & FORMAT ( 'Procurement_decisions'[NoAlerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[ActualLate] ), "N", "V" & FORMAT ( 'Procurement_decisions'[ActualLate], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[ActualOnTime] ), "N", "V" & FORMAT ( 'Procurement_decisions'[ActualOnTime], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[AlertRate] ), "N", "V" & FORMAT ( 'Procurement_decisions'[AlertRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[RetrospectiveLateCapture] ), "N", "V" & FORMAT ( 'Procurement_decisions'[RetrospectiveLateCapture], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[MissRate] ), "N", "V" & FORMAT ( 'Procurement_decisions'[MissRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[FalseAlertShare] ), "N", "V" & FORMAT ( 'Procurement_decisions'[FalseAlertShare], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_decisions'[AlertPrecision] ), "N", "V" & FORMAT ( 'Procurement_decisions'[AlertPrecision], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Procurement_cost',
+        "Table", "Procurement_cost",
+        "RowPayload",
+            IF ( ISBLANK ( 'Procurement_cost'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_cost'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[N] ), "N", "V" & FORMAT ( 'Procurement_cost'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[FalseAlertConsequenceUnit] ), "N", "V" & FORMAT ( 'Procurement_cost'[FalseAlertConsequenceUnit], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[MissedLateErrorWeight] ), "N", "V" & FORMAT ( 'Procurement_cost'[MissedLateErrorWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[ReviewPerAlertWeight] ), "N", "V" & FORMAT ( 'Procurement_cost'[ReviewPerAlertWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[FrozenSelectedLoss] ), "N", "V" & FORMAT ( 'Procurement_cost'[FrozenSelectedLoss], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[TrainingPriorLoss] ), "N", "V" & FORMAT ( 'Procurement_cost'[TrainingPriorLoss], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[NoAlertReferenceLoss] ), "N", "V" & FORMAT ( 'Procurement_cost'[NoAlertReferenceLoss], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[FrozenLossPer100] ), "N", "V" & FORMAT ( 'Procurement_cost'[FrozenLossPer100], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[TrainingPriorLossPer100] ), "N", "V" & FORMAT ( 'Procurement_cost'[TrainingPriorLossPer100], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[NoAlertLossPer100] ), "N", "V" & FORMAT ( 'Procurement_cost'[NoAlertLossPer100], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[SelectedMinusTrainingPrior] ), "N", "V" & FORMAT ( 'Procurement_cost'[SelectedMinusTrainingPrior], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[SelectedMinusNoAlert] ), "N", "V" & FORMAT ( 'Procurement_cost'[SelectedMinusNoAlert], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[SelectedVersusTrainingPrior] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_cost'[SelectedVersusTrainingPrior], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[SelectedVersusNoAlert] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_cost'[SelectedVersusNoAlert], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[Currency] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_cost'[Currency], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[Hypothetical] ), "N", "V" & IF ( 'Procurement_cost'[Hypothetical], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_cost'[OperationalApproval] ), "N", "V" & IF ( 'Procurement_cost'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Procurement_break_even',
+        "Table", "Procurement_break_even",
+        "RowPayload",
+            IF ( ISBLANK ( 'Procurement_break_even'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_break_even'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[Comparison] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_break_even'[Comparison], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[ReviewPerAlertWeight] ), "N", "V" & FORMAT ( 'Procurement_break_even'[ReviewPerAlertWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[DeltaFP] ), "N", "V" & FORMAT ( 'Procurement_break_even'[DeltaFP], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[DeltaFN] ), "N", "V" & FORMAT ( 'Procurement_break_even'[DeltaFN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[DeltaAlerts] ), "N", "V" & FORMAT ( 'Procurement_break_even'[DeltaAlerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[CrossoverMissWeight] ), "N", "V" & FORMAT ( 'Procurement_break_even'[CrossoverMissWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[Rule] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_break_even'[Rule], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[NonnegativeDomain] ), "N", "V" & IF ( 'Procurement_break_even'[NonnegativeDomain], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[Hypothetical] ), "N", "V" & IF ( 'Procurement_break_even'[Hypothetical], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_break_even'[OperationalApproval] ), "N", "V" & IF ( 'Procurement_break_even'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Procurement_capacity',
+        "Table", "Procurement_capacity",
+        "RowPayload",
+            IF ( ISBLANK ( 'Procurement_capacity'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_capacity'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_capacity'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[N] ), "N", "V" & FORMAT ( 'Procurement_capacity'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[HypotheticalCapacityShare] ), "N", "V" & FORMAT ( 'Procurement_capacity'[HypotheticalCapacityShare], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[HypotheticalReviewSlots] ), "N", "V" & FORMAT ( 'Procurement_capacity'[HypotheticalReviewSlots], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[RequiredAlerts] ), "N", "V" & FORMAT ( 'Procurement_capacity'[RequiredAlerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[ExcessAlerts] ), "N", "V" & FORMAT ( 'Procurement_capacity'[ExcessAlerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[CapacitySufficient] ), "N", "V" & IF ( 'Procurement_capacity'[CapacitySufficient], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[OperationalApproval] ), "N", "V" & IF ( 'Procurement_capacity'[OperationalApproval], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Procurement_capacity'[Note] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Procurement_capacity'[Note], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Manufacturing_asymmetry',
+        "Table", "Manufacturing_asymmetry",
+        "RowPayload",
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_asymmetry'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[N] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[UnderpredictionDayWeight] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[UnderpredictionDayWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[OverpredictionDayWeight] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[OverpredictionDayWeight], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[SelectedPenalty] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[SelectedPenalty], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[BaselinePenalty] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[BaselinePenalty], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[SelectedMeanPenalty] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[SelectedMeanPenalty], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[BaselineMeanPenalty] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[BaselineMeanPenalty], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[SelectedMinusBaseline] ), "N", "V" & FORMAT ( 'Manufacturing_asymmetry'[SelectedMinusBaseline], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[Hypothetical] ), "N", "V" & IF ( 'Manufacturing_asymmetry'[Hypothetical], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[Currency] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_asymmetry'[Currency], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_asymmetry'[OperationalApproval] ), "N", "V" & IF ( 'Manufacturing_asymmetry'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Manufacturing_tolerance',
+        "Table", "Manufacturing_tolerance",
+        "RowPayload",
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_tolerance'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Manufacturing_tolerance'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[N] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[IllustrativeToleranceDays] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[IllustrativeToleranceDays], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[WithinTolerance] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[WithinTolerance], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[OutsideUnder] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[OutsideUnder], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[OutsideOver] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[OutsideOver], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[WithinRate] ), "N", "V" & FORMAT ( 'Manufacturing_tolerance'[WithinRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Manufacturing_tolerance'[OperationalApproval] ), "N", "V" & IF ( 'Manufacturing_tolerance'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Decision_months',
+        "Table", "Decision_months",
+        "RowPayload",
+            IF ( ISBLANK ( 'Decision_months'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Decision_months'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[Partition] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Decision_months'[Partition], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[PredictionMonth] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Decision_months'[PredictionMonth], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[Policy] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Decision_months'[Policy], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[N] ), "N", "V" & FORMAT ( 'Decision_months'[N], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Decision_months'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[IncompleteCalendarMonth] ), "N", "V" & IF ( 'Decision_months'[IncompleteCalendarMonth], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[CompletedOutcomeSelection] ), "N", "V" & IF ( 'Decision_months'[CompletedOutcomeSelection], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[TN] ), "N", "V" & FORMAT ( 'Decision_months'[TN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[FP] ), "N", "V" & FORMAT ( 'Decision_months'[FP], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[FN] ), "N", "V" & FORMAT ( 'Decision_months'[FN], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[TP] ), "N", "V" & FORMAT ( 'Decision_months'[TP], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[Alerts] ), "N", "V" & FORMAT ( 'Decision_months'[Alerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[NoAlerts] ), "N", "V" & FORMAT ( 'Decision_months'[NoAlerts], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[ActualLate] ), "N", "V" & FORMAT ( 'Decision_months'[ActualLate], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[ActualOnTime] ), "N", "V" & FORMAT ( 'Decision_months'[ActualOnTime], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[AlertRate] ), "N", "V" & FORMAT ( 'Decision_months'[AlertRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[RetrospectiveLateCapture] ), "N", "V" & FORMAT ( 'Decision_months'[RetrospectiveLateCapture], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MissRate] ), "N", "V" & FORMAT ( 'Decision_months'[MissRate], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[FalseAlertShare] ), "N", "V" & FORMAT ( 'Decision_months'[FalseAlertShare], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[AlertPrecision] ), "N", "V" & FORMAT ( 'Decision_months'[AlertPrecision], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[ActualMean] ), "N", "V" & FORMAT ( 'Decision_months'[ActualMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[PredictedMean] ), "N", "V" & FORMAT ( 'Decision_months'[PredictedMean], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[UnderCount] ), "N", "V" & FORMAT ( 'Decision_months'[UnderCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[OverCount] ), "N", "V" & FORMAT ( 'Decision_months'[OverCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[ExactCount] ), "N", "V" & FORMAT ( 'Decision_months'[ExactCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[TotalUnderDays] ), "N", "V" & FORMAT ( 'Decision_months'[TotalUnderDays], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[TotalOverDays] ), "N", "V" & FORMAT ( 'Decision_months'[TotalOverDays], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MeanUnderDaysAll] ), "N", "V" & FORMAT ( 'Decision_months'[MeanUnderDaysAll], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MeanOverDaysAll] ), "N", "V" & FORMAT ( 'Decision_months'[MeanOverDaysAll], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MeanUnderDaysConditional] ), "N", "V" & FORMAT ( 'Decision_months'[MeanUnderDaysConditional], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MeanOverDaysConditional] ), "N", "V" & FORMAT ( 'Decision_months'[MeanOverDaysConditional], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[MAE] ), "N", "V" & FORMAT ( 'Decision_months'[MAE], "0.000000000000000E+00", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Decision_months'[Bias] ), "N", "V" & FORMAT ( 'Decision_months'[Bias], "0.000000000000000E+00", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Stage_closure',
+        "Table", "Stage_closure",
+        "RowPayload",
+            IF ( ISBLANK ( 'Stage_closure'[Stage] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[Stage], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[Archive] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[Archive], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[Folder] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[Folder], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ControlsAssessed] ), "N", "V" & FORMAT ( 'Stage_closure'[ControlsAssessed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ControlsPassed] ), "N", "V" & FORMAT ( 'Stage_closure'[ControlsPassed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ControlsFailed] ), "N", "V" & FORMAT ( 'Stage_closure'[ControlsFailed], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ReportCount] ), "N", "V" & FORMAT ( 'Stage_closure'[ReportCount], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[SummarySHA256] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[SummarySHA256], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[TechnicalValidated] ), "N", "V" & IF ( 'Stage_closure'[TechnicalValidated], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[OperationalApproval] ), "N", "V" & IF ( 'Stage_closure'[OperationalApproval], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ValidatedScope] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[ValidatedScope], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Stage_closure'[ContinuingLimitation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Stage_closure'[ContinuingLimitation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Historical_controls',
+        "Table", "Historical_controls",
+        "RowPayload",
+            IF ( ISBLANK ( 'Historical_controls'[Stage] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Historical_controls'[Stage], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Historical_controls'[Folder] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Historical_controls'[Folder], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Historical_controls'[Run] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Historical_controls'[Run], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Historical_controls'[Controls] ), "N", "V" & FORMAT ( 'Historical_controls'[Controls], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Historical_controls'[Failed] ), "N", "V" & FORMAT ( 'Historical_controls'[Failed], "0", "en-US" ) )
+    ),
+    SELECTCOLUMNS (
+        'Operational_gates',
+        "Table", "Operational_gates",
+        "RowPayload",
+            IF ( ISBLANK ( 'Operational_gates'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Operational_gates'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[Gate] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Operational_gates'[Gate], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[Established] ), "N", "V" & IF ( 'Operational_gates'[Established], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[RequiredForOperationalUse] ), "N", "V" & IF ( 'Operational_gates'[RequiredForOperationalUse], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Operational_gates'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[Evidence] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Operational_gates'[Evidence], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[RequiredAction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Operational_gates'[RequiredAction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Operational_gates'[OperationalApproval] ), "N", "V" & IF ( 'Operational_gates'[OperationalApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Adoption_risks',
+        "Table", "Adoption_risks",
+        "RowPayload",
+            IF ( ISBLANK ( 'Adoption_risks'[Risk] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Adoption_risks'[Risk], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Adoption_risks'[ProposedResponsibleRole] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Adoption_risks'[ProposedResponsibleRole], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Adoption_risks'[RequiredEvidence] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Adoption_risks'[RequiredEvidence], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Adoption_risks'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Adoption_risks'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Adoption_risks'[ActualOwnerApproval] ), "N", "V" & IF ( 'Adoption_risks'[ActualOwnerApproval], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Recommendations',
+        "Table", "Recommendations",
+        "RowPayload",
+            IF ( ISBLANK ( 'Recommendations'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[DepartmentName] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[DepartmentName], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[Recommendation] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[Recommendation], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[Restriction] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[Restriction], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[EvidenceArchive] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[EvidenceArchive], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[EvidenceSummary_SHA256] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[EvidenceSummary_SHA256], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[EvidenceReport] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[EvidenceReport], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[EvidenceReport_SHA256] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Recommendations'[EvidenceReport_SHA256], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[PredictiveModelAssessed] ), "N", "V" & IF ( 'Recommendations'[PredictiveModelAssessed], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[OperationalApproval] ), "N", "V" & IF ( 'Recommendations'[OperationalApproval], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Recommendations'[ProposedActionOnly] ), "N", "V" & IF ( 'Recommendations'[ProposedActionOnly], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Analytical_limitations',
+        "Table", "Analytical_limitations",
+        "RowPayload",
+            IF ( ISBLANK ( 'Analytical_limitations'[Department] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Analytical_limitations'[Department], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Analytical_limitations'[Issue] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Analytical_limitations'[Issue], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Analytical_limitations'[Status] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Analytical_limitations'[Status], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Analytical_limitations'[RequiredForOperationalUse] ), "N", "V" & IF ( 'Analytical_limitations'[RequiredForOperationalUse], "TRUE", "FALSE" ) )
+    ),
+    SELECTCOLUMNS (
+        'Governance',
+        "Table", "Governance",
+        "RowPayload",
+            IF ( ISBLANK ( 'Governance'[Control] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Governance'[Control], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Governance'[Allowed] ), "N", "V" & IF ( 'Governance'[Allowed], "TRUE", "FALSE" ) ) & "|" &
+            IF ( ISBLANK ( 'Governance'[Reason] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Governance'[Reason], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Figure_inventory',
+        "Table", "Figure_inventory",
+        "RowPayload",
+            IF ( ISBLANK ( 'Figure_inventory'[Stage] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[Stage], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[Figure] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[Figure], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[Width] ), "N", "V" & FORMAT ( 'Figure_inventory'[Width], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[Height] ), "N", "V" & FORMAT ( 'Figure_inventory'[Height], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[SHA256_PNG] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[SHA256_PNG], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[SHA256_SVG] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[SHA256_SVG], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[PNGPath] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[PNGPath], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[SVGPath] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[SVGPath], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Figure_inventory'[Usage] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Figure_inventory'[Usage], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) )
+    ),
+    SELECTCOLUMNS (
+        'Evidence_inventory',
+        "Table", "Evidence_inventory",
+        "RowPayload",
+            IF ( ISBLANK ( 'Evidence_inventory'[Stage] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Evidence_inventory'[Stage], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[RelativePath] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Evidence_inventory'[RelativePath], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[Name] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Evidence_inventory'[Name], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[SHA256] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Evidence_inventory'[SHA256], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[Bytes] ), "N", "V" & FORMAT ( 'Evidence_inventory'[Bytes], "0", "en-US" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[Type] ), "N", "V" & SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( SUBSTITUTE ( 'Evidence_inventory'[Type], "%", "%25" ), "|", "%7C" ), UNICHAR ( 9 ), "%09" ), UNICHAR ( 10 ), "%0A" ), UNICHAR ( 13 ), "%0D" ), UNICHAR ( 34 ), "%22" ) ) & "|" &
+            IF ( ISBLANK ( 'Evidence_inventory'[Restricted] ), "N", "V" & IF ( 'Evidence_inventory'[Restricted], "TRUE", "FALSE" ) )
+    )
+)
+ORDER BY [Table], [RowPayload]

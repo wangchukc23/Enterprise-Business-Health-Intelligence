@@ -1,0 +1,3369 @@
+EVALUATE
+ADDCOLUMNS (
+    UNION (
+        UNION (
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "hr",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feasibility'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 1,
+                "Child Table", "Feasibility",
+                "Department", "service",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feasibility' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feasibility'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "fin",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "sales",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "prc",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "mfg",
+                "Expected Rows", 9,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "inv",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "hr",
+                "Expected Rows", 4,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "payroll",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 2,
+                "Child Table", "Missingness",
+                "Department", "service",
+                "Expected Rows", 4,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Missingness'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "prc",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "payroll",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Distributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 3,
+                "Child Table", "Distributions",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Distributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Distributions'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "prc",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "payroll",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 4,
+                "Child Table", "Outlier_profiles",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outlier_profiles' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Outlier_profiles'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "hr",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 5,
+                "Child Table", "Feature_correlations",
+                "Department", "service",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_correlations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_correlations'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "prc",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "payroll",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 6,
+                "Child Table", "EDA_findings",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'EDA_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'EDA_findings'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 7,
+                "Child Table", "Target_accounting",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Target_accounting' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Target_accounting'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "fin",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "sales",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "prc",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "mfg",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "inv",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "hr",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Monthly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 8,
+                "Child Table", "Monthly",
+                "Department", "service",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Monthly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Monthly'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "fin",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "sales",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "prc",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "mfg",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "inv",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "hr",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Quarterly'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 9,
+                "Child Table", "Quarterly",
+                "Department", "service",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Quarterly' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Quarterly'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "fin",
+                "Expected Rows", 192,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "sales",
+                "Expected Rows", 192,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "prc",
+                "Expected Rows", 288,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "mfg",
+                "Expected Rows", 192,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "inv",
+                "Expected Rows", 192,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "hr",
+                "Expected Rows", 288,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 10,
+                "Child Table", "Period_comparisons",
+                "Department", "service",
+                "Expected Rows", 288,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Period_comparisons' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Period_comparisons'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "fin",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "sales",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "prc",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "mfg",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "inv",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "hr",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 11,
+                "Child Table", "Rolling_averages",
+                "Department", "service",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Rolling_averages' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Rolling_averages'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "fin",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "sales",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "prc",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "mfg",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "inv",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "hr",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 12,
+                "Child Table", "Trend_estimates",
+                "Department", "service",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Trend_estimates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Trend_estimates'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "fin",
+                "Expected Rows", 12,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "sales",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "prc",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "mfg",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "inv",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "hr",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Seasonality'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 13,
+                "Child Table", "Seasonality",
+                "Department", "service",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Seasonality' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Seasonality'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "fin",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "sales",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "prc",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "mfg",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "inv",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "hr",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Deterioration'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 14,
+                "Child Table", "Deterioration",
+                "Department", "service",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Deterioration' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Deterioration'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "fin",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "sales",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "prc",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "mfg",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "inv",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "hr",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 15,
+                "Child Table", "Temporal_findings",
+                "Department", "service",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Temporal_findings'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 16,
+                "Child Table", "Anomaly_risk",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_risk' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Anomaly_risk'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 17,
+                "Child Table", "Robust_baselines",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Robust_baselines' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Robust_baselines'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "fin",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "sales",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "prc",
+                "Expected Rows", 7,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "mfg",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "hr",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 18,
+                "Child Table", "Anomaly_method_counts",
+                "Department", "service",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_method_counts' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Anomaly_method_counts'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "fin",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "sales",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "prc",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "mfg",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "inv",
+                "Expected Rows", 72,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "hr",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 19,
+                "Child Table", "Temporal_anomalies",
+                "Department", "service",
+                "Expected Rows", 108,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Temporal_anomalies' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Temporal_anomalies'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "hr",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 20,
+                "Child Table", "Anomaly_findings",
+                "Department", "service",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Anomaly_findings' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Anomaly_findings'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "prc",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "mfg",
+                "Expected Rows", 36,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 21,
+                "Child Table", "Outcome_censoring",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Outcome_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Outcome_censoring'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "hr",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 22,
+                "Child Table", "Multicollinearity",
+                "Department", "service",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Multicollinearity' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Multicollinearity'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "prc",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "mfg",
+                "Expected Rows", 3,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 23,
+                "Child Table", "Dataset_partitions",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_partitions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Dataset_partitions'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 24,
+                "Child Table", "Dataset_censoring",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Dataset_censoring' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Dataset_censoring'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "prc",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "mfg",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 25,
+                "Child Table", "Feature_dictionary",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_dictionary' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_dictionary'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "prc",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "mfg",
+                "Expected Rows", 6,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 26,
+                "Child Table", "Feature_missingness",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_missingness' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_missingness'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "prc",
+                "Expected Rows", 15,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "mfg",
+                "Expected Rows", 15,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 27,
+                "Child Table", "Feature_redundancy",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_redundancy' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_redundancy'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "prc",
+                "Expected Rows", 12,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "mfg",
+                "Expected Rows", 12,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 28,
+                "Child Table", "Feature_shift",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_shift' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_shift'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 29,
+                "Child Table", "Frozen_models",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Frozen_models' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Frozen_models'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "prc",
+                "Expected Rows", 9,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "mfg",
+                "Expected Rows", 9,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 30,
+                "Child Table", "Model_comparison",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_comparison' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Model_comparison'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "prc",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "mfg",
+                "Expected Rows", 2,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 31,
+                "Child Table", "Feature_ablation",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Feature_ablation' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Feature_ablation'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "prc",
+                "Expected Rows", 80,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "mfg",
+                "Expected Rows", 64,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 32,
+                "Child Table", "Model_metrics",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Model_metrics' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Model_metrics'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "prc",
+                "Expected Rows", 16,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "mfg",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 33,
+                "Child Table", "Confusion_matrix",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Confusion_matrix' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Confusion_matrix'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "prc",
+                "Expected Rows", 8,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "mfg",
+                "Expected Rows", 5,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Generalization'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 34,
+                "Child Table", "Generalization",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Generalization' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Generalization'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "prc",
+                "Expected Rows", 24,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "mfg",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 35,
+                "Child Table", "Global_attributions",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Global_attributions' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Global_attributions'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "prc",
+                "Expected Rows", 120,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "mfg",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 36,
+                "Child Table", "PRC_individual_trials",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_individual_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'PRC_individual_trials'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "prc",
+                "Expected Rows", 40,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "mfg",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 37,
+                "Child Table", "PRC_grouped_trials",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'PRC_grouped_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'PRC_grouped_trials'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "prc",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "mfg",
+                "Expected Rows", 160,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 38,
+                "Child Table", "MFG_permutation_trials",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'MFG_permutation_trials' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'MFG_permutation_trials'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "prc",
+                "Expected Rows", 45,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "mfg",
+                "Expected Rows", 28,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Decision_months'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 39,
+                "Child Table", "Decision_months",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Decision_months' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Decision_months'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "fin",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "sales",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "prc",
+                "Expected Rows", 11,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "mfg",
+                "Expected Rows", 11,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "inv",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "hr",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "payroll",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 40,
+                "Child Table", "Operational_gates",
+                "Department", "service",
+                "Expected Rows", 0,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Operational_gates' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Operational_gates'[Department] )
+                    ), 0 )
+            )
+        ),
+        UNION (
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "fin",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "fin" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "sales",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "sales" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "prc",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "prc" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "mfg",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "mfg" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "inv",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "inv" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "hr",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "hr" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "payroll",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "payroll" ), 'Recommendations'[Department] )
+                    ), 0 )
+            ),
+            ROW (
+                "Candidate", 41,
+                "Child Table", "Recommendations",
+                "Department", "service",
+                "Expected Rows", 1,
+                "Actual Virtual Filter Rows",
+                    COALESCE ( CALCULATE ( COUNTROWS ( 'Recommendations' ),
+                        TREATAS ( CALCULATETABLE ( VALUES ( 'Departments'[Department] ), 'Departments'[Department] = "service" ), 'Recommendations'[Department] )
+                    ), 0 )
+            )
+        )
+    ),
+    "Validation", IF ( [Expected Rows] = [Actual Virtual Filter Rows], "PASS", "FAIL" )
+)
+ORDER BY [Candidate], [Department]

@@ -1,0 +1,166 @@
+createOrReplace
+
+	ref table Monthly
+
+		/// Restricted retrospective fin ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_fin_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "fin"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_hr_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr OvertimeHours; hours (mean); single eligible complete period only. Not certified.
+		measure Monthly_hr_OvertimeHours = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "OvertimeHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr RegularHours; hours (mean); single eligible complete period only. Not certified.
+		measure Monthly_hr_RegularHours = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "RegularHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective inv ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_inv_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "inv"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective inv NegativeProjectionFlag; proportion; single eligible complete period only. Not certified.
+		measure Monthly_inv_NegativeProjectionFlag = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "inv"), KEEPFILTERS('Monthly'[Measure] = "NegativeProjectionFlag"), KEEPFILTERS('Monthly'[Unit] = "proportion"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00%
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective mfg ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_mfg_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "mfg"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective mfg CycleDays; days (mean); single eligible complete period only. Not certified.
+		measure Monthly_mfg_CycleDays = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "mfg"), KEEPFILTERS('Monthly'[Measure] = "CycleDays"), KEEPFILTERS('Monthly'[Unit] = "days (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_prc_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc DelayDays; days (mean); single eligible complete period only. Not certified.
+		measure Monthly_prc_DelayDays = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "DelayDays"), KEEPFILTERS('Monthly'[Unit] = "days (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc LateFlag; proportion; single eligible complete period only. Not certified.
+		measure Monthly_prc_LateFlag = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "LateFlag"), KEEPFILTERS('Monthly'[Unit] = "proportion"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00%
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective sales ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_sales_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "sales"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective sales Customer; distinct customers per period; single eligible complete period only. Not certified.
+		measure Monthly_sales_Customer = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "sales"), KEEPFILTERS('Monthly'[Measure] = "Customer"), KEEPFILTERS('Monthly'[Unit] = "distinct customers per period"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service ActivityCount; records; single eligible complete period only. Not certified.
+		measure Monthly_service_ActivityCount = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service BillableHours; hours (mean); single eligible complete period only. Not certified.
+		measure Monthly_service_BillableHours = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "BillableHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service NonBillableHours; hours (mean); single eligible complete period only. Not certified.
+		measure Monthly_service_NonBillableHours = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "NonBillableHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+	ref table Quarterly
+
+		/// Restricted retrospective fin ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_fin_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "fin"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_hr_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr OvertimeHours; hours (mean); single eligible complete period only. Not certified.
+		measure Quarterly_hr_OvertimeHours = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "OvertimeHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective hr RegularHours; hours (mean); single eligible complete period only. Not certified.
+		measure Quarterly_hr_RegularHours = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "RegularHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective inv ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_inv_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "inv"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective inv NegativeProjectionFlag; proportion; single eligible complete period only. Not certified.
+		measure Quarterly_inv_NegativeProjectionFlag = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "inv"), KEEPFILTERS('Quarterly'[Measure] = "NegativeProjectionFlag"), KEEPFILTERS('Quarterly'[Unit] = "proportion"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00%
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective mfg ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_mfg_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "mfg"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective mfg CycleDays; days (mean); single eligible complete period only. Not certified.
+		measure Quarterly_mfg_CycleDays = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "mfg"), KEEPFILTERS('Quarterly'[Measure] = "CycleDays"), KEEPFILTERS('Quarterly'[Unit] = "days (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_prc_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc DelayDays; days (mean); single eligible complete period only. Not certified.
+		measure Quarterly_prc_DelayDays = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "DelayDays"), KEEPFILTERS('Quarterly'[Unit] = "days (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective prc LateFlag; proportion; single eligible complete period only. Not certified.
+		measure Quarterly_prc_LateFlag = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "LateFlag"), KEEPFILTERS('Quarterly'[Unit] = "proportion"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00%
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective sales ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_sales_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "sales"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective sales Customer; distinct customers per period; single eligible complete period only. Not certified.
+		measure Quarterly_sales_Customer = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "sales"), KEEPFILTERS('Quarterly'[Measure] = "Customer"), KEEPFILTERS('Quarterly'[Unit] = "distinct customers per period"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service ActivityCount; records; single eligible complete period only. Not certified.
+		measure Quarterly_service_ActivityCount = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: #,0
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service BillableHours; hours (mean); single eligible complete period only. Not certified.
+		measure Quarterly_service_BillableHours = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "BillableHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+
+		/// Restricted retrospective service NonBillableHours; hours (mean); single eligible complete period only. Not certified.
+		measure Quarterly_service_NonBillableHours = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "NonBillableHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+			formatString: 0.00
+			displayFolder: Restricted retrospective measures
+

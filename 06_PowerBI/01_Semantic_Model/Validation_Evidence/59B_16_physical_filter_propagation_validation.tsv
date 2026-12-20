@@ -1,0 +1,9 @@
+Departments[Department]	[Expected Monthly Rows]	[Actual Monthly Rows]	[Expected Quarterly Rows]	[Actual Quarterly Rows]	[Validation]
+fin	72	72	24	24	PASS
+hr	108	108	36	36	PASS
+inv	72	72	24	24	PASS
+mfg	72	72	24	24	PASS
+payroll	0	0	0	0	PASS
+prc	108	108	36	36	PASS
+sales	72	72	24	24	PASS
+service	108	108	36	36	PASS

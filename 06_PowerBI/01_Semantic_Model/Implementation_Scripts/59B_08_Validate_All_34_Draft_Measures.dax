@@ -1,0 +1,1515 @@
+DEFINE
+    MEASURE 'Monthly'[Monthly_fin_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "fin"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_fin_ReceiptAmount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "fin"), KEEPFILTERS('Monthly'[Measure] = "ReceiptAmount"), KEEPFILTERS('Monthly'[Unit] = "raw amount (currency unverified)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_hr_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_hr_OvertimeHours] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "OvertimeHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_hr_RegularHours] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "hr"), KEEPFILTERS('Monthly'[Measure] = "RegularHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_inv_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "inv"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_inv_NegativeProjectionFlag] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "inv"), KEEPFILTERS('Monthly'[Measure] = "NegativeProjectionFlag"), KEEPFILTERS('Monthly'[Unit] = "proportion"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_mfg_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "mfg"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_mfg_CycleDays] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "mfg"), KEEPFILTERS('Monthly'[Measure] = "CycleDays"), KEEPFILTERS('Monthly'[Unit] = "days (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_prc_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_prc_DelayDays] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "DelayDays"), KEEPFILTERS('Monthly'[Unit] = "days (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_prc_LateFlag] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "prc"), KEEPFILTERS('Monthly'[Measure] = "LateFlag"), KEEPFILTERS('Monthly'[Unit] = "proportion"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_sales_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "sales"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_sales_Customer] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "sales"), KEEPFILTERS('Monthly'[Measure] = "Customer"), KEEPFILTERS('Monthly'[Unit] = "distinct customers per period"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_service_ActivityCount] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "ActivityCount"), KEEPFILTERS('Monthly'[Unit] = "records"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_service_BillableHours] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "BillableHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Monthly'[Monthly_service_NonBillableHours] = CALCULATE(IF(HASONEVALUE('Monthly'[Period]) && COUNTROWS('Monthly') = 1, SELECTEDVALUE('Monthly'[Value]), BLANK()), KEEPFILTERS('Monthly'[Department] = "service"), KEEPFILTERS('Monthly'[Measure] = "NonBillableHours"), KEEPFILTERS('Monthly'[Unit] = "hours (mean)"), KEEPFILTERS('Monthly'[Complete] = TRUE()), KEEPFILTERS('Monthly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Monthly', NOT ISBLANK('Monthly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_fin_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "fin"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_fin_ReceiptAmount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "fin"), KEEPFILTERS('Quarterly'[Measure] = "ReceiptAmount"), KEEPFILTERS('Quarterly'[Unit] = "raw amount (currency unverified)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_hr_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_hr_OvertimeHours] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "OvertimeHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_hr_RegularHours] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "hr"), KEEPFILTERS('Quarterly'[Measure] = "RegularHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_inv_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "inv"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_inv_NegativeProjectionFlag] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "inv"), KEEPFILTERS('Quarterly'[Measure] = "NegativeProjectionFlag"), KEEPFILTERS('Quarterly'[Unit] = "proportion"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_mfg_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "mfg"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_mfg_CycleDays] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "mfg"), KEEPFILTERS('Quarterly'[Measure] = "CycleDays"), KEEPFILTERS('Quarterly'[Unit] = "days (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_prc_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_prc_DelayDays] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "DelayDays"), KEEPFILTERS('Quarterly'[Unit] = "days (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_prc_LateFlag] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "prc"), KEEPFILTERS('Quarterly'[Measure] = "LateFlag"), KEEPFILTERS('Quarterly'[Unit] = "proportion"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_sales_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "sales"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_sales_Customer] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "sales"), KEEPFILTERS('Quarterly'[Measure] = "Customer"), KEEPFILTERS('Quarterly'[Unit] = "distinct customers per period"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_service_ActivityCount] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "ActivityCount"), KEEPFILTERS('Quarterly'[Unit] = "records"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_service_BillableHours] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "BillableHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+    MEASURE 'Quarterly'[Quarterly_service_NonBillableHours] = CALCULATE(IF(HASONEVALUE('Quarterly'[Period]) && COUNTROWS('Quarterly') = 1, SELECTEDVALUE('Quarterly'[Value]), BLANK()), KEEPFILTERS('Quarterly'[Department] = "service"), KEEPFILTERS('Quarterly'[Measure] = "NonBillableHours"), KEEPFILTERS('Quarterly'[Unit] = "hours (mean)"), KEEPFILTERS('Quarterly'[Complete] = TRUE()), KEEPFILTERS('Quarterly'[Eligible] = TRUE()), KEEPFILTERS(FILTER('Quarterly', NOT ISBLANK('Quarterly'[Value]))))
+
+EVALUATE
+ADDCOLUMNS (
+    UNION (
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 139 },
+                        { "2024-03", 181 },
+                        { "2024-04", 194 },
+                        { "2024-05", 201 },
+                        { "2024-06", 204 },
+                        { "2024-07", 208 },
+                        { "2024-08", 212 },
+                        { "2024-09", 210 },
+                        { "2024-10", 217 },
+                        { "2024-11", 213 },
+                        { "2024-12", 211 },
+                        { "2025-01", 212 },
+                        { "2025-02", 212 },
+                        { "2025-03", 212 },
+                        { "2025-04", 212 },
+                        { "2025-05", 217 },
+                        { "2025-06", 217 },
+                        { "2025-07", 212 },
+                        { "2025-08", 215 },
+                        { "2025-09", 217 },
+                        { "2025-10", 216 },
+                        { "2025-11", 215 },
+                        { "2025-12", 209 },
+                        { "2026-01", 214 },
+                        { "2026-02", 217 },
+                        { "2026-03", 212 },
+                        { "2026-04", 217 },
+                        { "2026-05", 215 },
+                        { "2026-06", 215 },
+                        { "2026-07", 212 },
+                        { "2026-08", 220 },
+                        { "2026-09", 214 },
+                        { "2026-10", 209 },
+                        { "2026-11", 213 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_fin_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "fin" )
+            ),
+            "Measure", "Monthly_fin_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_fin_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ActivityCount], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_fin_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ActivityCount], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Monthly_fin_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ActivityCount], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "ReceiptAmount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", BLANK() },
+                        { "2024-03", BLANK() },
+                        { "2024-04", BLANK() },
+                        { "2024-05", BLANK() },
+                        { "2024-06", BLANK() },
+                        { "2024-07", BLANK() },
+                        { "2024-08", BLANK() },
+                        { "2024-09", BLANK() },
+                        { "2024-10", BLANK() },
+                        { "2024-11", BLANK() },
+                        { "2024-12", BLANK() },
+                        { "2025-01", BLANK() },
+                        { "2025-02", BLANK() },
+                        { "2025-03", BLANK() },
+                        { "2025-04", BLANK() },
+                        { "2025-05", BLANK() },
+                        { "2025-06", BLANK() },
+                        { "2025-07", BLANK() },
+                        { "2025-08", BLANK() },
+                        { "2025-09", BLANK() },
+                        { "2025-10", BLANK() },
+                        { "2025-11", BLANK() },
+                        { "2025-12", BLANK() },
+                        { "2026-01", BLANK() },
+                        { "2026-02", BLANK() },
+                        { "2026-03", BLANK() },
+                        { "2026-04", BLANK() },
+                        { "2026-05", BLANK() },
+                        { "2026-06", BLANK() },
+                        { "2026-07", BLANK() },
+                        { "2026-08", BLANK() },
+                        { "2026-09", BLANK() },
+                        { "2026-10", BLANK() },
+                        { "2026-11", BLANK() },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_fin_ReceiptAmount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "fin" )
+            ),
+            "Measure", "Monthly_fin_ReceiptAmount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_fin_ReceiptAmount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ReceiptAmount], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_fin_ReceiptAmount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ReceiptAmount], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Monthly_fin_ReceiptAmount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_fin_ReceiptAmount], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 999 },
+                        { "2024-02", 1512 },
+                        { "2024-03", 1511 },
+                        { "2024-04", 1583 },
+                        { "2024-05", 1590 },
+                        { "2024-06", 1436 },
+                        { "2024-07", 1590 },
+                        { "2024-08", 1583 },
+                        { "2024-09", 1436 },
+                        { "2024-10", 1653 },
+                        { "2024-11", 1438 },
+                        { "2024-12", 1514 },
+                        { "2025-01", 1587 },
+                        { "2025-02", 1437 },
+                        { "2025-03", 1492 },
+                        { "2025-04", 1574 },
+                        { "2025-05", 1519 },
+                        { "2025-06", 1511 },
+                        { "2025-07", 1585 },
+                        { "2025-08", 1511 },
+                        { "2025-09", 1448 },
+                        { "2025-10", 1631 },
+                        { "2025-11", 1355 },
+                        { "2025-12", 1576 },
+                        { "2026-01", 1453 },
+                        { "2026-02", 1423 },
+                        { "2026-03", 1497 },
+                        { "2026-04", 1551 },
+                        { "2026-05", 1447 },
+                        { "2026-06", 1553 },
+                        { "2026-07", 1579 },
+                        { "2026-08", 1397 },
+                        { "2026-09", 1464 },
+                        { "2026-10", 1453 },
+                        { "2026-11", 1448 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_hr_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Monthly_hr_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_hr_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_ActivityCount], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Monthly_hr_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_ActivityCount], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_hr_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_ActivityCount], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "OvertimeHours" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 0.5564864864864865 },
+                        { "2024-02", 0.3907936507936508 },
+                        { "2024-03", 0.5160820648577101 },
+                        { "2024-04", 0.4787239418825016 },
+                        { "2024-05", 0.48580503144654086 },
+                        { "2024-06", 0.4237116991643454 },
+                        { "2024-07", 0.6437421383647799 },
+                        { "2024-08", 0.8651358180669615 },
+                        { "2024-09", 0.506016713091922 },
+                        { "2024-10", 0.7018148820326678 },
+                        { "2024-11", 0.9730528511821975 },
+                        { "2024-12", 0.41778071334214 },
+                        { "2025-01", 0.718695652173913 },
+                        { "2025-02", 1.059519832985386 },
+                        { "2025-03", 0.7434383378016086 },
+                        { "2025-04", 0.8006035578144854 },
+                        { "2025-05", 0.9761290322580646 },
+                        { "2025-06", 0.3914692256783587 },
+                        { "2025-07", 0.758 },
+                        { "2025-08", 1.2520979483785573 },
+                        { "2025-09", 1.0815883977900553 },
+                        { "2025-10", 1.2022317596566523 },
+                        { "2025-11", 0.4407970479704797 },
+                        { "2025-12", 1.2201586294416245 },
+                        { "2026-01", 1.1540812112869925 },
+                        { "2026-02", 1.2044483485593815 },
+                        { "2026-03", 1.2475484301937207 },
+                        { "2026-04", 1.2497356544165055 },
+                        { "2026-05", 0.6319143054595715 },
+                        { "2026-06", 1.1611783644558917 },
+                        { "2026-07", 1.281127295756808 },
+                        { "2026-08", 1.3529277022190407 },
+                        { "2026-09", 1.4137021857923495 },
+                        { "2026-10", 1.8149277357192017 },
+                        { "2026-11", 0.4398549723756906 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_hr_OvertimeHours], 'Monthly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Monthly_hr_OvertimeHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_hr_OvertimeHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_OvertimeHours], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Monthly_hr_OvertimeHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_OvertimeHours], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_hr_OvertimeHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_OvertimeHours], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 6.971331331331331 },
+                        { "2024-02", 5.114907407407407 },
+                        { "2024-03", 5.23043017868961 },
+                        { "2024-04", 5.322621604548325 },
+                        { "2024-05", 4.5857861635220125 },
+                        { "2024-06", 4.973990250696379 },
+                        { "2024-07", 4.721025157232704 },
+                        { "2024-08", 5.251402400505369 },
+                        { "2024-09", 4.39974930362117 },
+                        { "2024-10", 4.548300060496068 },
+                        { "2024-11", 5.142232267037552 },
+                        { "2024-12", 4.860118890356671 },
+                        { "2025-01", 4.941216131064903 },
+                        { "2025-02", 5.841002087682672 },
+                        { "2025-03", 4.847747989276139 },
+                        { "2025-04", 4.618405336721728 },
+                        { "2025-05", 5.2807636603028305 },
+                        { "2025-06", 4.7911647915287885 },
+                        { "2025-07", 4.775337539432177 },
+                        { "2025-08", 5.992686962276639 },
+                        { "2025-09", 4.93228591160221 },
+                        { "2025-10", 5.357614960147149 },
+                        { "2025-11", 4.685726937269372 },
+                        { "2025-12", 5.553515228426396 },
+                        { "2026-01", 6.00351686166552 },
+                        { "2026-02", 5.877835558678847 },
+                        { "2026-03", 5.708363393453574 },
+                        { "2026-04", 5.384068343004514 },
+                        { "2026-05", 5.636060815480304 },
+                        { "2026-06", 5.409317450096587 },
+                        { "2026-07", 6.154965167827739 },
+                        { "2026-08", 5.408439513242663 },
+                        { "2026-09", 5.7457581967213125 },
+                        { "2026-10", 6.121431520991053 },
+                        { "2026-11", 5.2362016574585635 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_hr_RegularHours], 'Monthly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Monthly_hr_RegularHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_hr_RegularHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_RegularHours], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Monthly_hr_RegularHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_RegularHours], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_hr_RegularHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_hr_RegularHours], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 1011 },
+                        { "2024-02", 844 },
+                        { "2024-03", 1130 },
+                        { "2024-04", 725 },
+                        { "2024-05", 494 },
+                        { "2024-06", 434 },
+                        { "2024-07", 355 },
+                        { "2024-08", 420 },
+                        { "2024-09", 512 },
+                        { "2024-10", 618 },
+                        { "2024-11", 542 },
+                        { "2024-12", 488 },
+                        { "2025-01", 349 },
+                        { "2025-02", 370 },
+                        { "2025-03", 515 },
+                        { "2025-04", 572 },
+                        { "2025-05", 467 },
+                        { "2025-06", 485 },
+                        { "2025-07", 426 },
+                        { "2025-08", 479 },
+                        { "2025-09", 554 },
+                        { "2025-10", 574 },
+                        { "2025-11", 589 },
+                        { "2025-12", 339 },
+                        { "2026-01", 272 },
+                        { "2026-02", 384 },
+                        { "2026-03", 509 },
+                        { "2026-04", 540 },
+                        { "2026-05", 492 },
+                        { "2026-06", 410 },
+                        { "2026-07", 380 },
+                        { "2026-08", 461 },
+                        { "2026-09", 555 },
+                        { "2026-10", 570 },
+                        { "2026-11", 522 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_inv_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "inv" )
+            ),
+            "Measure", "Monthly_inv_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_inv_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_ActivityCount], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "inv" ) ),
+        ROW ( "Measure", "Monthly_inv_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_ActivityCount], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_inv_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_ActivityCount], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "NegativeProjectionFlag" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 0.0 },
+                        { "2024-02", 0.0 },
+                        { "2024-03", 0.0 },
+                        { "2024-04", 0.0 },
+                        { "2024-05", 0.0 },
+                        { "2024-06", 0.0 },
+                        { "2024-07", 0.0 },
+                        { "2024-08", 0.0 },
+                        { "2024-09", 0.0 },
+                        { "2024-10", 0.0 },
+                        { "2024-11", 0.0 },
+                        { "2024-12", 0.0 },
+                        { "2025-01", 0.0 },
+                        { "2025-02", 0.0 },
+                        { "2025-03", 0.0 },
+                        { "2025-04", 0.0 },
+                        { "2025-05", 0.0 },
+                        { "2025-06", 0.0 },
+                        { "2025-07", 0.0 },
+                        { "2025-08", 0.0 },
+                        { "2025-09", 0.0 },
+                        { "2025-10", 0.0 },
+                        { "2025-11", 0.0 },
+                        { "2025-12", 0.0 },
+                        { "2026-01", 0.0 },
+                        { "2026-02", 0.0 },
+                        { "2026-03", 0.0 },
+                        { "2026-04", 0.0 },
+                        { "2026-05", 0.0 },
+                        { "2026-06", 0.0 },
+                        { "2026-07", 0.0 },
+                        { "2026-08", 0.0 },
+                        { "2026-09", 0.0 },
+                        { "2026-10", 0.0 },
+                        { "2026-11", 0.0 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_inv_NegativeProjectionFlag], 'Monthly'[Period] = _Period, 'Departments'[Department] = "inv" )
+            ),
+            "Measure", "Monthly_inv_NegativeProjectionFlag",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_inv_NegativeProjectionFlag", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_NegativeProjectionFlag], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "inv" ) ),
+        ROW ( "Measure", "Monthly_inv_NegativeProjectionFlag", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_NegativeProjectionFlag], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_inv_NegativeProjectionFlag", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_inv_NegativeProjectionFlag], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 568 },
+                        { "2024-03", 680 },
+                        { "2024-04", 524 },
+                        { "2024-05", 515 },
+                        { "2024-06", 460 },
+                        { "2024-07", 328 },
+                        { "2024-08", 272 },
+                        { "2024-09", 347 },
+                        { "2024-10", 365 },
+                        { "2024-11", 457 },
+                        { "2024-12", 467 },
+                        { "2025-01", 401 },
+                        { "2025-02", 225 },
+                        { "2025-03", 331 },
+                        { "2025-04", 344 },
+                        { "2025-05", 369 },
+                        { "2025-06", 448 },
+                        { "2025-07", 372 },
+                        { "2025-08", 353 },
+                        { "2025-09", 337 },
+                        { "2025-10", 332 },
+                        { "2025-11", 465 },
+                        { "2025-12", 365 },
+                        { "2026-01", 288 },
+                        { "2026-02", 235 },
+                        { "2026-03", 306 },
+                        { "2026-04", 356 },
+                        { "2026-05", 388 },
+                        { "2026-06", 361 },
+                        { "2026-07", 300 },
+                        { "2026-08", 364 },
+                        { "2026-09", 332 },
+                        { "2026-10", 343 },
+                        { "2026-11", 392 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_mfg_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "mfg" )
+            ),
+            "Measure", "Monthly_mfg_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_mfg_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_ActivityCount], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "mfg" ) ),
+        ROW ( "Measure", "Monthly_mfg_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_ActivityCount], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_mfg_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_ActivityCount], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "CycleDays" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 14.401408450704226 },
+                        { "2024-03", 14.532352941176471 },
+                        { "2024-04", 15.145038167938932 },
+                        { "2024-05", 19.619417475728156 },
+                        { "2024-06", 19.471739130434784 },
+                        { "2024-07", 21.341463414634145 },
+                        { "2024-08", 25.231617647058822 },
+                        { "2024-09", 20.00576368876081 },
+                        { "2024-10", 20.257534246575343 },
+                        { "2024-11", 21.86214442013129 },
+                        { "2024-12", 26.738758029978587 },
+                        { "2025-01", 30.064837905236907 },
+                        { "2025-02", 25.897777777777776 },
+                        { "2025-03", 29.87915407854985 },
+                        { "2025-04", 32.27906976744186 },
+                        { "2025-05", 30.168021680216803 },
+                        { "2025-06", 30.821428571428573 },
+                        { "2025-07", 32.61021505376344 },
+                        { "2025-08", 34.198300283286116 },
+                        { "2025-09", 29.07418397626113 },
+                        { "2025-10", 32.18072289156626 },
+                        { "2025-11", 35.561290322580646 },
+                        { "2025-12", 43.701369863013696 },
+                        { "2026-01", 38.47222222222222 },
+                        { "2026-02", 38.01276595744681 },
+                        { "2026-03", 37.98366013071895 },
+                        { "2026-04", 38.91011235955056 },
+                        { "2026-05", 41.21705426356589 },
+                        { "2026-06", 44.81944444444444 },
+                        { "2026-07", 43.87 },
+                        { "2026-08", 39.08011049723757 },
+                        { "2026-09", 34.22147651006711 },
+                        { "2026-10", 24.0796812749004 },
+                        { "2026-11", 16.371134020618555 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_mfg_CycleDays], 'Monthly'[Period] = _Period, 'Departments'[Department] = "mfg" )
+            ),
+            "Measure", "Monthly_mfg_CycleDays",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_mfg_CycleDays", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_CycleDays], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "mfg" ) ),
+        ROW ( "Measure", "Monthly_mfg_CycleDays", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_CycleDays], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_mfg_CycleDays", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_mfg_CycleDays], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 141 },
+                        { "2024-02", 184 },
+                        { "2024-03", 142 },
+                        { "2024-04", 230 },
+                        { "2024-05", 426 },
+                        { "2024-06", 411 },
+                        { "2024-07", 408 },
+                        { "2024-08", 342 },
+                        { "2024-09", 335 },
+                        { "2024-10", 382 },
+                        { "2024-11", 408 },
+                        { "2024-12", 512 },
+                        { "2025-01", 533 },
+                        { "2025-02", 484 },
+                        { "2025-03", 471 },
+                        { "2025-04", 483 },
+                        { "2025-05", 454 },
+                        { "2025-06", 545 },
+                        { "2025-07", 561 },
+                        { "2025-08", 594 },
+                        { "2025-09", 645 },
+                        { "2025-10", 533 },
+                        { "2025-11", 567 },
+                        { "2025-12", 675 },
+                        { "2026-01", 638 },
+                        { "2026-02", 614 },
+                        { "2026-03", 613 },
+                        { "2026-04", 631 },
+                        { "2026-05", 661 },
+                        { "2026-06", 708 },
+                        { "2026-07", 705 },
+                        { "2026-08", 723 },
+                        { "2026-09", 759 },
+                        { "2026-10", 799 },
+                        { "2026-11", 771 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_prc_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Monthly_prc_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_prc_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_ActivityCount], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Monthly_prc_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_ActivityCount], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_prc_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_ActivityCount], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "DelayDays" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 35.248226950354606 },
+                        { "2024-02", 26.331521739130434 },
+                        { "2024-03", 22.58450704225352 },
+                        { "2024-04", 13.617391304347827 },
+                        { "2024-05", 5.161971830985915 },
+                        { "2024-06", 4.805352798053528 },
+                        { "2024-07", 5.465686274509804 },
+                        { "2024-08", 4.60233918128655 },
+                        { "2024-09", 8.071641791044776 },
+                        { "2024-10", 6.356020942408377 },
+                        { "2024-11", 7.397058823529412 },
+                        { "2024-12", 6.74609375 },
+                        { "2025-01", 6.726078799249531 },
+                        { "2025-02", 5.886363636363637 },
+                        { "2025-03", 6.010615711252654 },
+                        { "2025-04", 6.476190476190476 },
+                        { "2025-05", 6.275330396475771 },
+                        { "2025-06", 7.33394495412844 },
+                        { "2025-07", 7.663101604278075 },
+                        { "2025-08", 7.151515151515151 },
+                        { "2025-09", 7.251162790697674 },
+                        { "2025-10", 6.347091932457786 },
+                        { "2025-11", 7.679012345679013 },
+                        { "2025-12", 8.220740740740741 },
+                        { "2026-01", 8.24921630094044 },
+                        { "2026-02", 6.53257328990228 },
+                        { "2026-03", 7.650897226753671 },
+                        { "2026-04", 7.507131537242472 },
+                        { "2026-05", 8.465960665658093 },
+                        { "2026-06", 7.107344632768362 },
+                        { "2026-07", 7.546099290780142 },
+                        { "2026-08", 7.796680497925311 },
+                        { "2026-09", 6.737812911725955 },
+                        { "2026-10", 7.292559899117276 },
+                        { "2026-11", 5.492154065620542 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_prc_DelayDays], 'Monthly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Monthly_prc_DelayDays",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_prc_DelayDays", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_DelayDays], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Monthly_prc_DelayDays", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_DelayDays], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_prc_DelayDays", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_DelayDays], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 0.9361702127659575 },
+                        { "2024-02", 0.9347826086956522 },
+                        { "2024-03", 0.9295774647887324 },
+                        { "2024-04", 0.8826086956521739 },
+                        { "2024-05", 0.8309859154929577 },
+                        { "2024-06", 0.7688564476885644 },
+                        { "2024-07", 0.8063725490196079 },
+                        { "2024-08", 0.7426900584795322 },
+                        { "2024-09", 0.8238805970149253 },
+                        { "2024-10", 0.8010471204188482 },
+                        { "2024-11", 0.821078431372549 },
+                        { "2024-12", 0.8125 },
+                        { "2025-01", 0.8048780487804879 },
+                        { "2025-02", 0.8057851239669421 },
+                        { "2025-03", 0.8195329087048833 },
+                        { "2025-04", 0.8260869565217391 },
+                        { "2025-05", 0.8127753303964758 },
+                        { "2025-06", 0.8238532110091743 },
+                        { "2025-07", 0.8663101604278075 },
+                        { "2025-08", 0.8602693602693603 },
+                        { "2025-09", 0.8062015503875969 },
+                        { "2025-10", 0.801125703564728 },
+                        { "2025-11", 0.8218694885361552 },
+                        { "2025-12", 0.8414814814814815 },
+                        { "2026-01", 0.85423197492163 },
+                        { "2026-02", 0.8338762214983714 },
+                        { "2026-03", 0.8531810766721044 },
+                        { "2026-04", 0.8304278922345484 },
+                        { "2026-05", 0.8547655068078669 },
+                        { "2026-06", 0.8403954802259888 },
+                        { "2026-07", 0.8354609929078014 },
+                        { "2026-08", 0.8658367911479945 },
+                        { "2026-09", 0.8458498023715415 },
+                        { "2026-10", 0.8575031525851198 },
+                        { "2026-11", 0.8359486447931527 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_prc_LateFlag], 'Monthly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Monthly_prc_LateFlag",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_prc_LateFlag", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_LateFlag], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Monthly_prc_LateFlag", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_LateFlag], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_prc_LateFlag", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_prc_LateFlag], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 163 },
+                        { "2024-02", 161 },
+                        { "2024-03", 162 },
+                        { "2024-04", 162 },
+                        { "2024-05", 163 },
+                        { "2024-06", 161 },
+                        { "2024-07", 161 },
+                        { "2024-08", 162 },
+                        { "2024-09", 161 },
+                        { "2024-10", 163 },
+                        { "2024-11", 161 },
+                        { "2024-12", 161 },
+                        { "2025-01", 162 },
+                        { "2025-02", 163 },
+                        { "2025-03", 163 },
+                        { "2025-04", 162 },
+                        { "2025-05", 161 },
+                        { "2025-06", 161 },
+                        { "2025-07", 163 },
+                        { "2025-08", 163 },
+                        { "2025-09", 160 },
+                        { "2025-10", 161 },
+                        { "2025-11", 161 },
+                        { "2025-12", 162 },
+                        { "2026-01", 163 },
+                        { "2026-02", 162 },
+                        { "2026-03", 161 },
+                        { "2026-04", 162 },
+                        { "2026-05", 160 },
+                        { "2026-06", 161 },
+                        { "2026-07", 160 },
+                        { "2026-08", 162 },
+                        { "2026-09", 161 },
+                        { "2026-10", 161 },
+                        { "2026-11", 162 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_sales_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "sales" )
+            ),
+            "Measure", "Monthly_sales_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_sales_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_ActivityCount], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Monthly_sales_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_ActivityCount], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_sales_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_ActivityCount], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "Customer" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", 107 },
+                        { "2024-02", 108 },
+                        { "2024-03", 108 },
+                        { "2024-04", 106 },
+                        { "2024-05", 107 },
+                        { "2024-06", 105 },
+                        { "2024-07", 110 },
+                        { "2024-08", 109 },
+                        { "2024-09", 103 },
+                        { "2024-10", 109 },
+                        { "2024-11", 103 },
+                        { "2024-12", 110 },
+                        { "2025-01", 102 },
+                        { "2025-02", 107 },
+                        { "2025-03", 112 },
+                        { "2025-04", 114 },
+                        { "2025-05", 112 },
+                        { "2025-06", 104 },
+                        { "2025-07", 111 },
+                        { "2025-08", 107 },
+                        { "2025-09", 103 },
+                        { "2025-10", 111 },
+                        { "2025-11", 101 },
+                        { "2025-12", 105 },
+                        { "2026-01", 111 },
+                        { "2026-02", 106 },
+                        { "2026-03", 114 },
+                        { "2026-04", 107 },
+                        { "2026-05", 107 },
+                        { "2026-06", 109 },
+                        { "2026-07", 104 },
+                        { "2026-08", 107 },
+                        { "2026-09", 105 },
+                        { "2026-10", 106 },
+                        { "2026-11", 109 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_sales_Customer], 'Monthly'[Period] = _Period, 'Departments'[Department] = "sales" )
+            ),
+            "Measure", "Monthly_sales_Customer",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_sales_Customer", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_Customer], 'Monthly'[Period] IN { "2024-01", "2024-02" }, 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Monthly_sales_Customer", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_Customer], 'Monthly'[Period] = "2024-01", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_sales_Customer", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_sales_Customer], 'Monthly'[Period] = "2024-01", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 70 },
+                        { "2024-03", 83 },
+                        { "2024-04", 61 },
+                        { "2024-05", 72 },
+                        { "2024-06", 84 },
+                        { "2024-07", 72 },
+                        { "2024-08", 54 },
+                        { "2024-09", 79 },
+                        { "2024-10", 100 },
+                        { "2024-11", 70 },
+                        { "2024-12", 81 },
+                        { "2025-01", 77 },
+                        { "2025-02", 108 },
+                        { "2025-03", 91 },
+                        { "2025-04", 88 },
+                        { "2025-05", 97 },
+                        { "2025-06", 77 },
+                        { "2025-07", 85 },
+                        { "2025-08", 102 },
+                        { "2025-09", 68 },
+                        { "2025-10", 72 },
+                        { "2025-11", 75 },
+                        { "2025-12", 91 },
+                        { "2026-01", 92 },
+                        { "2026-02", 96 },
+                        { "2026-03", 80 },
+                        { "2026-04", 77 },
+                        { "2026-05", 72 },
+                        { "2026-06", 49 },
+                        { "2026-07", 52 },
+                        { "2026-08", 68 },
+                        { "2026-09", 99 },
+                        { "2026-10", 87 },
+                        { "2026-11", 83 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_service_ActivityCount], 'Monthly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Monthly_service_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_service_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_ActivityCount], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Monthly_service_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_ActivityCount], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_service_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_ActivityCount], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "BillableHours" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 6.781714285714286 },
+                        { "2024-03", 7.418192771084338 },
+                        { "2024-04", 6.458032786885246 },
+                        { "2024-05", 6.566388888888889 },
+                        { "2024-06", 6.489404761904762 },
+                        { "2024-07", 6.811805555555555 },
+                        { "2024-08", 7.13962962962963 },
+                        { "2024-09", 6.800253164556962 },
+                        { "2024-10", 6.229400000000001 },
+                        { "2024-11", 6.681285714285714 },
+                        { "2024-12", 6.732962962962963 },
+                        { "2025-01", 6.446883116883116 },
+                        { "2025-02", 6.5223148148148145 },
+                        { "2025-03", 7.357912087912088 },
+                        { "2025-04", 7.254090909090909 },
+                        { "2025-05", 7.109381443298969 },
+                        { "2025-06", 6.585584415584416 },
+                        { "2025-07", 7.0440000000000005 },
+                        { "2025-08", 6.785098039215686 },
+                        { "2025-09", 7.013382352941176 },
+                        { "2025-10", 6.384166666666667 },
+                        { "2025-11", 7.000533333333333 },
+                        { "2025-12", 6.768901098901099 },
+                        { "2026-01", 6.79554347826087 },
+                        { "2026-02", 6.802708333333334 },
+                        { "2026-03", 6.875125 },
+                        { "2026-04", 6.968051948051947 },
+                        { "2026-05", 6.988472222222223 },
+                        { "2026-06", 7.156938775510204 },
+                        { "2026-07", 6.915 },
+                        { "2026-08", 6.968529411764706 },
+                        { "2026-09", 6.540707070707071 },
+                        { "2026-10", 6.703333333333332 },
+                        { "2026-11", 6.367831325301204 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_service_BillableHours], 'Monthly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Monthly_service_BillableHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_service_BillableHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_BillableHours], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Monthly_service_BillableHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_BillableHours], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_service_BillableHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_BillableHours], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-01", BLANK() },
+                        { "2024-02", 0.29942857142857143 },
+                        { "2024-03", 0.4556626506024096 },
+                        { "2024-04", 0.3136065573770492 },
+                        { "2024-05", 0.32152777777777775 },
+                        { "2024-06", 0.3246428571428571 },
+                        { "2024-07", 0.40611111111111114 },
+                        { "2024-08", 0.3201851851851852 },
+                        { "2024-09", 0.34962025316455697 },
+                        { "2024-10", 0.2847 },
+                        { "2024-11", 0.2714285714285714 },
+                        { "2024-12", 0.36246913580246914 },
+                        { "2025-01", 0.26896103896103896 },
+                        { "2025-02", 0.32805555555555554 },
+                        { "2025-03", 0.3914285714285714 },
+                        { "2025-04", 0.31886363636363635 },
+                        { "2025-05", 0.3315463917525773 },
+                        { "2025-06", 0.39064935064935064 },
+                        { "2025-07", 0.33694117647058824 },
+                        { "2025-08", 0.32666666666666666 },
+                        { "2025-09", 0.3158823529411765 },
+                        { "2025-10", 0.35805555555555557 },
+                        { "2025-11", 0.3678666666666667 },
+                        { "2025-12", 0.3514285714285714 },
+                        { "2026-01", 0.3322826086956522 },
+                        { "2026-02", 0.33479166666666665 },
+                        { "2026-03", 0.28825 },
+                        { "2026-04", 0.23714285714285716 },
+                        { "2026-05", 0.3383333333333333 },
+                        { "2026-06", 0.496530612244898 },
+                        { "2026-07", 0.22365384615384618 },
+                        { "2026-08", 0.38014705882352945 },
+                        { "2026-09", 0.37030303030303036 },
+                        { "2026-10", 0.33563218390804594 },
+                        { "2026-11", 0.3243373493975904 },
+                        { "2026-12", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Monthly_service_NonBillableHours], 'Monthly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Monthly_service_NonBillableHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Monthly_service_NonBillableHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_NonBillableHours], 'Monthly'[Period] IN { "2024-02", "2024-03" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Monthly_service_NonBillableHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_NonBillableHours], 'Monthly'[Period] = "2024-02", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Monthly_service_NonBillableHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Monthly_service_NonBillableHours], 'Monthly'[Period] = "2024-02", 'Monthly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 599 },
+                        { "2024-Q3", 630 },
+                        { "2024-Q4", 641 },
+                        { "2025-Q1", 636 },
+                        { "2025-Q2", 646 },
+                        { "2025-Q3", 644 },
+                        { "2025-Q4", 640 },
+                        { "2026-Q1", 643 },
+                        { "2026-Q2", 647 },
+                        { "2026-Q3", 646 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_fin_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "fin" )
+            ),
+            "Measure", "Quarterly_fin_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_fin_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ActivityCount], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_fin_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Quarterly_fin_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "ReceiptAmount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", BLANK() },
+                        { "2024-Q3", BLANK() },
+                        { "2024-Q4", BLANK() },
+                        { "2025-Q1", BLANK() },
+                        { "2025-Q2", BLANK() },
+                        { "2025-Q3", BLANK() },
+                        { "2025-Q4", BLANK() },
+                        { "2026-Q1", BLANK() },
+                        { "2026-Q2", BLANK() },
+                        { "2026-Q3", BLANK() },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_fin_ReceiptAmount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "fin" )
+            ),
+            "Measure", "Quarterly_fin_ReceiptAmount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_fin_ReceiptAmount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ReceiptAmount], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_fin_ReceiptAmount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ReceiptAmount], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Quarterly_fin_ReceiptAmount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_fin_ReceiptAmount], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 4022 },
+                        { "2024-Q2", 4609 },
+                        { "2024-Q3", 4609 },
+                        { "2024-Q4", 4605 },
+                        { "2025-Q1", 4516 },
+                        { "2025-Q2", 4604 },
+                        { "2025-Q3", 4544 },
+                        { "2025-Q4", 4562 },
+                        { "2026-Q1", 4373 },
+                        { "2026-Q2", 4551 },
+                        { "2026-Q3", 4440 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_hr_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Quarterly_hr_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_hr_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_ActivityCount], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Quarterly_hr_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_hr_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "OvertimeHours" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 0.47901790154152163 },
+                        { "2024-Q2", 0.46402690388370577 },
+                        { "2024-Q3", 0.6768713386851811 },
+                        { "2024-Q4", 0.6931313789359391 },
+                        { "2025-Q1", 0.8353210806023029 },
+                        { "2025-Q2", 0.7242397914856646 },
+                        { "2025-Q3", 1.0254159330985915 },
+                        { "2025-Q4", 0.9822643577378343 },
+                        { "2026-Q1", 1.2024674136748228 },
+                        { "2026-Q2", 1.0230784442979564 },
+                        { "2026-Q3", 1.3474324324324325 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_hr_OvertimeHours], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Quarterly_hr_OvertimeHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_hr_OvertimeHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_OvertimeHours], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Quarterly_hr_OvertimeHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_OvertimeHours], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_hr_OvertimeHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_OvertimeHours], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 5.619413227250124 },
+                        { "2024-Q2", 4.95980906921241 },
+                        { "2024-Q3", 4.803089607290084 },
+                        { "2024-Q4", 4.8362844733984796 },
+                        { "2025-Q1", 5.196649689991142 },
+                        { "2025-Q2", 4.893635968722849 },
+                        { "2025-Q3", 5.230151848591549 },
+                        { "2025-Q4", 5.22572775098641 },
+                        { "2026-Q1", 5.861580150926137 },
+                        { "2026-Q2", 5.4728059767084165 },
+                        { "2026-Q3", 5.785150900900901 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_hr_RegularHours], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "hr" )
+            ),
+            "Measure", "Quarterly_hr_RegularHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_hr_RegularHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_RegularHours], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "hr" ) ),
+        ROW ( "Measure", "Quarterly_hr_RegularHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_RegularHours], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_hr_RegularHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_hr_RegularHours], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 2985 },
+                        { "2024-Q2", 1653 },
+                        { "2024-Q3", 1287 },
+                        { "2024-Q4", 1648 },
+                        { "2025-Q1", 1234 },
+                        { "2025-Q2", 1524 },
+                        { "2025-Q3", 1459 },
+                        { "2025-Q4", 1502 },
+                        { "2026-Q1", 1165 },
+                        { "2026-Q2", 1442 },
+                        { "2026-Q3", 1396 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_inv_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "inv" )
+            ),
+            "Measure", "Quarterly_inv_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_inv_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_ActivityCount], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "inv" ) ),
+        ROW ( "Measure", "Quarterly_inv_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_inv_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "NegativeProjectionFlag" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 0.0 },
+                        { "2024-Q2", 0.0 },
+                        { "2024-Q3", 0.0 },
+                        { "2024-Q4", 0.0 },
+                        { "2025-Q1", 0.0 },
+                        { "2025-Q2", 0.0 },
+                        { "2025-Q3", 0.0 },
+                        { "2025-Q4", 0.0 },
+                        { "2026-Q1", 0.0 },
+                        { "2026-Q2", 0.0 },
+                        { "2026-Q3", 0.0 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_inv_NegativeProjectionFlag], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "inv" )
+            ),
+            "Measure", "Quarterly_inv_NegativeProjectionFlag",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_inv_NegativeProjectionFlag", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_NegativeProjectionFlag], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "inv" ) ),
+        ROW ( "Measure", "Quarterly_inv_NegativeProjectionFlag", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_NegativeProjectionFlag], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_inv_NegativeProjectionFlag", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_inv_NegativeProjectionFlag], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 1499 },
+                        { "2024-Q3", 947 },
+                        { "2024-Q4", 1289 },
+                        { "2025-Q1", 957 },
+                        { "2025-Q2", 1161 },
+                        { "2025-Q3", 1062 },
+                        { "2025-Q4", 1162 },
+                        { "2026-Q1", 829 },
+                        { "2026-Q2", 1105 },
+                        { "2026-Q3", 996 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_mfg_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "mfg" )
+            ),
+            "Measure", "Quarterly_mfg_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_mfg_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_ActivityCount], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "mfg" ) ),
+        ROW ( "Measure", "Quarterly_mfg_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_mfg_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "CycleDays" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 18.010006671114077 },
+                        { "2024-Q3", 21.96937697993664 },
+                        { "2024-Q4", 23.17455391776571 },
+                        { "2025-Q1", 29.020898641588296 },
+                        { "2025-Q2", 31.045650301464256 },
+                        { "2025-Q3", 32.016007532956685 },
+                        { "2025-Q4", 37.15232358003443 },
+                        { "2026-Q1", 38.16164053075995 },
+                        { "2026-Q2", 41.6482320942883 },
+                        { "2026-Q3", 39.06875 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_mfg_CycleDays], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "mfg" )
+            ),
+            "Measure", "Quarterly_mfg_CycleDays",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_mfg_CycleDays", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_CycleDays], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "mfg" ) ),
+        ROW ( "Measure", "Quarterly_mfg_CycleDays", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_CycleDays], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_mfg_CycleDays", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_mfg_CycleDays], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 467 },
+                        { "2024-Q2", 1067 },
+                        { "2024-Q3", 1085 },
+                        { "2024-Q4", 1302 },
+                        { "2025-Q1", 1488 },
+                        { "2025-Q2", 1482 },
+                        { "2025-Q3", 1800 },
+                        { "2025-Q4", 1775 },
+                        { "2026-Q1", 1865 },
+                        { "2026-Q2", 2000 },
+                        { "2026-Q3", 2187 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_prc_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Quarterly_prc_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_prc_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_ActivityCount], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Quarterly_prc_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_prc_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "DelayDays" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 27.884368308351178 },
+                        { "2024-Q2", 6.847235238987817 },
+                        { "2024-Q3", 5.99815668202765 },
+                        { "2024-Q4", 6.835637480798771 },
+                        { "2025-Q1", 6.226478494623656 },
+                        { "2025-Q2", 6.730094466936572 },
+                        { "2025-Q3", 7.346666666666667 },
+                        { "2025-Q4", 7.485070422535212 },
+                        { "2026-Q1", 7.4873994638069705 },
+                        { "2026-Q2", 7.6825 },
+                        { "2026-Q3", 7.348422496570644 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_prc_DelayDays], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Quarterly_prc_DelayDays",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_prc_DelayDays", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_DelayDays], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Quarterly_prc_DelayDays", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_DelayDays], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_prc_DelayDays", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_DelayDays], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 0.9336188436830836 },
+                        { "2024-Q2", 0.8181818181818182 },
+                        { "2024-Q3", 0.791705069124424 },
+                        { "2024-Q4", 0.8118279569892473 },
+                        { "2025-Q1", 0.8098118279569892 },
+                        { "2025-Q2", 0.8211875843454791 },
+                        { "2025-Q3", 0.8427777777777777 },
+                        { "2025-Q4", 0.8230985915492958 },
+                        { "2026-Q1", 0.8471849865951743 },
+                        { "2026-Q2", 0.842 },
+                        { "2026-Q3", 0.8491083676268861 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_prc_LateFlag], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "prc" )
+            ),
+            "Measure", "Quarterly_prc_LateFlag",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_prc_LateFlag", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_LateFlag], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "prc" ) ),
+        ROW ( "Measure", "Quarterly_prc_LateFlag", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_LateFlag], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_prc_LateFlag", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_prc_LateFlag], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 486 },
+                        { "2024-Q2", 486 },
+                        { "2024-Q3", 484 },
+                        { "2024-Q4", 485 },
+                        { "2025-Q1", 488 },
+                        { "2025-Q2", 484 },
+                        { "2025-Q3", 486 },
+                        { "2025-Q4", 484 },
+                        { "2026-Q1", 486 },
+                        { "2026-Q2", 483 },
+                        { "2026-Q3", 483 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_sales_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "sales" )
+            ),
+            "Measure", "Quarterly_sales_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_sales_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_ActivityCount], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Quarterly_sales_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_sales_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_ActivityCount], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "Customer" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", 181 },
+                        { "2024-Q2", 185 },
+                        { "2024-Q3", 174 },
+                        { "2024-Q4", 180 },
+                        { "2025-Q1", 183 },
+                        { "2025-Q2", 187 },
+                        { "2025-Q3", 183 },
+                        { "2025-Q4", 184 },
+                        { "2026-Q1", 183 },
+                        { "2026-Q2", 175 },
+                        { "2026-Q3", 182 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_sales_Customer], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "sales" )
+            ),
+            "Measure", "Quarterly_sales_Customer",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_sales_Customer", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_Customer], 'Quarterly'[Period] IN { "2024-Q1", "2024-Q2" }, 'Departments'[Department] = "sales" ) ),
+        ROW ( "Measure", "Quarterly_sales_Customer", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_Customer], 'Quarterly'[Period] = "2024-Q1", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_sales_Customer", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_sales_Customer], 'Quarterly'[Period] = "2024-Q1", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 217 },
+                        { "2024-Q3", 205 },
+                        { "2024-Q4", 251 },
+                        { "2025-Q1", 276 },
+                        { "2025-Q2", 262 },
+                        { "2025-Q3", 255 },
+                        { "2025-Q4", 238 },
+                        { "2026-Q1", 268 },
+                        { "2026-Q2", 198 },
+                        { "2026-Q3", 219 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_service_ActivityCount], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Quarterly_service_ActivityCount",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_service_ActivityCount", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_ActivityCount], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Quarterly_service_ActivityCount", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_service_ActivityCount", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_ActivityCount], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "BillableHours" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 6.506129032258064 },
+                        { "2024-Q3", 6.893707317073171 },
+                        { "2024-Q4", 6.51792828685259 },
+                        { "2025-Q1", 6.7767753623188405 },
+                        { "2025-Q2", 7.0040458015267175 },
+                        { "2025-Q3", 6.932274509803921 },
+                        { "2025-Q4", 6.725504201680673 },
+                        { "2026-Q1", 6.821865671641791 },
+                        { "2026-Q2", 7.022222222222223 },
+                        { "2026-Q3", 6.762420091324201 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_service_BillableHours], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Quarterly_service_BillableHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_service_BillableHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_BillableHours], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Quarterly_service_BillableHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_BillableHours], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_service_BillableHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_BillableHours], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "ActivityCount" ) ),
+        SELECTCOLUMNS (
+            ADDCOLUMNS (
+                DATATABLE (
+                    "TestPeriod", STRING, "ExpectedValue", DOUBLE,
+                    {
+                        { "2024-Q1", BLANK() },
+                        { "2024-Q2", 0.3205069124423963 },
+                        { "2024-Q3", 0.3617073170731708 },
+                        { "2024-Q4", 0.30609561752988046 },
+                        { "2025-Q1", 0.332463768115942 },
+                        { "2025-Q2", 0.34465648854961833 },
+                        { "2025-Q3", 0.3272156862745098 },
+                        { "2025-Q4", 0.35861344537815126 },
+                        { "2026-Q1", 0.3200373134328358 },
+                        { "2026-Q2", 0.33813131313131317 },
+                        { "2026-Q3", 0.3385388127853881 },
+                        { "2026-Q4", BLANK() }
+                    }
+                ),
+                "ActualValue",
+                    VAR _Period = [TestPeriod]
+                    RETURN CALCULATE ( [Quarterly_service_NonBillableHours], 'Quarterly'[Period] = _Period, 'Departments'[Department] = "service" )
+            ),
+            "Measure", "Quarterly_service_NonBillableHours",
+            "Test", "Period: " & [TestPeriod],
+            "Expected", [ExpectedValue],
+            "Actual", [ActualValue]
+        ),
+        ROW ( "Measure", "Quarterly_service_NonBillableHours", "Test", "Guard: multiple periods", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_NonBillableHours], 'Quarterly'[Period] IN { "2024-Q2", "2024-Q3" }, 'Departments'[Department] = "service" ) ),
+        ROW ( "Measure", "Quarterly_service_NonBillableHours", "Test", "Guard: conflicting department", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_NonBillableHours], 'Quarterly'[Period] = "2024-Q2", 'Departments'[Department] = "fin" ) ),
+        ROW ( "Measure", "Quarterly_service_NonBillableHours", "Test", "Guard: conflicting measure", "Expected", BLANK(), "Actual", CALCULATE ( [Quarterly_service_NonBillableHours], 'Quarterly'[Period] = "2024-Q2", 'Quarterly'[Measure] = "ActivityCount" ) )
+    ),
+    "Validation",
+        IF (
+            IF (
+                ISBLANK ( [Expected] ),
+                ISBLANK ( [Actual] ),
+                NOT ISBLANK ( [Actual] )
+                    && ABS ( [Expected] - [Actual] )
+                        <= MAX ( ABS ( [Expected] ), ABS ( [Actual] ) ) * 1E-12
+            ),
+            "PASS", "FAIL"
+        )
+)
+ORDER BY [Measure], [Test]

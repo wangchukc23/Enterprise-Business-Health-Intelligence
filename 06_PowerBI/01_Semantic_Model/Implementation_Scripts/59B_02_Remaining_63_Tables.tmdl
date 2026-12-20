@@ -1,0 +1,3559 @@
+createOrReplace
+
+	/// Recorded source coverage; no approved source as-of claims
+	table Feasibility
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Question
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Question
+
+		column Source
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Source
+
+		column Grain
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Grain
+
+		column Rows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Rows
+
+		column Distinct_Keys
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Distinct_Keys
+
+		column Null_Keys
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Null_Keys
+
+		column Duplicate_Keys
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Duplicate_Keys
+
+		column Fields
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Fields
+
+		column Missing
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Missing
+
+		column Storage_Types
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Storage_Types
+
+		column Temporal_Field
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Temporal_Field
+
+		column First_Date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: First_Date
+			formatString: yyyy-MM-dd
+
+		column Last_Date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: Last_Date
+			formatString: yyyy-MM-dd
+
+		column Invalid_Or_Missing_Date
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Invalid_Or_Missing_Date
+
+		column Monthly_Counts
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Monthly_Counts
+
+		column Candidate_Features
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Candidate_Features
+
+		column Complete_Feature_Rows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Complete_Feature_Rows
+
+		column Excluded_Outcome_Fields
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Excluded_Outcome_Fields
+
+		column Target_Kind
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Target_Kind
+
+		column Target_Eligible_Rows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Target_Eligible_Rows
+
+		column Missing_Completion
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Missing_Completion
+
+		column Invalid_Target
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Invalid_Target
+
+		column Target_Class_Counts
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Target_Class_Counts
+
+		column Duration_Summary
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Duration_Summary
+
+		column Target_Months
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Target_Months
+
+		column Candidate_Split
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Candidate_Split
+
+		column Restriction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Restriction
+
+		column Feature_AsOf_Verified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Feature_AsOf_Verified
+
+		column Model_Training_Authorized
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Model_Training_Authorized
+
+		partition Feasibility = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feasibility")
+				in
+					Source
+
+	/// One row per source field; count of missing or invalid numeric values
+	table Missingness
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Field
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Field
+
+		column SourceRows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: SourceRows
+
+		column Missing
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Missing
+
+		column InvalidNumeric
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: InvalidNumeric
+
+		partition Missingness = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Missingness")
+				in
+					Source
+
+	/// Descriptive source measures; not certified KPIs; units vary
+	table Distributions
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Min
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Min
+
+		column Max
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Max
+
+		column Mean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Mean
+
+		column Median
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Median
+
+		column Q1
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Q1
+
+		column Q3
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Q3
+
+		column P95
+			dataType: double
+			summarizeBy: none
+			sourceColumn: P95
+
+		column Std_Population
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Std_Population
+
+		column Skewness
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Skewness
+
+		column IQR
+			dataType: double
+			summarizeBy: none
+			sourceColumn: IQR
+
+		column Lower_Fence
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Lower_Fence
+
+		column Upper_Fence
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Upper_Fence
+
+		column IQR_Flags
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: IQR_Flags
+
+		column Zero
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Zero
+
+		column Negative
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Negative
+
+		partition Distributions = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Distributions")
+				in
+					Source
+
+	/// Tukey screening counts only; not defects or fraud
+	table Outlier_profiles
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Lower_Fence
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Lower_Fence
+
+		column Upper_Fence
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Upper_Fence
+
+		column IQR_Flags
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: IQR_Flags
+
+		column Min
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Min
+
+		column Max
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Max
+
+		partition Outlier_profiles = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Outlier_profiles")
+				in
+					Source
+
+	/// Exploratory associations; no as-of or causal claim
+	table Feature_correlations
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Pair
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Pair
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Pearson
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Pearson
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		column Causal
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Causal
+
+		column Feature_AsOf_Verified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Feature_AsOf_Verified
+
+		partition Feature_correlations = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_correlations")
+				in
+					Source
+
+	/// Descriptive interpretations; no certified result
+	table EDA_findings
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Evidence
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Evidence
+
+		column Interpretation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Interpretation
+
+		column Restriction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Restriction
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition EDA_findings = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "EDA_findings")
+				in
+					Source
+
+	/// Completed retrospective target populations; do not generalize to unresolved outcomes
+	table Target_accounting
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Eligible
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Eligible
+
+		column Historical_eligible
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Historical_eligible
+
+		column Historical_outcome_after_cutoff
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Historical_outcome_after_cutoff
+
+		column Missing_completion
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Missing_completion
+
+		column Historical_missing_or_invalid
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Historical_missing_or_invalid
+
+		column Invalid
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Invalid
+
+		partition Target_accounting = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Target_accounting")
+				in
+					Source
+
+	/// Changes available only on eligible comparison periods; percentages already in percentage units
+	table Period_comparisons
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Frequency
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Frequency
+
+		column Period
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Period
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Lag
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Lag
+
+		column Change
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Change
+
+		column PercentChange
+			dataType: double
+			summarizeBy: none
+			sourceColumn: PercentChange
+
+		column PercentagePointChange
+			dataType: double
+			summarizeBy: none
+			sourceColumn: PercentagePointChange
+
+		partition Period_comparisons = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Period_comparisons")
+				in
+					Source
+
+	/// Rolling three eligible monthly observations; no incomplete period extrapolation
+	table Rolling_averages
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Period
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Period
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Rolling3
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Rolling3
+
+		partition Rolling_averages = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Rolling_averages")
+				in
+					Source
+
+	/// Exploratory slope per month; no causal or forecast inference
+	table Trend_estimates
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column SlopePerMonth
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SlopePerMonth
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition Trend_estimates = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Trend_estimates")
+				in
+					Source
+
+	/// Detrended month-of-year pattern; few years, not forecasting
+	table Seasonality
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Month
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Month
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column MeanDetrended
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanDetrended
+
+		partition Seasonality = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Seasonality")
+				in
+					Source
+
+	/// Exploratory deterioration screening; threshold not approved
+	table Deterioration
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Direction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Direction
+
+		column Recent3VsPrior3
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Recent3VsPrior3
+
+		column Flag
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Flag
+
+		column ThresholdApproved
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: ThresholdApproved
+
+		partition Deterioration = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Deterioration")
+				in
+					Source
+
+	/// Historical trend context; no certified performance change
+	table Temporal_findings
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column CompleteMonths
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: CompleteMonths
+
+		column SlopePerMonth
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SlopePerMonth
+
+		column Recent3VsPrior3
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Recent3VsPrior3
+
+		column Interpretation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Interpretation
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition Temporal_findings = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Temporal_findings")
+				in
+					Source
+
+	/// Deduplicated within measure; never sum flags as unique enterprise incidents
+	table Anomaly_risk
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Population
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Population
+
+		column UniqueFlagged
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: UniqueFlagged
+
+		column FlagRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FlagRate
+
+		column MethodCounts
+			dataType: string
+			summarizeBy: none
+			sourceColumn: MethodCounts
+
+		column TemporalFlags
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TemporalFlags
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition Anomaly_risk = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Anomaly_risk")
+				in
+					Source
+
+	/// IQR/MAD and rule-only statuses; no approved anomaly thresholds
+	table Robust_baselines
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column Median
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Median
+
+		column IQR
+			dataType: double
+			summarizeBy: none
+			sourceColumn: IQR
+
+		column MAD
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAD
+
+		column Lower
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Lower
+
+		column Upper
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Upper
+
+		column P99
+			dataType: double
+			summarizeBy: none
+			sourceColumn: P99
+
+		partition Robust_baselines = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Robust_baselines")
+				in
+					Source
+
+	/// Method counts overlap and are not additive as incidents
+	table Anomaly_method_counts
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Method
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Method
+
+		column MethodFlags
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: MethodFlags
+
+		partition Anomaly_method_counts = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Anomaly_method_counts")
+				in
+					Source
+
+	/// Rolling previous-six period screening; not certified
+	table Temporal_anomalies
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Period
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Period
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column Methods
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Methods
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition Temporal_anomalies = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Temporal_anomalies")
+				in
+					Source
+
+	/// Proposed review only; not an operational risk classification
+	table Anomaly_findings
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column Population
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Population
+
+		column UniqueFlagged
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: UniqueFlagged
+
+		column FlagRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FlagRate
+
+		column MethodCounts
+			dataType: string
+			summarizeBy: none
+			sourceColumn: MethodCounts
+
+		column TemporalFlags
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TemporalFlags
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		column Recommendation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Recommendation
+
+		partition Anomaly_findings = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Anomaly_findings")
+				in
+					Source
+
+	/// Only recorded completed eligible outcomes; missing outcomes not assumed zero
+	table Outcome_censoring
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Period
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Period
+
+		column SourceRows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: SourceRows
+
+		column Eligible
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Eligible
+
+		column UnavailableOutcome
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: UnavailableOutcome
+
+		column AvailabilityRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AvailabilityRate
+
+		partition Outcome_censoring = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Outcome_censoring")
+				in
+					Source
+
+	/// Common monthly grain; association only, no causal relationship
+	table Drivers
+
+		column PairID
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PairID
+
+		column FirstDepartment
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FirstDepartment
+
+		column FirstMeasure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FirstMeasure
+
+		column SecondDepartment
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SecondDepartment
+
+		column SecondMeasure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SecondMeasure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Pearson
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Pearson
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		column Causal
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Causal
+
+		partition Drivers = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Drivers")
+				in
+					Source
+
+	/// Lead-lag association not causal evidence; retain lag direction
+	table Driver_lags
+
+		column PairID
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PairID
+
+		column Lag
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Lag
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Pearson
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Pearson
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		partition Driver_lags = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Driver_lags")
+				in
+					Source
+
+	/// Sensitivity to detrending, differencing, latest periods and outcome availability
+	table Driver_sensitivity
+
+		column PairID
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PairID
+
+		column Scenario
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Scenario
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Pearson
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Pearson
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		partition Driver_sensitivity = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Driver_sensitivity")
+				in
+					Source
+
+	/// VIF across complete common-grain activity measures
+	table Multicollinearity
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Measure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Measure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column VIF
+			dataType: double
+			summarizeBy: none
+			sourceColumn: VIF
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		partition Multicollinearity = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Multicollinearity")
+				in
+					Source
+
+	/// Investigative hypotheses only; no operational approval
+	table Driver_recommendations
+
+		column PairID
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PairID
+
+		column FirstDepartment
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FirstDepartment
+
+		column FirstMeasure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FirstMeasure
+
+		column SecondDepartment
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SecondDepartment
+
+		column SecondMeasure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SecondMeasure
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Pearson
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Pearson
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		column Causal
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Causal
+
+		column Recommendation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Recommendation
+
+		column Certified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Certified
+
+		partition Driver_recommendations = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Driver_recommendations")
+				in
+					Source
+
+	/// Chronological completed cohorts with boundary purging; no new training
+	table Dataset_partitions
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Rows
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Rows
+
+		column First
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: First
+			formatString: yyyy-MM-dd
+
+		column Last
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: Last
+			formatString: yyyy-MM-dd
+
+		partition Dataset_partitions = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Dataset_partitions")
+				in
+					Source
+
+	/// Target eligibility and partition-boundary purges
+	table Dataset_censoring
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Eligible
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Eligible
+
+		column AfterCutoff
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: AfterCutoff
+
+		column MissingOrInvalid
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: MissingOrInvalid
+
+		column OutsideScope
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: OutsideScope
+
+		column PurgedTrain
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: PurgedTrain
+
+		column PurgedValidation
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: PurgedValidation
+
+		partition Dataset_censoring = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Dataset_censoring")
+				in
+					Source
+
+	/// Candidate features; historical availability and business eligibility unverified
+	table Feature_dictionary
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column Role
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Role
+
+		column Definition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Definition
+
+		column AsOfVerified
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: AsOfVerified
+
+		column Approved
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Approved
+
+		partition Feature_dictionary = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_dictionary")
+				in
+					Source
+
+	/// Missingness across frozen datasets, including training subset
+	table Feature_missingness
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column Missing
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Missing
+
+		column TrainingMissing
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TrainingMissing
+
+		partition Feature_missingness = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_missingness")
+				in
+					Source
+
+	/// Training-only rank correlations; no feature reselection
+	table Feature_redundancy
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column First
+			dataType: string
+			summarizeBy: none
+			sourceColumn: First
+
+		column Second
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Second
+
+		column Spearman
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Spearman
+
+		partition Feature_redundancy = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_redundancy")
+				in
+					Source
+
+	/// Relative mean shift against training reference; not approved monitoring threshold
+	table Feature_shift
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column TrainN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TrainN
+
+		column ComparisonN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ComparisonN
+
+		column TrainMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainMean
+
+		column ComparisonMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ComparisonMean
+
+		column StandardizedMeanShift
+			dataType: double
+			summarizeBy: none
+			sourceColumn: StandardizedMeanShift
+
+		partition Feature_shift = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_shift")
+				in
+					Source
+
+	/// Frozen model artifact hashes only; no executable artifact loaded
+	table Frozen_models
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Model
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Model
+
+		column Artifact
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Artifact
+
+		column SHA256
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SHA256
+
+		column FeatureOrder
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FeatureOrder
+
+		column SelectionUnchanged
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: SelectionUnchanged
+
+		partition Frozen_models = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Frozen_models")
+				in
+					Source
+
+	/// Historical validation-only model comparison; no reselection
+	table Model_comparison
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Model
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Model
+
+		column FeatureSet
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FeatureSet
+
+		column Accuracy
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Accuracy
+
+		column BalancedAccuracy
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BalancedAccuracy
+
+		column Precision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Precision
+
+		column Recall
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Recall
+
+		column MacroF1
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MacroF1
+
+		column ROC_AUC
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ROC_AUC
+
+		column AveragePrecision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AveragePrecision
+
+		column Brier
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Brier
+
+		column Confusion
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Confusion
+
+		column MAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAE
+
+		column RMSE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: RMSE
+
+		column MedianAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MedianAE
+
+		column R2
+			dataType: double
+			summarizeBy: none
+			sourceColumn: R2
+
+		column Bias
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Bias
+
+		partition Model_comparison = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Model_comparison")
+				in
+					Source
+
+	/// Historical validation-only comparison; no new fits
+	table Feature_ablation
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Model
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Model
+
+		column FeatureSet
+			dataType: string
+			summarizeBy: none
+			sourceColumn: FeatureSet
+
+		column Accuracy
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Accuracy
+
+		column BalancedAccuracy
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BalancedAccuracy
+
+		column Precision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Precision
+
+		column Recall
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Recall
+
+		column MacroF1
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MacroF1
+
+		column ROC_AUC
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ROC_AUC
+
+		column AveragePrecision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AveragePrecision
+
+		column Brier
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Brier
+
+		column Confusion
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Confusion
+
+		column MAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAE
+
+		column RMSE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: RMSE
+
+		column MedianAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MedianAE
+
+		column R2
+			dataType: double
+			summarizeBy: none
+			sourceColumn: R2
+
+		column Bias
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Bias
+
+		partition Feature_ablation = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Feature_ablation")
+				in
+					Source
+
+	/// Nonadditive metrics; filter by department, partition, policy and metric; no new inference
+	table Model_metrics
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column Metric
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Metric
+
+		column Value
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Value
+
+		column Unit
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Unit
+
+		column CohortN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: CohortN
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Model_metrics = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Model_metrics")
+				in
+					Source
+
+	/// Count matrix; do not sum different policies or partitions
+	table Confusion_matrix
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column Cell
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Cell
+
+		column Actual
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Actual
+
+		column Predicted
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Predicted
+
+		column Count
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Count
+
+		column CohortN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: CohortN
+
+		partition Confusion_matrix = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Confusion_matrix")
+				in
+					Source
+
+	/// Validation vs test and baseline; previously explored holdout
+	table Generalization
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Metric
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Metric
+
+		column ValidationSelected
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ValidationSelected
+
+		column ValidationBaseline
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ValidationBaseline
+
+		column TestSelected
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TestSelected
+
+		column TestBaseline
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TestBaseline
+
+		column TestMinusValidation
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TestMinusValidation
+
+		column TestSelectedMinusBaseline
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TestSelectedMinusBaseline
+
+		partition Generalization = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Generalization")
+				in
+					Source
+
+	/// Reliability diagnostics, not approved calibrated probabilities
+	table Calibration_summary
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column ECE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ECE
+
+		column Brier
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Brier
+
+		column MeanProbability
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanProbability
+
+		column ObservedRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ObservedRate
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Calibration_summary = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Calibration_summary")
+				in
+					Source
+
+	/// Probability bins, empty bins retain null values
+	table Calibration_bins
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column Bin
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Bin
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column MeanProbability
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanProbability
+
+		column ObservedRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ObservedRate
+
+		partition Calibration_bins = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Calibration_bins")
+				in
+					Source
+
+	/// Signed errors in days; underprediction and overprediction separately
+	table Manufacturing_errors
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column ActualMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ActualMean
+
+		column PredictedMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: PredictedMean
+
+		column UnderCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: UnderCount
+
+		column OverCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: OverCount
+
+		column ExactCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ExactCount
+
+		column TotalUnderDays
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TotalUnderDays
+
+		column TotalOverDays
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TotalOverDays
+
+		column MeanUnderDaysAll
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanUnderDaysAll
+
+		column MeanOverDaysAll
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanOverDaysAll
+
+		column MeanUnderDaysConditional
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanUnderDaysConditional
+
+		column MeanOverDaysConditional
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanOverDaysConditional
+
+		column MAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAE
+
+		column Bias
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Bias
+
+		partition Manufacturing_errors = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Manufacturing_errors")
+				in
+					Source
+
+	/// Frozen logistic coefficient algebra; not causal effects
+	table Coefficients
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column StandardizedCoefficient
+			dataType: double
+			summarizeBy: none
+			sourceColumn: StandardizedCoefficient
+
+		column OddsRatioPerScalerUnit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: OddsRatioPerScalerUnit
+
+		column RawUnitCoefficient
+			dataType: double
+			summarizeBy: none
+			sourceColumn: RawUnitCoefficient
+
+		column OddsRatioPerRawUnit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: OddsRatioPerRawUnit
+
+		column TrainingImputationMedian
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingImputationMedian
+
+		column TrainingMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingMean
+
+		column TrainingScale
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingScale
+
+		column TrainingVariance
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingVariance
+
+		column Direction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Direction
+
+		column Interpretation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Interpretation
+
+		partition Coefficients = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Coefficients")
+				in
+					Source
+
+	/// Point-reference contributions explaining fitted scores; not causal determinants
+	table Global_attributions
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Reference
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Reference
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column MeanLogit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanLogit
+
+		column MeanAbsLogit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanAbsLogit
+
+		column MeanProbabilityContribution
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanProbabilityContribution
+
+		column MeanAbsProbabilityContribution
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanAbsProbabilityContribution
+
+		column P05ProbabilityContribution
+			dataType: double
+			summarizeBy: none
+			sourceColumn: P05ProbabilityContribution
+
+		column P50ProbabilityContribution
+			dataType: double
+			summarizeBy: none
+			sourceColumn: P50ProbabilityContribution
+
+		column P95ProbabilityContribution
+			dataType: double
+			summarizeBy: none
+			sourceColumn: P95ProbabilityContribution
+
+		column PositiveContributionRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: PositiveContributionRate
+
+		column NegativeContributionRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: NegativeContributionRate
+
+		column DescriptiveRank
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: DescriptiveRank
+
+		partition Global_attributions = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Global_attributions")
+				in
+					Source
+
+	/// Additivity of archived point-reference decompositions
+	table Attribution_reconciliation
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Reference
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Reference
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Coalitions
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Coalitions
+
+		column ReferenceStandardized
+			dataType: string
+			summarizeBy: none
+			sourceColumn: ReferenceStandardized
+
+		column ReferenceLogit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ReferenceLogit
+
+		column ReferenceProbability
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ReferenceProbability
+
+		column MaxProbabilityAdditivityError
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MaxProbabilityAdditivityError
+
+		column MaxLogitAdditivityError
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MaxLogitAdditivityError
+
+		partition Attribution_reconciliation = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Attribution_reconciliation")
+				in
+					Source
+
+	/// Sensitivity to training mean and median references
+	table Reference_sensitivity
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Feature
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Feature
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column MeanReferenceImportance
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanReferenceImportance
+
+		column MedianReferenceImportance
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MedianReferenceImportance
+
+		column MeanAbsoluteAttributionDifference
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanAbsoluteAttributionDifference
+
+		column SignAgreement
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SignAgreement
+
+		column RankMean
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: RankMean
+
+		column RankMedian
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: RankMedian
+
+		partition Reference_sensitivity = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Reference_sensitivity")
+				in
+					Source
+
+	/// Historical validation-set trials; no new perturbation runs
+	table PRC_individual_trials
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Group
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Group
+
+		column Features
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Features
+
+		column Repeat
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Repeat
+
+		column Seed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Seed
+
+		column MaxAbsolutePredictionChange
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MaxAbsolutePredictionChange
+
+		column AUCDecrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AUCDecrease
+
+		column BalancedAccuracyDecrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BalancedAccuracyDecrease
+
+		column BrierIncrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BrierIncrease
+
+		partition PRC_individual_trials = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "PRC_individual_trials")
+				in
+					Source
+
+	/// Historical validation-set trials; no new perturbation runs
+	table PRC_grouped_trials
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Group
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Group
+
+		column Features
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Features
+
+		column Repeat
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Repeat
+
+		column Seed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Seed
+
+		column MaxAbsolutePredictionChange
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MaxAbsolutePredictionChange
+
+		column AUCDecrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AUCDecrease
+
+		column BalancedAccuracyDecrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BalancedAccuracyDecrease
+
+		column BrierIncrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BrierIncrease
+
+		partition PRC_grouped_trials = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "PRC_grouped_trials")
+				in
+					Source
+
+	/// Historical validation-set trials; no new perturbation runs
+	table MFG_permutation_trials
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Group
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Group
+
+		column Features
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Features
+
+		column Repeat
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Repeat
+
+		column Seed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Seed
+
+		column MaxAbsolutePredictionChange
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MaxAbsolutePredictionChange
+
+		column MAEIncrease
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAEIncrease
+
+		partition MFG_permutation_trials = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "MFG_permutation_trials")
+				in
+					Source
+
+	/// Constant training-median explanation; no feature-dependent contribution
+	table MFG_constant_explanation
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column ConstantPrediction
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ConstantPrediction
+
+		column ActualMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ActualMean
+
+		column Metrics
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Metrics
+
+		column FeatureDependent
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: FeatureDependent
+
+		column AllFeatureContributionsDays
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AllFeatureContributionsDays
+
+		column Explanation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Explanation
+
+		partition MFG_constant_explanation = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "MFG_constant_explanation")
+				in
+					Source
+
+	/// Completed-cohort alert decisions; no live review policy or actual interventions
+	table Procurement_decisions
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column TN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TN
+
+		column FP
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: FP
+
+		column FN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: FN
+
+		column TP
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TP
+
+		column Alerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Alerts
+
+		column NoAlerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: NoAlerts
+
+		column ActualLate
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ActualLate
+
+		column ActualOnTime
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ActualOnTime
+
+		column AlertRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AlertRate
+
+		column RetrospectiveLateCapture
+			dataType: double
+			summarizeBy: none
+			sourceColumn: RetrospectiveLateCapture
+
+		column MissRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MissRate
+
+		column FalseAlertShare
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FalseAlertShare
+
+		column AlertPrecision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AlertPrecision
+
+		partition Procurement_decisions = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Procurement_decisions")
+				in
+					Source
+
+	/// Hypothetical dimensionless loss points; not dollars or ROI
+	table Procurement_cost
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column FalseAlertConsequenceUnit
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FalseAlertConsequenceUnit
+
+		column MissedLateErrorWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MissedLateErrorWeight
+
+		column ReviewPerAlertWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ReviewPerAlertWeight
+
+		column FrozenSelectedLoss
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FrozenSelectedLoss
+
+		column TrainingPriorLoss
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingPriorLoss
+
+		column NoAlertReferenceLoss
+			dataType: double
+			summarizeBy: none
+			sourceColumn: NoAlertReferenceLoss
+
+		column FrozenLossPer100
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FrozenLossPer100
+
+		column TrainingPriorLossPer100
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TrainingPriorLossPer100
+
+		column NoAlertLossPer100
+			dataType: double
+			summarizeBy: none
+			sourceColumn: NoAlertLossPer100
+
+		column SelectedMinusTrainingPrior
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SelectedMinusTrainingPrior
+
+		column SelectedMinusNoAlert
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SelectedMinusNoAlert
+
+		column SelectedVersusTrainingPrior
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SelectedVersusTrainingPrior
+
+		column SelectedVersusNoAlert
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SelectedVersusNoAlert
+
+		column Currency
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Currency
+
+		column Hypothetical
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Hypothetical
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Procurement_cost = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Procurement_cost")
+				in
+					Source
+
+	/// Hypothetical crossover ratios; not an approved threshold
+	table Procurement_break_even
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Comparison
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Comparison
+
+		column ReviewPerAlertWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ReviewPerAlertWeight
+
+		column DeltaFP
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: DeltaFP
+
+		column DeltaFN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: DeltaFN
+
+		column DeltaAlerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: DeltaAlerts
+
+		column CrossoverMissWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: CrossoverMissWeight
+
+		column Rule
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Rule
+
+		column NonnegativeDomain
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: NonnegativeDomain
+
+		column Hypothetical
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Hypothetical
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Procurement_break_even = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Procurement_break_even")
+				in
+					Source
+
+	/// Hypothetical review slots; no actual staffing or ranking
+	table Procurement_capacity
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column HypotheticalCapacityShare
+			dataType: double
+			summarizeBy: none
+			sourceColumn: HypotheticalCapacityShare
+
+		column HypotheticalReviewSlots
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: HypotheticalReviewSlots
+
+		column RequiredAlerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: RequiredAlerts
+
+		column ExcessAlerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ExcessAlerts
+
+		column CapacitySufficient
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: CapacitySufficient
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		column Note
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Note
+
+		partition Procurement_capacity = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Procurement_capacity")
+				in
+					Source
+
+	/// Hypothetical weighted day penalties; not monetary costs
+	table Manufacturing_asymmetry
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column UnderpredictionDayWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: UnderpredictionDayWeight
+
+		column OverpredictionDayWeight
+			dataType: double
+			summarizeBy: none
+			sourceColumn: OverpredictionDayWeight
+
+		column SelectedPenalty
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SelectedPenalty
+
+		column BaselinePenalty
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BaselinePenalty
+
+		column SelectedMeanPenalty
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SelectedMeanPenalty
+
+		column BaselineMeanPenalty
+			dataType: double
+			summarizeBy: none
+			sourceColumn: BaselineMeanPenalty
+
+		column SelectedMinusBaseline
+			dataType: double
+			summarizeBy: none
+			sourceColumn: SelectedMinusBaseline
+
+		column Hypothetical
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Hypothetical
+
+		column Currency
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Currency
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Manufacturing_asymmetry = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Manufacturing_asymmetry")
+				in
+					Source
+
+	/// Illustrative tolerance; not SLA certification
+	table Manufacturing_tolerance
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column IllustrativeToleranceDays
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: IllustrativeToleranceDays
+
+		column WithinTolerance
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: WithinTolerance
+
+		column OutsideUnder
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: OutsideUnder
+
+		column OutsideOver
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: OutsideOver
+
+		column WithinRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: WithinRate
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Manufacturing_tolerance = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Manufacturing_tolerance")
+				in
+					Source
+
+	/// Completed outcomes only; sparse and incomplete-period flags retained; no approved decision
+	table Decision_months
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Partition
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Partition
+
+		column PredictionMonth
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PredictionMonth
+
+		column Policy
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Policy
+
+		column N
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: N
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column IncompleteCalendarMonth
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: IncompleteCalendarMonth
+
+		column CompletedOutcomeSelection
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: CompletedOutcomeSelection
+
+		column TN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TN
+
+		column FP
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: FP
+
+		column FN
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: FN
+
+		column TP
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: TP
+
+		column Alerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Alerts
+
+		column NoAlerts
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: NoAlerts
+
+		column ActualLate
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ActualLate
+
+		column ActualOnTime
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ActualOnTime
+
+		column AlertRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AlertRate
+
+		column RetrospectiveLateCapture
+			dataType: double
+			summarizeBy: none
+			sourceColumn: RetrospectiveLateCapture
+
+		column MissRate
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MissRate
+
+		column FalseAlertShare
+			dataType: double
+			summarizeBy: none
+			sourceColumn: FalseAlertShare
+
+		column AlertPrecision
+			dataType: double
+			summarizeBy: none
+			sourceColumn: AlertPrecision
+
+		column ActualMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: ActualMean
+
+		column PredictedMean
+			dataType: double
+			summarizeBy: none
+			sourceColumn: PredictedMean
+
+		column UnderCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: UnderCount
+
+		column OverCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: OverCount
+
+		column ExactCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ExactCount
+
+		column TotalUnderDays
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TotalUnderDays
+
+		column TotalOverDays
+			dataType: double
+			summarizeBy: none
+			sourceColumn: TotalOverDays
+
+		column MeanUnderDaysAll
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanUnderDaysAll
+
+		column MeanOverDaysAll
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanOverDaysAll
+
+		column MeanUnderDaysConditional
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanUnderDaysConditional
+
+		column MeanOverDaysConditional
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MeanOverDaysConditional
+
+		column MAE
+			dataType: double
+			summarizeBy: none
+			sourceColumn: MAE
+
+		column Bias
+			dataType: double
+			summarizeBy: none
+			sourceColumn: Bias
+
+		partition Decision_months = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Decision_months")
+				in
+					Source
+
+	/// Formal technical history only; operational approval withheld
+	table Stage_closure
+
+		column Stage
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Stage
+
+		column Archive
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Archive
+
+		column Folder
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Folder
+
+		column ControlsAssessed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ControlsAssessed
+
+		column ControlsPassed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ControlsPassed
+
+		column ControlsFailed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ControlsFailed
+
+		column ReportCount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ReportCount
+
+		column SummarySHA256
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SummarySHA256
+
+		column TechnicalValidated
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: TechnicalValidated
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		column ValidatedScope
+			dataType: string
+			summarizeBy: none
+			sourceColumn: ValidatedScope
+
+		column ContinuingLimitation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: ContinuingLimitation
+
+		partition Stage_closure = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Stage_closure")
+				in
+					Source
+
+	/// Historical control counts; do not interpret as business performance
+	table Historical_controls
+
+		column Stage
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Stage
+
+		column Folder
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Folder
+
+		column Run
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Run
+
+		column Controls
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Controls
+
+		column Failed
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Failed
+
+		partition Historical_controls = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Historical_controls")
+				in
+					Source
+
+	/// Two documented gates; 20 blocked or unverified; no operational approval
+	table Operational_gates
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Gate
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Gate
+
+		column Established
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Established
+
+		column RequiredForOperationalUse
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: RequiredForOperationalUse
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column Evidence
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Evidence
+
+		column RequiredAction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: RequiredAction
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		partition Operational_gates = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Operational_gates")
+				in
+					Source
+
+	/// Open governance risks; owners proposed, not approved
+	table Adoption_risks
+
+		column Risk
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Risk
+
+		column ProposedResponsibleRole
+			dataType: string
+			summarizeBy: none
+			sourceColumn: ProposedResponsibleRole
+
+		column RequiredEvidence
+			dataType: string
+			summarizeBy: none
+			sourceColumn: RequiredEvidence
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column ActualOwnerApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: ActualOwnerApproval
+
+		partition Adoption_risks = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Adoption_risks")
+				in
+					Source
+
+	/// Proposed department actions only; no certified KPI, financial value or operational deployment
+	table Recommendations
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column DepartmentName
+			dataType: string
+			summarizeBy: none
+			sourceColumn: DepartmentName
+
+		column Recommendation
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Recommendation
+
+		column Restriction
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Restriction
+
+		column EvidenceArchive
+			dataType: string
+			summarizeBy: none
+			sourceColumn: EvidenceArchive
+
+		column EvidenceSummary_SHA256
+			dataType: string
+			summarizeBy: none
+			sourceColumn: EvidenceSummary_SHA256
+
+		column EvidenceReport
+			dataType: string
+			summarizeBy: none
+			sourceColumn: EvidenceReport
+
+		column EvidenceReport_SHA256
+			dataType: string
+			summarizeBy: none
+			sourceColumn: EvidenceReport_SHA256
+
+		column PredictiveModelAssessed
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: PredictiveModelAssessed
+
+		column OperationalApproval
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: OperationalApproval
+
+		column ProposedActionOnly
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: ProposedActionOnly
+
+		partition Recommendations = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Recommendations")
+				in
+					Source
+
+	/// Open analytical limitations; prerequisites to operational use
+	table Analytical_limitations
+
+		column Department
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Department
+
+		column Issue
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Issue
+
+		column Status
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Status
+
+		column RequiredForOperationalUse
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: RequiredForOperationalUse
+
+		partition Analytical_limitations = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Analytical_limitations")
+				in
+					Source
+
+	/// Allowed refers solely to technical handover preparation, not permission for actual disclosure or deployment
+	table Governance
+
+		column Control
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Control
+
+		column Allowed
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Allowed
+
+		column Reason
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Reason
+
+		partition Governance = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Governance")
+				in
+					Source
+
+	/// Existing PNG and SVG visualization pairs; no new figures or copies
+	table Figure_inventory
+
+		column Stage
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Stage
+
+		column Figure
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Figure
+
+		column Width
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Width
+
+		column Height
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Height
+
+		column SHA256_PNG
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SHA256_PNG
+
+		column SHA256_SVG
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SHA256_SVG
+
+		column PNGPath
+			dataType: string
+			summarizeBy: none
+			sourceColumn: PNGPath
+
+		column SVGPath
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SVGPath
+
+		column Usage
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Usage
+
+		partition Figure_inventory = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Figure_inventory")
+				in
+					Source
+
+	/// All evidence references including the accepted 56K files; nonpublic; no raw records exported
+	table Evidence_inventory
+
+		column Stage
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Stage
+
+		column RelativePath
+			dataType: string
+			summarizeBy: none
+			sourceColumn: RelativePath
+
+		column Name
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Name
+
+		column SHA256
+			dataType: string
+			summarizeBy: none
+			sourceColumn: SHA256
+
+		column Bytes
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: Bytes
+
+		column Type
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Type
+
+		column Restricted
+			dataType: boolean
+			summarizeBy: none
+			sourceColumn: Restricted
+
+		partition Evidence_inventory = m
+			mode: import
+			source =
+				let
+					Source = Record.Field(EnterpriseStaging, "Evidence_inventory")
+				in
+					Source
+
