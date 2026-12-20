@@ -42,3 +42,9 @@ The dashboard incorporates retrospective analytical reporting,
 validated KPI definitions, period eligibility controls, and
 operational restrictions. Predictive model deployment and
 automated operational decision-making are not authorized.
+
+## Dashboard Preview
+
+![Executive Overview](../10_Assets/Dashboard_Screenshots/01_Executive_Overview.png)
+
+[View All 12 Dashboard Pages](../10_Assets/Dashboard_Screenshots/)
