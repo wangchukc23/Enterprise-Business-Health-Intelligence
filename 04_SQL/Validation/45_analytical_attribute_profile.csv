@@ -1,0 +1,923 @@
+Table_Name,Business_Process,Column_Name,SQLite_Type,Logical_Type,Primary_Key,Implemented_Foreign_Key,Analytical_Role,Record_Count,Populated_Values,Missing_Values,Missing_Percentage,Distinct_Populated_Values,Entirely_Empty,Analytical_Readiness,Business_Definition_Confirmed
+Account,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,True,False,Primary identifier,104,104,0,0.0,104,False,Identifier - join or grain,False
+Account,"Finance, Accounting & Corporate Assets",AccountNumber,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,104,False,Available - definition review,False
+Account,"Finance, Accounting & Corporate Assets",AccountName,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,104,False,Available - definition review,False
+Account,"Finance, Accounting & Corporate Assets",AccountType,TEXT,TEXT,False,False,Categorical dimension,104,104,0,0.0,5,False,Available - definition review,False
+Account,"Finance, Accounting & Corporate Assets",AccountSubType,TEXT,TEXT,False,False,Categorical dimension,104,104,0,0.0,18,False,Available - definition review,False
+Account,"Finance, Accounting & Corporate Assets",ParentAccountID,TEXT,TEXT,False,False,Other identifier,104,96,8,7.6923,10,False,Available - missing-value review,False
+Account,"Finance, Accounting & Corporate Assets",NormalBalance,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,2,False,Available - definition review,False
+Account,"Finance, Accounting & Corporate Assets",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,104,104,0,0.0,2,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",AttendanceExceptionID,TEXT,TEXT,True,False,Primary identifier,18,18,0,0.0,18,False,Identifier - join or grain,False
+AttendanceException,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,18,18,0,0.0,6,False,Identifier - join or grain,False
+AttendanceException,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,6,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",WorkDate,TEXT,DATE,False,False,Temporal attribute,18,18,0,0.0,11,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",ShiftDefinitionID,TEXT,TEXT,False,False,Other identifier,18,12,6,33.3333,3,False,Available - missing-value review,False
+AttendanceException,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,False,False,Other identifier,18,15,3,16.6667,9,False,Available - missing-value review,False
+AttendanceException,"Human Resources, Time & Payroll",TimeClockEntryID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,11,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",ExceptionType,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,6,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",Severity,TEXT,TEXT,False,False,Descriptive attribute,18,18,0,0.0,2,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",MinutesVariance,TEXT,"DECIMAL(4,1)",False,False,Potential time measure,18,18,0,0.0,2,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",Status,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,1,False,Available - definition review,False
+AttendanceException,"Human Resources, Time & Payroll",ReviewedByEmployeeID,TEXT,TEXT,False,False,Other identifier,18,0,18,100.0,0,True,Unavailable - entirely empty,False
+AttendanceException,"Human Resources, Time & Payroll",ReviewedDate,TEXT,TEXT,False,False,Descriptive attribute,18,0,18,100.0,0,True,Unavailable - entirely empty,False
+BillOfMaterial,Manufacturing & Production,BOMID,TEXT,TEXT,True,False,Primary identifier,83,83,0,0.0,83,False,Identifier - join or grain,False
+BillOfMaterial,Manufacturing & Production,ParentItemID,TEXT,TEXT,False,False,Other identifier,83,83,0,0.0,83,False,Available - definition review,False
+BillOfMaterial,Manufacturing & Production,VersionNumber,TEXT,TEXT,False,False,Descriptive attribute,83,83,0,0.0,1,False,Available - definition review,False
+BillOfMaterial,Manufacturing & Production,EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,83,83,0,0.0,1,False,Available - definition review,False
+BillOfMaterial,Manufacturing & Production,EffectiveEndDate,TEXT,TEXT,False,False,Descriptive attribute,83,0,83,100.0,0,True,Unavailable - entirely empty,False
+BillOfMaterial,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,83,83,0,0.0,1,False,Available - definition review,False
+BillOfMaterial,Manufacturing & Production,StandardBatchQuantity,TEXT,"DECIMAL(2,1)",False,False,Potential quantity measure,83,83,0,0.0,1,False,Available - definition review,False
+BillOfMaterialLine,Manufacturing & Production,BOMLineID,TEXT,TEXT,True,False,Primary identifier,300,300,0,0.0,300,False,Identifier - join or grain,False
+BillOfMaterialLine,Manufacturing & Production,BOMID,TEXT,TEXT,False,True,Foreign identifier,300,300,0,0.0,83,False,Identifier - join or grain,False
+BillOfMaterialLine,Manufacturing & Production,ComponentItemID,TEXT,TEXT,False,False,Other identifier,300,300,0,0.0,21,False,Available - definition review,False
+BillOfMaterialLine,Manufacturing & Production,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,300,300,0,0.0,5,False,Available - definition review,False
+BillOfMaterialLine,Manufacturing & Production,QuantityPerUnit,TEXT,"DECIMAL(3,2)",False,False,Potential quantity measure,300,300,0,0.0,157,False,Available - definition review,False
+BillOfMaterialLine,Manufacturing & Production,ScrapFactorPct,TEXT,"DECIMAL(4,4)",False,False,Other numeric measure,300,300,0,0.0,234,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",BudgetID,TEXT,TEXT,True,False,Primary identifier,1385,1385,0,0.0,1385,False,Identifier - join or grain,False
+Budget,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,1385,1385,0,0.0,4,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,1385,1385,0,0.0,10,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,1385,1385,0,0.0,21,False,Identifier - join or grain,False
+Budget,"Finance, Accounting & Corporate Assets",Month,INTEGER,BIGINT,False,False,Other numeric measure,1385,1385,0,0.0,12,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",BudgetAmount,TEXT,"DECIMAL(9,2)",False,False,Potential monetary measure,1385,1385,0,0.0,586,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,1385,1385,0,0.0,1,False,Available - definition review,False
+Budget,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,1385,1385,0,0.0,4,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetLineID,TEXT,TEXT,True,False,Primary identifier,31426,31426,0,0.0,31426,False,Identifier - join or grain,False
+BudgetLine,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,31426,31426,0,0.0,4,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Month,INTEGER,BIGINT,False,False,Other numeric measure,31426,31426,0,0.0,12,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,31426,31426,0,0.0,55,False,Identifier - join or grain,False
+BudgetLine,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,31426,29801,1625,5.1709,10,False,Available - missing-value review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ItemID,TEXT,TEXT,False,False,Other identifier,31426,28848,2578,8.2034,207,False,Available - missing-value review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",WarehouseID,TEXT,TEXT,False,False,Other identifier,31426,28848,2578,8.2034,1,False,Available - missing-value review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Quantity,TEXT,"DECIMAL(8,2)",False,False,Potential quantity measure,31426,29712,1714,5.4541,16747,False,Available - missing-value review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",UnitAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,31426,29712,1714,5.4541,1284,False,Available - missing-value review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetAmount,TEXT,"DECIMAL(11,2)",False,False,Potential monetary measure,31426,31426,0,0.0,29776,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetCategory,TEXT,TEXT,False,False,Categorical dimension,31426,31426,0,0.0,4,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",DriverType,TEXT,TEXT,False,False,Categorical dimension,31426,31426,0,0.0,22,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,31426,31426,0,0.0,1,False,Available - definition review,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,31426,31426,0,0.0,4,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",CashReceiptID,TEXT,TEXT,True,False,Primary identifier,7409,7409,0,0.0,7409,False,Identifier - join or grain,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReceiptNumber,TEXT,TEXT,False,False,Descriptive attribute,7409,7409,0,0.0,7409,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReceiptDate,TEXT,DATE,False,False,Temporal attribute,7409,7409,0,0.0,751,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",CustomerID,TEXT,TEXT,False,True,Foreign identifier,7409,7409,0,0.0,211,False,Identifier - join or grain,False
+CashReceipt,"Finance, Accounting & Corporate Assets",SalesInvoiceID,TEXT,TEXT,False,False,Other identifier,7409,531,6878,92.833,457,False,Available - missing-value review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",Amount,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,7409,7409,0,0.0,7348,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,7409,7409,0,0.0,4,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,7409,7409,0,0.0,7409,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",DepositDate,TEXT,DATE,False,False,Temporal attribute,7409,7409,0,0.0,802,False,Available - definition review,False
+CashReceipt,"Finance, Accounting & Corporate Assets",RecordedByEmployeeID,TEXT,TEXT,False,False,Other identifier,7409,7409,0,0.0,4,False,Available - definition review,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",CashReceiptApplicationID,TEXT,TEXT,True,False,Primary identifier,27117,27117,0,0.0,27117,False,Identifier - join or grain,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",CashReceiptID,TEXT,TEXT,False,True,Foreign identifier,27117,27117,0,0.0,7409,False,Identifier - join or grain,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",SalesInvoiceID,TEXT,TEXT,False,True,Foreign identifier,27117,27117,0,0.0,20003,False,Identifier - join or grain,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",ApplicationDate,TEXT,DATE,False,False,Temporal attribute,27117,27117,0,0.0,878,False,Available - definition review,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",AppliedAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,27117,27117,0,0.0,26314,False,Available - definition review,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",AppliedByEmployeeID,TEXT,TEXT,False,False,Other identifier,27117,27117,0,0.0,4,False,Available - definition review,False
+CostCenter,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,True,False,Primary identifier,10,10,0,0.0,10,False,Identifier - join or grain,False
+CostCenter,"Finance, Accounting & Corporate Assets",CostCenterName,TEXT,TEXT,False,False,Descriptive attribute,10,10,0,0.0,10,False,Available - definition review,False
+CostCenter,"Finance, Accounting & Corporate Assets",ParentCostCenterID,TEXT,TEXT,False,False,Other identifier,10,0,10,100.0,0,True,Unavailable - entirely empty,False
+CostCenter,"Finance, Accounting & Corporate Assets",ManagerID,TEXT,TEXT,False,False,Other identifier,10,10,0,0.0,10,False,Available - definition review,False
+CostCenter,"Finance, Accounting & Corporate Assets",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,10,10,0,0.0,1,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,True,False,Primary identifier,612,612,0,0.0,612,False,Identifier - join or grain,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoNumber,TEXT,TEXT,False,False,Descriptive attribute,612,612,0,0.0,612,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoDate,TEXT,DATE,False,False,Temporal attribute,612,612,0,0.0,469,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",SalesReturnID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,612,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,583,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,162,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",OriginalSalesInvoiceID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,612,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",SubTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,612,612,0,0.0,604,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",FreightCreditAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,612,612,0,0.0,99,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",TaxAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,612,612,0,0.0,595,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",GrandTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,612,612,0,0.0,607,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,612,612,0,0.0,3,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,4,False,Available - definition review,False
+CreditMemo,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,612,612,0,0.0,469,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",CreditMemoLineID,TEXT,TEXT,True,False,Primary identifier,637,637,0,0.0,637,False,Identifier - join or grain,False
+CreditMemoLine,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,False,True,Foreign identifier,637,637,0,0.0,612,False,Identifier - join or grain,False
+CreditMemoLine,"Sales, Customer & Service Management",SalesReturnLineID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,637,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,637,637,0,0.0,2,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,184,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",Quantity,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,637,637,0,0.0,298,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",BaseListPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,637,637,0,0.0,184,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",UnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,637,637,0,0.0,422,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",Discount,TEXT,"DECIMAL(2,2)",False,False,Potential quantity measure,637,637,0,0.0,4,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",LineTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,637,637,0,0.0,628,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",PriceListLineID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,419,False,Available - definition review,False
+CreditMemoLine,"Sales, Customer & Service Management",PromotionID,TEXT,TEXT,False,False,Other identifier,637,53,584,91.6797,8,False,Available - missing-value review,False
+CreditMemoLine,"Sales, Customer & Service Management",PriceOverrideApprovalID,TEXT,TEXT,False,False,Other identifier,637,16,621,97.4882,15,False,Available - missing-value review,False
+CreditMemoLine,"Sales, Customer & Service Management",PricingMethod,TEXT,TEXT,False,False,Categorical dimension,637,637,0,0.0,3,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,True,False,Primary identifier,220,220,0,0.0,220,False,Identifier - join or grain,False
+Customer,"Sales, Customer & Service Management",CustomerName,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,218,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",ContactName,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Address,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",City,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,219,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",State,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,19,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",PostalCode,TEXT,TEXT,False,False,Other identifier,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Country,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,1,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Phone,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Email,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",CreditLimit,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,220,220,0,0.0,220,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",PaymentTerms,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,4,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",CustomerSince,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,210,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,220,220,0,0.0,6,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",CustomerSegment,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,5,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Industry,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,5,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",Region,TEXT,TEXT,False,False,Descriptive attribute,220,220,0,0.0,4,False,Available - definition review,False
+Customer,"Sales, Customer & Service Management",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,220,220,0,0.0,2,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",CustomerRefundID,TEXT,TEXT,True,False,Primary identifier,222,222,0,0.0,222,False,Identifier - join or grain,False
+CustomerRefund,"Sales, Customer & Service Management",RefundNumber,TEXT,TEXT,False,False,Descriptive attribute,222,222,0,0.0,222,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",RefundDate,TEXT,DATE,False,False,Temporal attribute,222,222,0,0.0,202,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,222,222,0,0.0,103,False,Identifier - join or grain,False
+CustomerRefund,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,False,True,Foreign identifier,222,222,0,0.0,222,False,Identifier - join or grain,False
+CustomerRefund,"Sales, Customer & Service Management",Amount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,222,222,0,0.0,222,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,222,222,0,0.0,4,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,222,222,0,0.0,222,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,222,222,0,0.0,7,False,Available - definition review,False
+CustomerRefund,"Sales, Customer & Service Management",ClearedDate,TEXT,DATE,False,False,Temporal attribute,222,222,0,0.0,196,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,True,False,Primary identifier,2,2,0,0.0,2,False,Identifier - join or grain,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",AgreementNumber,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",OriginationDate,TEXT,DATE,False,False,Temporal attribute,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",PrincipalAmount,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",AnnualInterestRate,TEXT,"DECIMAL(4,4)",False,False,Potential rate measure,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",TermMonths,INTEGER,BIGINT,False,False,Other numeric measure,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",PaymentStartDate,TEXT,DATE,False,False,Temporal attribute,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",ScheduledPaymentAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,2,2,0,0.0,2,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",NotesPayableAccountID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,1,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",InterestExpenseAccountID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,1,False,Available - definition review,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,2,2,0,0.0,1,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",DebtScheduleLineID,TEXT,TEXT,True,False,Primary identifier,108,108,0,0.0,108,False,Identifier - join or grain,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,False,True,Foreign identifier,108,108,0,0.0,2,False,Identifier - join or grain,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentSequence,INTEGER,BIGINT,False,False,Potential monetary measure,108,108,0,0.0,60,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentDate,TEXT,DATE,False,False,Temporal attribute,108,108,0,0.0,99,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",BeginningPrincipal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,108,108,0,0.0,108,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PrincipalAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,108,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",InterestAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,108,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,4,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",EndingPrincipal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,108,108,0,0.0,107,False,Available - definition review,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,False,True,Foreign identifier,108,40,68,62.963,40,False,Identifier - join or grain,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,108,108,0,0.0,2,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",DemandForecastID,TEXT,TEXT,True,False,Primary identifier,66496,66496,0,0.0,66496,False,Identifier - join or grain,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastWeekStartDate,TEXT,DATE,False,False,Temporal attribute,66496,66496,0,0.0,164,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastWeekEndDate,TEXT,DATE,False,False,Temporal attribute,66496,66496,0,0.0,164,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ItemID,TEXT,TEXT,False,True,Foreign identifier,66496,66496,0,0.0,211,False,Identifier - join or grain,False
+DemandForecast,"Inventory, Demand & Supply Planning",WarehouseID,TEXT,TEXT,False,True,Foreign identifier,66496,66496,0,0.0,2,False,Identifier - join or grain,False
+DemandForecast,"Inventory, Demand & Supply Planning",BaselineForecastQuantity,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,66496,66496,0,0.0,2977,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastQuantity,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,66496,66496,0,0.0,3060,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastMethod,TEXT,TEXT,False,False,Categorical dimension,66496,66496,0,0.0,3,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastVersion,TEXT,TEXT,False,False,Descriptive attribute,66496,66496,0,0.0,1,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",PlannerEmployeeID,TEXT,TEXT,False,False,Other identifier,66496,66496,0,0.0,2,False,Available - definition review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,66496,66493,3,0.0045,2,False,Available - missing-value review,False
+DemandForecast,"Inventory, Demand & Supply Planning",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,66496,66493,3,0.0045,158,False,Available - missing-value review,False
+DemandForecast,"Inventory, Demand & Supply Planning",IsCurrent,INTEGER,BIGINT,False,False,Other numeric measure,66496,66496,0,0.0,1,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,DisbursementID,TEXT,TEXT,True,False,Primary identifier,40127,40127,0,0.0,40127,False,Identifier - join or grain,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentNumber,TEXT,TEXT,False,False,Descriptive attribute,40127,40127,0,0.0,40127,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentDate,TEXT,DATE,False,False,Temporal attribute,40127,40127,0,0.0,1080,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,False,True,Foreign identifier,40127,40127,0,0.0,103,False,Identifier - join or grain,False
+DisbursementPayment,Procurement & Accounts Payable,PurchaseInvoiceID,TEXT,TEXT,False,True,Foreign identifier,40127,40127,0,0.0,37163,False,Identifier - join or grain,False
+DisbursementPayment,Procurement & Accounts Payable,Amount,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,40127,40127,0,0.0,35379,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,40127,40127,0,0.0,3,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,CheckNumber,TEXT,TEXT,False,False,Descriptive attribute,40127,12130,27997,69.771,12128,False,Available - missing-value review,False
+DisbursementPayment,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,40127,40127,0,0.0,1,False,Available - definition review,False
+DisbursementPayment,Procurement & Accounts Payable,ClearedDate,TEXT,DATE,False,False,Temporal attribute,40127,40127,0,0.0,1083,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,True,False,Primary identifier,120,120,0,0.0,120,False,Identifier - join or grain,False
+Employee,"Human Resources, Time & Payroll",EmployeeName,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,120,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",CostCenterID,TEXT,TEXT,False,True,Foreign identifier,120,120,0,0.0,10,False,Identifier - join or grain,False
+Employee,"Human Resources, Time & Payroll",JobTitle,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,30,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",Email,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,120,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",Address,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,120,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",City,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,120,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",State,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,51,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",HireDate,TEXT,DATE,False,False,Temporal attribute,120,120,0,0.0,57,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",ManagerID,TEXT,TEXT,False,False,Other identifier,120,119,1,0.8333,9,False,Available - missing-value review,False
+Employee,"Human Resources, Time & Payroll",EmployeeNumber,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,120,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",EmploymentStatus,TEXT,TEXT,False,False,Categorical dimension,120,120,0,0.0,2,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",TerminationDate,TEXT,DATE,False,False,Temporal attribute,120,13,107,89.1667,13,False,Available - missing-value review,False
+Employee,"Human Resources, Time & Payroll",TerminationReason,TEXT,TEXT,False,False,Categorical dimension,120,13,107,89.1667,5,False,Available - missing-value review,False
+Employee,"Human Resources, Time & Payroll",JobFamily,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,10,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",JobLevel,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,7,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",WorkLocation,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,4,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,120,120,0,0.0,2,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",AuthorizationLevel,TEXT,TEXT,False,False,Descriptive attribute,120,120,0,0.0,4,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",PayClass,TEXT,TEXT,False,False,Categorical dimension,120,120,0,0.0,2,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",BaseHourlyRate,TEXT,"DECIMAL(4,2)",False,False,Potential time measure,120,120,0,0.0,72,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",BaseAnnualSalary,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,120,120,0,0.0,45,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",StandardHoursPerWeek,TEXT,"DECIMAL(3,1)",False,False,Potential time measure,120,120,0,0.0,1,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",OvertimeEligible,INTEGER,BIGINT,False,False,Other numeric measure,120,120,0,0.0,2,False,Available - definition review,False
+Employee,"Human Resources, Time & Payroll",MaxApprovalAmount,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,120,120,0,0.0,4,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",EmployeeAbsenceID,TEXT,TEXT,True,False,Primary identifier,38,38,0,0.0,38,False,Identifier - join or grain,False
+EmployeeAbsence,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,38,38,0,0.0,12,False,Identifier - join or grain,False
+EmployeeAbsence,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,38,38,0,0.0,31,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",AbsenceDate,TEXT,DATE,False,False,Temporal attribute,38,38,0,0.0,33,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,False,False,Other identifier,38,38,0,0.0,38,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",AbsenceType,TEXT,TEXT,False,False,Categorical dimension,38,38,0,0.0,3,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",HoursAbsent,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,38,38,0,0.0,4,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",IsPaid,TEXT,TEXT,False,False,Other identifier,38,38,0,0.0,2,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,38,38,0,0.0,3,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,38,38,0,0.0,33,False,Available - definition review,False
+EmployeeAbsence,"Human Resources, Time & Payroll",Status,TEXT,TEXT,False,False,Categorical dimension,38,38,0,0.0,1,False,Available - definition review,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",EmployeeShiftAssignmentID,TEXT,TEXT,True,False,Primary identifier,76,76,0,0.0,76,False,Identifier - join or grain,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,76,76,0,0.0,76,False,Identifier - join or grain,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",ShiftDefinitionID,TEXT,TEXT,False,False,Other identifier,76,76,0,0.0,4,False,Available - definition review,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,76,76,0,0.0,6,False,Available - definition review,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",EffectiveEndDate,TEXT,DATE,False,False,Temporal attribute,76,76,0,0.0,5,False,Available - definition review,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,76,64,12,15.7895,5,False,Available - missing-value review,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",IsPrimary,INTEGER,BIGINT,False,False,Other numeric measure,76,76,0,0.0,1,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,True,False,Primary identifier,53002,53002,0,0.0,53002,False,Identifier - join or grain,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,53002,53002,0,0.0,76,False,Identifier - join or grain,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",RosterDate,TEXT,DATE,False,False,Temporal attribute,53002,53002,0,0.0,770,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",ShiftDefinitionID,TEXT,TEXT,False,True,Foreign identifier,53002,53002,0,0.0,4,False,Identifier - join or grain,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,53002,46927,6075,11.4618,5,False,Available - missing-value review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",ScheduledStartTime,TEXT,TEXT,False,False,Descriptive attribute,53002,53002,0,0.0,5,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",ScheduledEndTime,TEXT,TEXT,False,False,Descriptive attribute,53002,53002,0,0.0,5,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",ScheduledHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,53002,53002,0,0.0,868,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",RosterStatus,TEXT,TEXT,False,False,Categorical dimension,53002,53002,0,0.0,3,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,53002,53002,0,0.0,4,False,Available - definition review,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",CreatedDate,TEXT,DATE,False,False,Temporal attribute,53002,53002,0,0.0,385,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,True,False,Primary identifier,18,18,0,0.0,18,False,Identifier - join or grain,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetCode,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,18,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetDescription,TEXT,TEXT,False,False,Descriptive attribute,18,18,0,0.0,18,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetCategory,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,4,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",BehaviorGroup,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,3,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",ItemID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,11,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,4,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AccumulatedDepreciationAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,4,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",DepreciationDebitAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,2,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,3,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",WarehouseID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,1,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",WorkCenterID,TEXT,TEXT,False,False,Other identifier,18,7,11,61.1111,7,False,Available - missing-value review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",InServiceDate,TEXT,DATE,False,False,Temporal attribute,18,18,0,0.0,16,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",UsefulLifeMonths,INTEGER,BIGINT,False,False,Other numeric measure,18,18,0,0.0,5,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OriginalCost,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,18,18,0,0.0,16,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OpeningAccumulatedDepreciation,TEXT,"DECIMAL(7,1)",False,False,Other numeric measure,18,18,0,0.0,12,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",ResidualValue,TEXT,"DECIMAL(1,1)",False,False,Potential monetary measure,18,18,0,0.0,1,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,2,False,Available - definition review,False
+FixedAsset,"Finance, Accounting & Corporate Assets",DisposalDate,TEXT,DATE,False,False,Temporal attribute,18,2,16,88.8889,2,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FixedAssetEventID,TEXT,TEXT,True,False,Primary identifier,20,20,0,0.0,20,False,Identifier - join or grain,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,False,True,Foreign identifier,20,20,0,0.0,18,False,Identifier - join or grain,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",EventType,TEXT,TEXT,False,False,Categorical dimension,20,20,0,0.0,4,False,Available - definition review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",EventDate,TEXT,DATE,False,False,Temporal attribute,20,20,0,0.0,8,False,Available - definition review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",Amount,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,20,20,0,0.0,17,False,Available - definition review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseRequisitionID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseOrderID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",GoodsReceiptID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseInvoiceID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseInvoiceLineID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",DisbursementID,TEXT,TEXT,False,False,Other identifier,20,4,16,80.0,4,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,False,False,Other identifier,20,2,18,90.0,2,False,Available - missing-value review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,False,True,Foreign identifier,20,4,16,80.0,4,False,Identifier - join or grain,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FinancingType,TEXT,TEXT,False,False,Categorical dimension,20,20,0,0.0,4,False,Available - definition review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",ProceedsAmount,TEXT,"DECIMAL(6,1)",False,False,Potential monetary measure,20,20,0,0.0,2,False,Available - definition review,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,20,20,0,0.0,20,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",GLEntryID,TEXT,TEXT,True,False,Primary identifier,815921,815921,0,0.0,815921,False,Identifier - join or grain,False
+GLEntry,"Finance, Accounting & Corporate Assets",PostingDate,TEXT,DATE,False,False,Temporal attribute,815921,815921,0,0.0,1144,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,815921,815921,0,0.0,71,False,Identifier - join or grain,False
+GLEntry,"Finance, Accounting & Corporate Assets",Debit,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,815921,815921,0,0.0,157959,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",Credit,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,815921,815921,0,0.0,174496,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",VoucherType,TEXT,TEXT,False,False,Categorical dimension,815921,815921,0,0.0,20,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",VoucherNumber,TEXT,TEXT,False,False,Descriptive attribute,815921,815921,0,0.0,262857,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceDocumentType,TEXT,TEXT,False,False,Categorical dimension,815921,815921,0,0.0,20,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceDocumentID,TEXT,TEXT,False,False,Other identifier,815921,815921,0,0.0,40974,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceLineID,TEXT,TEXT,False,False,Other identifier,815921,474195,341726,41.8822,70126,False,Available - missing-value review,False
+GLEntry,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,815921,700298,115623,14.1709,10,False,Available - missing-value review,False
+GLEntry,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,815921,815921,0,0.0,224,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,815921,815921,0,0.0,89,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",CreatedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,815921,815921,0,0.0,1351,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,815921,815921,0,0.0,4,False,Available - definition review,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalPeriod,INTEGER,BIGINT,False,False,Other numeric measure,815921,815921,0,0.0,12,False,Available - definition review,False
+GoodsReceipt,Procurement & Accounts Payable,GoodsReceiptID,TEXT,TEXT,True,False,Primary identifier,27683,27683,0,0.0,27683,False,Identifier - join or grain,False
+GoodsReceipt,Procurement & Accounts Payable,ReceiptNumber,TEXT,TEXT,False,False,Descriptive attribute,27683,27683,0,0.0,27683,False,Available - definition review,False
+GoodsReceipt,Procurement & Accounts Payable,ReceiptDate,TEXT,DATE,False,False,Temporal attribute,27683,27683,0,0.0,1079,False,Available - definition review,False
+GoodsReceipt,Procurement & Accounts Payable,PurchaseOrderID,TEXT,TEXT,False,True,Foreign identifier,27683,27683,0,0.0,18670,False,Identifier - join or grain,False
+GoodsReceipt,Procurement & Accounts Payable,WarehouseID,TEXT,TEXT,False,False,Other identifier,27683,27683,0,0.0,2,False,Available - definition review,False
+GoodsReceipt,Procurement & Accounts Payable,ReceivedByEmployeeID,TEXT,TEXT,False,False,Other identifier,27683,27683,0,0.0,7,False,Available - definition review,False
+GoodsReceipt,Procurement & Accounts Payable,Status,TEXT,TEXT,False,False,Categorical dimension,27683,27683,0,0.0,2,False,Available - definition review,False
+GoodsReceiptLine,Procurement & Accounts Payable,GoodsReceiptLineID,TEXT,TEXT,True,False,Primary identifier,29597,29597,0,0.0,29597,False,Identifier - join or grain,False
+GoodsReceiptLine,Procurement & Accounts Payable,GoodsReceiptID,TEXT,TEXT,False,True,Foreign identifier,29597,29597,0,0.0,27683,False,Identifier - join or grain,False
+GoodsReceiptLine,Procurement & Accounts Payable,POLineID,TEXT,TEXT,False,True,Foreign identifier,29597,29597,0,0.0,24565,False,Identifier - join or grain,False
+GoodsReceiptLine,Procurement & Accounts Payable,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,29597,29597,0,0.0,4,False,Available - definition review,False
+GoodsReceiptLine,Procurement & Accounts Payable,ItemID,TEXT,TEXT,False,True,Foreign identifier,29597,29597,0,0.0,151,False,Identifier - join or grain,False
+GoodsReceiptLine,Procurement & Accounts Payable,QuantityReceived,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,29597,29597,0,0.0,5976,False,Available - definition review,False
+GoodsReceiptLine,Procurement & Accounts Payable,ExtendedStandardCost,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,29597,29597,0,0.0,27317,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",InventoryPolicyID,TEXT,TEXT,True,False,Primary identifier,478,478,0,0.0,478,False,Identifier - join or grain,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",ItemID,TEXT,TEXT,False,True,Foreign identifier,478,478,0,0.0,239,False,Identifier - join or grain,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",WarehouseID,TEXT,TEXT,False,True,Foreign identifier,478,478,0,0.0,2,False,Identifier - join or grain,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",PlanningGroup,TEXT,TEXT,False,False,Categorical dimension,478,478,0,0.0,10,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",PolicyType,TEXT,TEXT,False,False,Categorical dimension,478,478,0,0.0,2,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",SafetyStockQuantity,TEXT,"DECIMAL(4,1)",False,False,Potential quantity measure,478,478,0,0.0,9,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",ReorderPointQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,478,478,0,0.0,9,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",ReorderQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,478,478,0,0.0,9,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",TargetDaysSupply,INTEGER,BIGINT,False,False,Potential time measure,478,478,0,0.0,4,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",PlanningLeadTimeDays,INTEGER,BIGINT,False,False,Potential time measure,478,478,0,0.0,9,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",PlannerEmployeeID,TEXT,TEXT,False,False,Other identifier,478,478,0,0.0,2,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",BuyerEmployeeID,TEXT,TEXT,False,False,Other identifier,478,478,0,0.0,1,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,478,478,0,0.0,1,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",EffectiveEndDate,TEXT,DATE,False,False,Temporal attribute,478,478,0,0.0,1,False,Available - definition review,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,478,478,0,0.0,2,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ItemID,TEXT,TEXT,True,False,Primary identifier,266,266,0,0.0,266,False,Identifier - join or grain,False
+Item,"Inventory, Demand & Supply Planning",ItemCode,TEXT,TEXT,False,False,Other identifier,266,266,0,0.0,266,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ItemName,TEXT,TEXT,False,False,Descriptive attribute,266,266,0,0.0,246,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ItemGroup,TEXT,TEXT,False,False,Categorical dimension,266,266,0,0.0,8,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ItemType,TEXT,TEXT,False,False,Categorical dimension,266,266,0,0.0,4,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardCost,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,266,266,0,0.0,253,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ListPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,266,223,43,16.1654,223,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",UnitOfMeasure,TEXT,TEXT,False,False,Descriptive attribute,266,266,0,0.0,6,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",SupplyMode,TEXT,TEXT,False,False,Descriptive attribute,266,266,0,0.0,2,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",ProductionLeadTimeDays,INTEGER,BIGINT,False,False,Potential time measure,266,266,0,0.0,9,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardLaborHoursPerUnit,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,266,266,0,0.0,70,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardDirectLaborCost,TEXT,"DECIMAL(4,2)",False,False,Potential monetary measure,266,266,0,0.0,89,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardVariableOverheadCost,TEXT,"DECIMAL(4,2)",False,False,Potential monetary measure,266,266,0,0.0,87,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardFixedOverheadCost,TEXT,"DECIMAL(4,2)",False,False,Potential monetary measure,266,266,0,0.0,88,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",StandardConversionCost,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,266,266,0,0.0,89,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",RoutingID,TEXT,TEXT,False,False,Other identifier,266,83,183,68.797,83,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",InventoryAccountID,TEXT,TEXT,False,False,Other identifier,266,251,15,5.6391,6,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",RevenueAccountID,TEXT,TEXT,False,False,Other identifier,266,223,43,16.1654,5,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",COGSAccountID,TEXT,TEXT,False,False,Other identifier,266,219,47,17.6692,4,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",PurchaseVarianceAccountID,TEXT,TEXT,False,False,Other identifier,266,266,0,0.0,1,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",TaxCategory,TEXT,TEXT,False,False,Categorical dimension,266,266,0,0.0,2,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",CollectionName,TEXT,TEXT,False,False,Descriptive attribute,266,160,106,39.8496,18,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",StyleFamily,TEXT,TEXT,False,False,Descriptive attribute,266,219,47,17.6692,17,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",PrimaryMaterial,TEXT,TEXT,False,False,Descriptive attribute,266,240,26,9.7744,27,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",Finish,TEXT,TEXT,False,False,Descriptive attribute,266,185,81,30.4511,13,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",Color,TEXT,TEXT,False,False,Descriptive attribute,266,34,232,87.218,6,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",SizeDescriptor,TEXT,TEXT,False,False,Descriptive attribute,266,140,126,47.3684,12,False,Available - missing-value review,False
+Item,"Inventory, Demand & Supply Planning",LifecycleStatus,TEXT,TEXT,False,False,Categorical dimension,266,266,0,0.0,3,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",LaunchDate,TEXT,DATE,False,False,Temporal attribute,266,266,0,0.0,252,False,Available - definition review,False
+Item,"Inventory, Demand & Supply Planning",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,266,266,0,0.0,2,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,True,False,Primary identifier,851,851,0,0.0,851,False,Identifier - join or grain,False
+JournalEntry,"Finance, Accounting & Corporate Assets",EntryNumber,TEXT,TEXT,False,False,Descriptive attribute,851,851,0,0.0,851,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",PostingDate,TEXT,DATE,False,False,Temporal attribute,851,851,0,0.0,208,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",EntryType,TEXT,TEXT,False,False,Categorical dimension,851,851,0,0.0,14,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,851,851,0,0.0,640,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",TotalAmount,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,851,851,0,0.0,823,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,851,851,0,0.0,4,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",CreatedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,851,851,0,0.0,211,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,851,851,0,0.0,3,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,851,851,0,0.0,211,False,Available - definition review,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ReversesJournalEntryID,TEXT,TEXT,False,False,Other identifier,851,149,702,82.4912,149,False,Available - missing-value review,False
+LaborTimeEntry,Manufacturing & Production,LaborTimeEntryID,TEXT,TEXT,True,False,Primary identifier,68859,68859,0,0.0,68859,False,Identifier - join or grain,False
+LaborTimeEntry,Manufacturing & Production,PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,68859,68859,0,0.0,77,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,EmployeeID,TEXT,TEXT,False,True,Foreign identifier,68859,68859,0,0.0,76,False,Identifier - join or grain,False
+LaborTimeEntry,Manufacturing & Production,WorkOrderID,TEXT,TEXT,False,False,Other identifier,68859,51117,17742,25.7657,13023,False,Available - missing-value review,False
+LaborTimeEntry,Manufacturing & Production,WorkOrderOperationID,TEXT,TEXT,False,False,Other identifier,68859,51114,17745,25.7701,30774,False,Available - missing-value review,False
+LaborTimeEntry,Manufacturing & Production,TimeClockEntryID,TEXT,TEXT,False,False,Other identifier,68859,68859,0,0.0,52967,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,WorkDate,TEXT,DATE,False,False,Temporal attribute,68859,68859,0,0.0,770,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,LaborType,TEXT,TEXT,False,False,Categorical dimension,68859,68859,0,0.0,3,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,RegularHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,68859,68859,0,0.0,826,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,OvertimeHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,68859,68859,0,0.0,451,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,HourlyRateUsed,TEXT,"DECIMAL(4,2)",False,False,Potential time measure,68859,68859,0,0.0,71,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,ExtendedLaborCost,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,68859,68859,0,0.0,21545,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,68859,68859,0,0.0,4,False,Available - definition review,False
+LaborTimeEntry,Manufacturing & Production,ApprovedDate,TEXT,DATE,False,False,Temporal attribute,68859,68859,0,0.0,770,False,Available - definition review,False
+MaterialIssue,Manufacturing & Production,MaterialIssueID,TEXT,TEXT,True,False,Primary identifier,19240,19240,0,0.0,19240,False,Identifier - join or grain,False
+MaterialIssue,Manufacturing & Production,IssueNumber,TEXT,TEXT,False,False,Descriptive attribute,19240,19240,0,0.0,19240,False,Available - definition review,False
+MaterialIssue,Manufacturing & Production,WorkOrderID,TEXT,TEXT,False,True,Foreign identifier,19240,19240,0,0.0,13140,False,Identifier - join or grain,False
+MaterialIssue,Manufacturing & Production,IssueDate,TEXT,DATE,False,False,Temporal attribute,19240,19240,0,0.0,986,False,Available - definition review,False
+MaterialIssue,Manufacturing & Production,WarehouseID,TEXT,TEXT,False,False,Other identifier,19240,19240,0,0.0,2,False,Available - definition review,False
+MaterialIssue,Manufacturing & Production,IssuedByEmployeeID,TEXT,TEXT,False,False,Other identifier,19240,19240,0,0.0,67,False,Available - definition review,False
+MaterialIssue,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,19240,19240,0,0.0,1,False,Available - definition review,False
+MaterialIssueLine,Manufacturing & Production,MaterialIssueLineID,TEXT,TEXT,True,False,Primary identifier,70126,70126,0,0.0,70126,False,Identifier - join or grain,False
+MaterialIssueLine,Manufacturing & Production,MaterialIssueID,TEXT,TEXT,False,True,Foreign identifier,70126,70126,0,0.0,19234,False,Identifier - join or grain,False
+MaterialIssueLine,Manufacturing & Production,BOMLineID,TEXT,TEXT,False,False,Other identifier,70126,70126,0,0.0,300,False,Available - definition review,False
+MaterialIssueLine,Manufacturing & Production,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,70126,70126,0,0.0,5,False,Available - definition review,False
+MaterialIssueLine,Manufacturing & Production,ItemID,TEXT,TEXT,False,True,Foreign identifier,70126,70126,0,0.0,21,False,Identifier - join or grain,False
+MaterialIssueLine,Manufacturing & Production,QuantityIssued,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,70126,70126,0,0.0,6098,False,Available - definition review,False
+MaterialIssueLine,Manufacturing & Production,ExtendedStandardCost,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,70126,70126,0,0.0,32779,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",MaterialRequirementPlanID,TEXT,TEXT,True,False,Primary identifier,53852,53852,0,0.0,53852,False,Identifier - join or grain,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",BucketWeekStartDate,TEXT,DATE,False,False,Temporal attribute,53852,53852,0,0.0,162,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",BucketWeekEndDate,TEXT,DATE,False,False,Temporal attribute,53852,53852,0,0.0,162,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ParentItemID,TEXT,TEXT,False,False,Other identifier,53852,53852,0,0.0,83,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ComponentItemID,TEXT,TEXT,False,False,Other identifier,53852,53852,0,0.0,21,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",WarehouseID,TEXT,TEXT,False,True,Foreign identifier,53852,53852,0,0.0,2,False,Identifier - join or grain,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",SupplyPlanRecommendationID,TEXT,TEXT,False,False,Other identifier,53852,53852,0,0.0,14736,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",GrossRequirementQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,53852,53852,0,0.0,6684,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ScheduledSupplyQuantity,TEXT,"DECIMAL(6,2)",False,False,Potential quantity measure,53852,53852,0,0.0,36,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ProjectedAvailableQuantity,TEXT,"DECIMAL(8,2)",False,False,Potential quantity measure,53852,53852,0,0.0,49150,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",NetRequirementQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,53852,53852,0,0.0,898,False,Available - definition review,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",RecommendedOrderQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,53852,53852,0,0.0,6,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",OvertimeApprovalID,TEXT,TEXT,True,False,Primary identifier,18145,18145,0,0.0,18145,False,Identifier - join or grain,False
+OvertimeApproval,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,18145,18145,0,0.0,76,False,Identifier - join or grain,False
+OvertimeApproval,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,18145,18145,0,0.0,77,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",WorkDate,TEXT,DATE,False,False,Temporal attribute,18145,18145,0,0.0,759,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,False,False,Other identifier,18145,18145,0,0.0,18145,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,18145,16676,1469,8.0959,5,False,Available - missing-value review,False
+OvertimeApproval,"Human Resources, Time & Payroll",WorkOrderID,TEXT,TEXT,False,False,Other identifier,18145,3872,14273,78.6608,2906,False,Available - missing-value review,False
+OvertimeApproval,"Human Resources, Time & Payroll",WorkOrderOperationID,TEXT,TEXT,False,False,Other identifier,18145,3872,14273,78.6608,3253,False,Available - missing-value review,False
+OvertimeApproval,"Human Resources, Time & Payroll",RequestedHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,18145,18145,0,0.0,355,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",ApprovedHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,18145,18145,0,0.0,355,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",ReasonCode,TEXT,TEXT,False,False,Other identifier,18145,18145,0,0.0,4,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,18145,18145,0,0.0,4,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,18145,18145,0,0.0,759,False,Available - definition review,False
+OvertimeApproval,"Human Resources, Time & Payroll",Status,TEXT,TEXT,False,False,Categorical dimension,18145,18145,0,0.0,1,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",PayrollLiabilityRemittanceID,TEXT,TEXT,True,False,Primary identifier,231,231,0,0.0,231,False,Identifier - join or grain,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,True,Foreign identifier,231,231,0,0.0,77,False,Identifier - join or grain,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",LiabilityType,TEXT,TEXT,False,False,Categorical dimension,231,231,0,0.0,3,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",RemittanceDate,TEXT,DATE,False,False,Temporal attribute,231,231,0,0.0,231,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",Amount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,231,231,0,0.0,231,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",AgencyOrVendor,TEXT,TEXT,False,False,Descriptive attribute,231,231,0,0.0,3,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,231,231,0,0.0,82,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",ClearedDate,TEXT,DATE,False,False,Temporal attribute,231,231,0,0.0,231,False,Available - definition review,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,231,231,0,0.0,1,False,Available - definition review,False
+PayrollPayment,"Human Resources, Time & Payroll",PayrollPaymentID,TEXT,TEXT,True,False,Primary identifier,8194,8194,0,0.0,8194,False,Identifier - join or grain,False
+PayrollPayment,"Human Resources, Time & Payroll",PayrollRegisterID,TEXT,TEXT,False,True,Foreign identifier,8194,8194,0,0.0,8194,False,Identifier - join or grain,False
+PayrollPayment,"Human Resources, Time & Payroll",PaymentDate,TEXT,DATE,False,False,Temporal attribute,8194,8194,0,0.0,80,False,Available - definition review,False
+PayrollPayment,"Human Resources, Time & Payroll",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,8194,8194,0,0.0,2,False,Available - definition review,False
+PayrollPayment,"Human Resources, Time & Payroll",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,8194,8194,0,0.0,8194,False,Available - definition review,False
+PayrollPayment,"Human Resources, Time & Payroll",ClearedDate,TEXT,DATE,False,False,Temporal attribute,8194,8194,0,0.0,77,False,Available - definition review,False
+PayrollPayment,"Human Resources, Time & Payroll",RecordedByEmployeeID,TEXT,TEXT,False,False,Other identifier,8194,8194,0,0.0,1,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,True,False,Primary identifier,79,79,0,0.0,79,False,Identifier - join or grain,False
+PayrollPeriod,"Human Resources, Time & Payroll",PeriodNumber,TEXT,TEXT,False,False,Descriptive attribute,79,79,0,0.0,79,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",PeriodStartDate,TEXT,DATE,False,False,Temporal attribute,79,79,0,0.0,79,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",PeriodEndDate,TEXT,DATE,False,False,Temporal attribute,79,79,0,0.0,79,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",PayDate,TEXT,DATE,False,False,Temporal attribute,79,79,0,0.0,79,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,79,79,0,0.0,4,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",FiscalPeriod,INTEGER,BIGINT,False,False,Other numeric measure,79,79,0,0.0,12,False,Available - definition review,False
+PayrollPeriod,"Human Resources, Time & Payroll",Status,TEXT,TEXT,False,False,Categorical dimension,79,79,0,0.0,2,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",PayrollRegisterID,TEXT,TEXT,True,False,Primary identifier,8197,8197,0,0.0,8197,False,Identifier - join or grain,False
+PayrollRegister,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,True,Foreign identifier,8197,8197,0,0.0,77,False,Identifier - join or grain,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,8197,8197,0,0.0,120,False,Identifier - join or grain,False
+PayrollRegister,"Human Resources, Time & Payroll",CostCenterID,TEXT,TEXT,False,True,Foreign identifier,8197,8197,0,0.0,10,False,Identifier - join or grain,False
+PayrollRegister,"Human Resources, Time & Payroll",GrossPay,TEXT,"DECIMAL(6,2)",False,False,Other numeric measure,8197,8197,0,0.0,5094,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployeeWithholdings,TEXT,"DECIMAL(6,2)",False,False,Other numeric measure,8197,8197,0,0.0,4819,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployerPayrollTax,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,8197,8197,0,0.0,4368,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployerBenefits,TEXT,"DECIMAL(5,2)",False,False,Other numeric measure,8197,8197,0,0.0,4330,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",NetPay,TEXT,"DECIMAL(6,2)",False,False,Other numeric measure,8197,8197,0,0.0,5097,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",Status,TEXT,TEXT,False,False,Categorical dimension,8197,8197,0,0.0,1,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,8197,8197,0,0.0,1,False,Available - definition review,False
+PayrollRegister,"Human Resources, Time & Payroll",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,8197,8197,0,0.0,77,False,Available - definition review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",PayrollRegisterLineID,TEXT,TEXT,True,False,Primary identifier,127572,127572,0,0.0,127572,False,Identifier - join or grain,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",PayrollRegisterID,TEXT,TEXT,False,True,Foreign identifier,127572,127572,0,0.0,8197,False,Identifier - join or grain,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,127572,127572,0,0.0,40,False,Available - definition review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",LineType,TEXT,TEXT,False,False,Categorical dimension,127572,127572,0,0.0,7,False,Available - definition review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Hours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,127572,92124,35448,27.7867,825,False,Available - missing-value review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Rate,TEXT,"DECIMAL(4,2)",False,False,Potential rate measure,127572,92124,35448,27.7867,142,False,Available - missing-value review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Amount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,127572,127572,0,0.0,22676,False,Available - definition review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",WorkOrderID,TEXT,TEXT,False,False,Other identifier,127572,61063,66509,52.1345,13023,False,Available - missing-value review,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",LaborTimeEntryID,TEXT,TEXT,False,False,Other identifier,127572,92124,35448,27.7867,68859,False,Available - missing-value review,False
+PriceList,"Sales, Customer & Service Management",PriceListID,TEXT,TEXT,True,False,Primary identifier,14,14,0,0.0,14,False,Identifier - join or grain,False
+PriceList,"Sales, Customer & Service Management",PriceListName,TEXT,TEXT,False,False,Descriptive attribute,14,14,0,0.0,12,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",ScopeType,TEXT,TEXT,False,False,Categorical dimension,14,14,0,0.0,2,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,14,7,7,50.0,7,False,Available - missing-value review,False
+PriceList,"Sales, Customer & Service Management",CustomerSegment,TEXT,TEXT,False,False,Descriptive attribute,14,14,0,0.0,4,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,14,14,0,0.0,1,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",EffectiveEndDate,TEXT,DATE,False,False,Temporal attribute,14,14,0,0.0,4,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",CurrencyCode,TEXT,TEXT,False,False,Other identifier,14,14,0,0.0,1,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,14,14,0,0.0,2,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,14,14,0,0.0,1,False,Available - definition review,False
+PriceList,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,14,14,0,0.0,1,False,Available - definition review,False
+PriceListLine,"Sales, Customer & Service Management",PriceListLineID,TEXT,TEXT,True,False,Primary identifier,2346,2346,0,0.0,2346,False,Identifier - join or grain,False
+PriceListLine,"Sales, Customer & Service Management",PriceListID,TEXT,TEXT,False,True,Foreign identifier,2346,2346,0,0.0,11,False,Identifier - join or grain,False
+PriceListLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,True,Foreign identifier,2346,2346,0,0.0,207,False,Identifier - join or grain,False
+PriceListLine,"Sales, Customer & Service Management",MinimumQuantity,INTEGER,BIGINT,False,False,Potential quantity measure,2346,2346,0,0.0,3,False,Available - definition review,False
+PriceListLine,"Sales, Customer & Service Management",UnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,2346,2346,0,0.0,1506,False,Available - definition review,False
+PriceListLine,"Sales, Customer & Service Management",MinimumUnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,2346,2346,0,0.0,823,False,Available - definition review,False
+PriceListLine,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,2346,2346,0,0.0,1,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",PriceOverrideApprovalID,TEXT,TEXT,True,False,Primary identifier,412,412,0,0.0,412,False,Identifier - join or grain,False
+PriceOverrideApproval,"Sales, Customer & Service Management",SalesOrderLineID,TEXT,TEXT,False,False,Other identifier,412,412,0,0.0,412,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,412,412,0,0.0,97,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,False,Other identifier,412,412,0,0.0,165,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",RequestedByEmployeeID,TEXT,TEXT,False,False,Other identifier,412,412,0,0.0,6,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,412,409,3,0.7282,1,False,Available - missing-value review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",RequestDate,TEXT,DATE,False,False,Temporal attribute,412,412,0,0.0,335,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,412,409,3,0.7282,333,False,Available - missing-value review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ReferenceUnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,412,412,0,0.0,291,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",RequestedUnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,412,412,0,0.0,247,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ApprovedUnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,412,412,0,0.0,247,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ReasonCode,TEXT,TEXT,False,False,Other identifier,412,412,0,0.0,4,False,Available - definition review,False
+PriceOverrideApproval,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,412,412,0,0.0,2,False,Available - definition review,False
+ProductionCompletion,Manufacturing & Production,ProductionCompletionID,TEXT,TEXT,True,False,Primary identifier,17352,17352,0,0.0,17352,False,Identifier - join or grain,False
+ProductionCompletion,Manufacturing & Production,CompletionNumber,TEXT,TEXT,False,False,Descriptive attribute,17352,17352,0,0.0,17352,False,Available - definition review,False
+ProductionCompletion,Manufacturing & Production,WorkOrderID,TEXT,TEXT,False,True,Foreign identifier,17352,17352,0,0.0,13110,False,Identifier - join or grain,False
+ProductionCompletion,Manufacturing & Production,CompletionDate,TEXT,DATE,False,False,Temporal attribute,17352,17352,0,0.0,1049,False,Available - definition review,False
+ProductionCompletion,Manufacturing & Production,WarehouseID,TEXT,TEXT,False,False,Other identifier,17352,17352,0,0.0,2,False,Available - definition review,False
+ProductionCompletion,Manufacturing & Production,ReceivedByEmployeeID,TEXT,TEXT,False,False,Other identifier,17352,17352,0,0.0,67,False,Available - definition review,False
+ProductionCompletion,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,17352,17352,0,0.0,1,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ProductionCompletionLineID,TEXT,TEXT,True,False,Primary identifier,17352,17352,0,0.0,17352,False,Identifier - join or grain,False
+ProductionCompletionLine,Manufacturing & Production,ProductionCompletionID,TEXT,TEXT,False,True,Foreign identifier,17352,17352,0,0.0,17352,False,Identifier - join or grain,False
+ProductionCompletionLine,Manufacturing & Production,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,17352,17352,0,0.0,1,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ItemID,TEXT,TEXT,False,True,Foreign identifier,17352,17352,0,0.0,83,False,Identifier - join or grain,False
+ProductionCompletionLine,Manufacturing & Production,QuantityCompleted,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,17352,17352,0,0.0,2680,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardMaterialCost,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,17352,17352,0,0.0,15769,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardDirectLaborCost,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,17352,17352,0,0.0,14450,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardVariableOverheadCost,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,17352,17352,0,0.0,12280,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardFixedOverheadCost,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,17352,17352,0,0.0,11399,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardConversionCost,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,17352,17352,0,0.0,15074,False,Available - definition review,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardTotalCost,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,17352,17352,0,0.0,15847,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",PromotionID,TEXT,TEXT,True,False,Primary identifier,9,9,0,0.0,9,False,Identifier - join or grain,False
+PromotionProgram,"Sales, Customer & Service Management",PromotionCode,TEXT,TEXT,False,False,Other identifier,9,9,0,0.0,9,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",PromotionName,TEXT,TEXT,False,False,Descriptive attribute,9,9,0,0.0,9,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",ScopeType,TEXT,TEXT,False,False,Categorical dimension,9,9,0,0.0,3,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",CustomerSegment,TEXT,TEXT,False,False,Descriptive attribute,9,3,6,66.6667,3,False,Available - missing-value review,False
+PromotionProgram,"Sales, Customer & Service Management",ItemGroup,TEXT,TEXT,False,False,Categorical dimension,9,3,6,66.6667,3,False,Available - missing-value review,False
+PromotionProgram,"Sales, Customer & Service Management",CollectionName,TEXT,TEXT,False,False,Descriptive attribute,9,3,6,66.6667,3,False,Available - missing-value review,False
+PromotionProgram,"Sales, Customer & Service Management",DiscountPct,TEXT,"DECIMAL(2,2)",False,False,Potential quantity measure,9,9,0,0.0,3,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,9,9,0,0.0,9,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",EffectiveEndDate,TEXT,DATE,False,False,Temporal attribute,9,9,0,0.0,9,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,9,9,0,0.0,1,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,9,9,0,0.0,1,False,Available - definition review,False
+PromotionProgram,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,9,9,0,0.0,9,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,PurchaseInvoiceID,TEXT,TEXT,True,False,Primary identifier,40204,40204,0,0.0,40204,False,Identifier - join or grain,False
+PurchaseInvoice,Procurement & Accounts Payable,InvoiceNumber,TEXT,TEXT,False,False,Descriptive attribute,40204,40204,0,0.0,40198,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,InvoiceDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1071,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,ReceivedDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1072,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,DueDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1095,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,PurchaseOrderID,TEXT,TEXT,False,True,Foreign identifier,40204,39849,355,0.883,18440,False,Identifier - join or grain,False
+PurchaseInvoice,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,False,True,Foreign identifier,40204,40204,0,0.0,103,False,Identifier - join or grain,False
+PurchaseInvoice,Procurement & Accounts Payable,SubTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,40204,40204,0,0.0,35289,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,TaxAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,40204,40204,0,0.0,3047,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,GrandTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,40204,40204,0,0.0,35428,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,Status,TEXT,TEXT,False,False,Categorical dimension,40204,40204,0,0.0,3,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,40204,40204,0,0.0,4,False,Available - definition review,False
+PurchaseInvoice,Procurement & Accounts Payable,ApprovedDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1072,False,Available - definition review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,PILineID,TEXT,TEXT,True,False,Primary identifier,40648,40648,0,0.0,40648,False,Identifier - join or grain,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,PurchaseInvoiceID,TEXT,TEXT,False,True,Foreign identifier,40648,40648,0,0.0,40204,False,Identifier - join or grain,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,POLineID,TEXT,TEXT,False,True,Foreign identifier,40648,40293,355,0.8734,24158,False,Identifier - join or grain,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,GoodsReceiptLineID,TEXT,TEXT,False,False,Other identifier,40648,40293,355,0.8734,29083,False,Available - missing-value review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,AccrualJournalEntryID,TEXT,TEXT,False,False,Other identifier,40648,355,40293,99.1266,355,False,Available - missing-value review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,40648,40648,0,0.0,3,False,Available - definition review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,ItemID,TEXT,TEXT,False,True,Foreign identifier,40648,40648,0,0.0,162,False,Identifier - join or grain,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,Quantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,40648,40648,0,0.0,6288,False,Available - definition review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,UnitCost,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,40648,40648,0,0.0,8190,False,Available - definition review,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,LineTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,40648,40648,0,0.0,35602,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,PurchaseOrderID,TEXT,TEXT,True,False,Primary identifier,18832,18832,0,0.0,18832,False,Identifier - join or grain,False
+PurchaseOrder,Procurement & Accounts Payable,PONumber,TEXT,TEXT,False,False,Descriptive attribute,18832,18832,0,0.0,18832,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,OrderDate,TEXT,DATE,False,False,Temporal attribute,18832,18832,0,0.0,1094,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,False,True,Foreign identifier,18832,18832,0,0.0,103,False,Identifier - join or grain,False
+PurchaseOrder,Procurement & Accounts Payable,RequisitionID,TEXT,TEXT,False,False,Other identifier,18832,14424,4408,23.407,14424,False,Available - missing-value review,False
+PurchaseOrder,Procurement & Accounts Payable,ExpectedDeliveryDate,TEXT,DATE,False,False,Temporal attribute,18832,18832,0,0.0,1099,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,Status,TEXT,TEXT,False,False,Categorical dimension,18832,18832,0,0.0,3,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,18832,18832,0,0.0,7,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,18832,18832,0,0.0,9,False,Available - definition review,False
+PurchaseOrder,Procurement & Accounts Payable,OrderTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,18832,18832,0,0.0,17940,False,Available - definition review,False
+PurchaseOrderLine,Procurement & Accounts Payable,POLineID,TEXT,TEXT,True,False,Primary identifier,24842,24842,0,0.0,24842,False,Identifier - join or grain,False
+PurchaseOrderLine,Procurement & Accounts Payable,PurchaseOrderID,TEXT,TEXT,False,True,Foreign identifier,24842,24842,0,0.0,18832,False,Identifier - join or grain,False
+PurchaseOrderLine,Procurement & Accounts Payable,RequisitionID,TEXT,TEXT,False,True,Foreign identifier,24842,24842,0,0.0,24842,False,Identifier - join or grain,False
+PurchaseOrderLine,Procurement & Accounts Payable,LineNumber,TEXT,TEXT,False,False,Descriptive attribute,24842,24842,0,0.0,4,False,Available - definition review,False
+PurchaseOrderLine,Procurement & Accounts Payable,ItemID,TEXT,TEXT,False,True,Foreign identifier,24842,24842,0,0.0,151,False,Identifier - join or grain,False
+PurchaseOrderLine,Procurement & Accounts Payable,Quantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,24842,24842,0,0.0,6268,False,Available - definition review,False
+PurchaseOrderLine,Procurement & Accounts Payable,UnitCost,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,24842,24842,0,0.0,5401,False,Available - definition review,False
+PurchaseOrderLine,Procurement & Accounts Payable,LineTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,24842,24842,0,0.0,23146,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,RequisitionID,TEXT,TEXT,True,False,Primary identifier,25364,25364,0,0.0,25364,False,Identifier - join or grain,False
+PurchaseRequisition,Procurement & Accounts Payable,RequisitionNumber,TEXT,TEXT,False,False,Descriptive attribute,25364,25364,0,0.0,25364,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,RequestDate,TEXT,DATE,False,False,Temporal attribute,25364,25364,0,0.0,1008,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,RequestedByEmployeeID,TEXT,TEXT,False,False,Other identifier,25364,25364,0,0.0,76,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,CostCenterID,TEXT,TEXT,False,False,Other identifier,25364,25364,0,0.0,4,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,ItemID,TEXT,TEXT,False,False,Other identifier,25364,25364,0,0.0,151,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,Quantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,25364,25364,0,0.0,6332,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,EstimatedUnitCost,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,25364,25364,0,0.0,4503,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,Justification,TEXT,TEXT,False,False,Descriptive attribute,25364,25364,0,0.0,14292,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,25364,25358,6,0.0237,3,False,Available - missing-value review,False
+PurchaseRequisition,Procurement & Accounts Payable,ApprovedDate,TEXT,DATE,False,False,Temporal attribute,25364,25358,6,0.0237,979,False,Available - missing-value review,False
+PurchaseRequisition,Procurement & Accounts Payable,Status,TEXT,TEXT,False,False,Categorical dimension,25364,25364,0,0.0,2,False,Available - definition review,False
+PurchaseRequisition,Procurement & Accounts Payable,SupplyPlanRecommendationID,TEXT,TEXT,False,False,Other identifier,25364,3918,21446,84.5529,3918,False,Available - missing-value review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",RoughCutCapacityPlanID,TEXT,TEXT,True,False,Primary identifier,55051,55051,0,0.0,55051,False,Identifier - join or grain,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",BucketWeekStartDate,TEXT,DATE,False,False,Temporal attribute,55051,55051,0,0.0,162,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",BucketWeekEndDate,TEXT,DATE,False,False,Temporal attribute,55051,55051,0,0.0,162,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",WorkCenterID,TEXT,TEXT,False,True,Foreign identifier,55051,55051,0,0.0,5,False,Identifier - join or grain,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",ItemID,TEXT,TEXT,False,False,Other identifier,55051,55051,0,0.0,83,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",SupplyPlanRecommendationID,TEXT,TEXT,False,False,Other identifier,55051,55051,0,0.0,14736,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",PlannedLoadHours,TEXT,"DECIMAL(4,2)",False,False,Potential time measure,55051,55051,0,0.0,2011,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",AvailableHours,TEXT,"DECIMAL(6,2)",False,False,Potential time measure,55051,55051,0,0.0,198,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",UtilizationPct,TEXT,"DECIMAL(5,4)",False,False,Other numeric measure,55051,55051,0,0.0,10092,False,Available - definition review,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",CapacityStatus,TEXT,TEXT,False,False,Categorical dimension,55051,55051,0,0.0,3,False,Available - definition review,False
+Routing,Manufacturing & Production,RoutingID,TEXT,TEXT,True,False,Primary identifier,83,83,0,0.0,83,False,Identifier - join or grain,False
+Routing,Manufacturing & Production,ParentItemID,TEXT,TEXT,False,False,Other identifier,83,83,0,0.0,83,False,Available - definition review,False
+Routing,Manufacturing & Production,VersionNumber,TEXT,TEXT,False,False,Descriptive attribute,83,83,0,0.0,1,False,Available - definition review,False
+Routing,Manufacturing & Production,EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,83,83,0,0.0,1,False,Available - definition review,False
+Routing,Manufacturing & Production,EffectiveEndDate,TEXT,TEXT,False,False,Descriptive attribute,83,0,83,100.0,0,True,Unavailable - entirely empty,False
+Routing,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,83,83,0,0.0,1,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,RoutingOperationID,TEXT,TEXT,True,False,Primary identifier,310,310,0,0.0,310,False,Identifier - join or grain,False
+RoutingOperation,Manufacturing & Production,RoutingID,TEXT,TEXT,False,True,Foreign identifier,310,310,0,0.0,83,False,Identifier - join or grain,False
+RoutingOperation,Manufacturing & Production,OperationSequence,INTEGER,BIGINT,False,False,Potential rate measure,310,310,0,0.0,4,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,OperationCode,TEXT,TEXT,False,False,Other identifier,310,310,0,0.0,5,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,OperationName,TEXT,TEXT,False,False,Descriptive attribute,310,310,0,0.0,9,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,WorkCenterID,TEXT,TEXT,False,True,Foreign identifier,310,310,0,0.0,5,False,Identifier - join or grain,False
+RoutingOperation,Manufacturing & Production,StandardSetupHours,TEXT,"DECIMAL(2,2)",False,False,Potential time measure,310,310,0,0.0,56,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,StandardRunHoursPerUnit,TEXT,"DECIMAL(2,2)",False,False,Potential time measure,310,310,0,0.0,83,False,Available - definition review,False
+RoutingOperation,Manufacturing & Production,StandardQueueDays,INTEGER,BIGINT,False,False,Potential time measure,310,310,0,0.0,3,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesCommissionAccrualID,TEXT,TEXT,True,False,Primary identifier,27933,27933,0,0.0,27933,False,Identifier - join or grain,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",AccrualNumber,TEXT,TEXT,False,False,Descriptive attribute,27933,27933,0,0.0,27933,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",AccrualDate,TEXT,DATE,False,False,Temporal attribute,27933,27933,0,0.0,1092,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesInvoiceID,TEXT,TEXT,False,True,Foreign identifier,27933,27933,0,0.0,20914,False,Identifier - join or grain,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesInvoiceLineID,TEXT,TEXT,False,False,Other identifier,27933,27933,0,0.0,27933,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,27933,27933,0,0.0,5768,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,27933,27933,0,0.0,211,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,27933,27933,0,0.0,6,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",SalesCommissionRateID,TEXT,TEXT,False,True,Foreign identifier,27933,27933,0,0.0,5,False,Identifier - join or grain,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",RevenueType,TEXT,TEXT,False,False,Categorical dimension,27933,27933,0,0.0,2,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CustomerSegment,TEXT,TEXT,False,False,Descriptive attribute,27933,27933,0,0.0,5,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionBaseAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,27933,27933,0,0.0,26487,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionRatePct,TEXT,"DECIMAL(3,3)",False,False,Potential rate measure,27933,27933,0,0.0,5,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,27933,27933,0,0.0,12225,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,27933,27933,0,0.0,1,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,27933,27933,0,0.0,1,False,Available - definition review,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CreatedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,27933,27933,0,0.0,1092,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesCommissionAdjustmentID,TEXT,TEXT,True,False,Primary identifier,637,637,0,0.0,637,False,Identifier - join or grain,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",AdjustmentNumber,TEXT,TEXT,False,False,Descriptive attribute,637,637,0,0.0,637,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",AdjustmentDate,TEXT,DATE,False,False,Temporal attribute,637,637,0,0.0,469,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesCommissionAccrualID,TEXT,TEXT,False,True,Foreign identifier,637,637,0,0.0,637,False,Identifier - join or grain,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,612,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CreditMemoLineID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,637,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesInvoiceID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,612,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesInvoiceLineID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,637,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,583,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,162,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,6,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionBaseReductionAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,637,637,0,0.0,628,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionRatePct,TEXT,"DECIMAL(3,3)",False,False,Potential rate measure,637,637,0,0.0,4,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionAdjustmentAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,637,637,0,0.0,575,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,637,637,0,0.0,1,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,4,False,Available - definition review,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,637,637,0,0.0,469,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",SalesCommissionPaymentID,TEXT,TEXT,True,False,Primary identifier,196,196,0,0.0,196,False,Identifier - join or grain,False
+SalesCommissionPayment,"Sales, Customer & Service Management",PaymentNumber,TEXT,TEXT,False,False,Descriptive attribute,196,196,0,0.0,196,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",PaymentDate,TEXT,DATE,False,False,Temporal attribute,196,196,0,0.0,35,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,196,196,0,0.0,6,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",PeriodStartDate,TEXT,DATE,False,False,Temporal attribute,196,196,0,0.0,35,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",PeriodEndDate,TEXT,DATE,False,False,Temporal attribute,196,196,0,0.0,35,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",GrossAccrualAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,196,196,0,0.0,196,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",AdjustmentAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,196,196,0,0.0,179,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",NetPaymentAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,196,196,0,0.0,196,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,196,196,0,0.0,2,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,196,196,0,0.0,196,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,196,196,0,0.0,1,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,196,196,0,0.0,1,False,Available - definition review,False
+SalesCommissionPayment,"Sales, Customer & Service Management",ClearedDate,TEXT,DATE,False,False,Temporal attribute,196,196,0,0.0,82,False,Available - definition review,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SalesCommissionPaymentLineID,TEXT,TEXT,True,False,Primary identifier,27795,27795,0,0.0,27795,False,Identifier - join or grain,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SalesCommissionPaymentID,TEXT,TEXT,False,True,Foreign identifier,27795,27795,0,0.0,196,False,Identifier - join or grain,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SourceDocumentType,TEXT,TEXT,False,False,Categorical dimension,27795,27795,0,0.0,2,False,Available - definition review,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SourceDocumentID,TEXT,TEXT,False,False,Other identifier,27795,27795,0,0.0,27176,False,Available - definition review,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SourceLineID,TEXT,TEXT,False,False,Other identifier,27795,27795,0,0.0,27176,False,Available - definition review,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,27795,27795,0,0.0,6,False,Available - definition review,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",Amount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,27795,27795,0,0.0,12620,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",SalesCommissionRateID,TEXT,TEXT,True,False,Primary identifier,8,8,0,0.0,8,False,Identifier - join or grain,False
+SalesCommissionRate,"Sales, Customer & Service Management",RevenueType,TEXT,TEXT,False,False,Categorical dimension,8,8,0,0.0,2,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",CustomerSegment,TEXT,TEXT,False,False,Descriptive attribute,8,8,0,0.0,4,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",RatePct,TEXT,"DECIMAL(3,3)",False,False,Potential rate measure,8,8,0,0.0,6,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",EffectiveStartDate,TEXT,DATE,False,False,Temporal attribute,8,8,0,0.0,1,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",EffectiveEndDate,TEXT,DATE,False,False,Temporal attribute,8,8,0,0.0,1,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,8,8,0,0.0,1,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,8,8,0,0.0,1,False,Available - definition review,False
+SalesCommissionRate,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,8,8,0,0.0,1,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",SalesInvoiceID,TEXT,TEXT,True,False,Primary identifier,20914,20914,0,0.0,20914,False,Identifier - join or grain,False
+SalesInvoice,"Sales, Customer & Service Management",InvoiceNumber,TEXT,TEXT,False,False,Descriptive attribute,20914,20914,0,0.0,20914,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",InvoiceDate,TEXT,DATE,False,False,Temporal attribute,20914,20914,0,0.0,1092,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",DueDate,TEXT,DATE,False,False,Temporal attribute,20914,20914,0,0.0,1139,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,True,Foreign identifier,20914,20914,0,0.0,5768,False,Identifier - join or grain,False
+SalesInvoice,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,20914,20914,0,0.0,211,False,Identifier - join or grain,False
+SalesInvoice,"Sales, Customer & Service Management",SubTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,20914,20914,0,0.0,20336,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",FreightAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,20914,20914,0,0.0,901,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",TaxAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,20914,20914,0,0.0,17205,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",GrandTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,20914,20914,0,0.0,20456,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,20914,20914,0,0.0,3,False,Available - definition review,False
+SalesInvoice,"Sales, Customer & Service Management",PaymentDate,TEXT,DATE,False,False,Temporal attribute,20914,20003,911,4.3559,784,False,Available - missing-value review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",SalesInvoiceLineID,TEXT,TEXT,True,False,Primary identifier,27933,27933,0,0.0,27933,False,Identifier - join or grain,False
+SalesInvoiceLine,"Sales, Customer & Service Management",SalesInvoiceID,TEXT,TEXT,False,True,Foreign identifier,27933,27933,0,0.0,20914,False,Identifier - join or grain,False
+SalesInvoiceLine,"Sales, Customer & Service Management",SalesOrderLineID,TEXT,TEXT,False,True,Foreign identifier,27933,27933,0,0.0,22049,False,Identifier - join or grain,False
+SalesInvoiceLine,"Sales, Customer & Service Management",ShipmentLineID,TEXT,TEXT,False,False,Other identifier,27933,27494,439,1.5716,27494,False,Available - missing-value review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,27933,27933,0,0.0,7,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,True,Foreign identifier,27933,27933,0,0.0,211,False,Identifier - join or grain,False
+SalesInvoiceLine,"Sales, Customer & Service Management",Quantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,27933,27933,0,0.0,2201,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",BaseListPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,27933,27933,0,0.0,211,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",UnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,27933,27933,0,0.0,1625,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",Discount,TEXT,"DECIMAL(2,2)",False,False,Potential quantity measure,27933,27933,0,0.0,4,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",LineTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,27933,27933,0,0.0,26487,False,Available - definition review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",PriceListLineID,TEXT,TEXT,False,False,Other identifier,27933,27494,439,1.5716,2742,False,Available - missing-value review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",PromotionID,TEXT,TEXT,False,False,Other identifier,27933,2108,25825,92.4534,9,False,Available - missing-value review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",PriceOverrideApprovalID,TEXT,TEXT,False,False,Other identifier,27933,514,27419,98.1599,408,False,Available - missing-value review,False
+SalesInvoiceLine,"Sales, Customer & Service Management",PricingMethod,TEXT,TEXT,False,False,Categorical dimension,27933,27933,0,0.0,4,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,True,False,Primary identifier,5819,5819,0,0.0,5819,False,Identifier - join or grain,False
+SalesOrder,"Sales, Customer & Service Management",OrderNumber,TEXT,TEXT,False,False,Descriptive attribute,5819,5819,0,0.0,5819,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",OrderDate,TEXT,DATE,False,False,Temporal attribute,5819,5819,0,0.0,1090,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,5819,5819,0,0.0,211,False,Identifier - join or grain,False
+SalesOrder,"Sales, Customer & Service Management",RequestedDeliveryDate,TEXT,DATE,False,False,Temporal attribute,5819,5819,0,0.0,1102,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,5819,5819,0,0.0,5,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",SalesRepEmployeeID,TEXT,TEXT,False,False,Other identifier,5819,5819,0,0.0,6,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",CostCenterID,TEXT,TEXT,False,True,Foreign identifier,5819,5819,0,0.0,2,False,Identifier - join or grain,False
+SalesOrder,"Sales, Customer & Service Management",OrderTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,5819,5819,0,0.0,5807,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",FreightTerms,TEXT,TEXT,False,False,Descriptive attribute,5819,5819,0,0.0,2,False,Available - definition review,False
+SalesOrder,"Sales, Customer & Service Management",Notes,TEXT,TEXT,False,False,Descriptive attribute,5819,239,5580,95.8928,4,False,Available - missing-value review,False
+SalesOrderLine,"Sales, Customer & Service Management",SalesOrderLineID,TEXT,TEXT,True,False,Primary identifier,22269,22269,0,0.0,22269,False,Identifier - join or grain,False
+SalesOrderLine,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,True,Foreign identifier,22269,22269,0,0.0,5819,False,Identifier - join or grain,False
+SalesOrderLine,"Sales, Customer & Service Management",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,22269,22269,0,0.0,7,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,True,Foreign identifier,22269,22269,0,0.0,211,False,Identifier - join or grain,False
+SalesOrderLine,"Sales, Customer & Service Management",Quantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,22269,22269,0,0.0,1871,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",BaseListPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,22269,22269,0,0.0,211,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",UnitPrice,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,22269,22269,0,0.0,1628,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",Discount,TEXT,"DECIMAL(2,2)",False,False,Potential quantity measure,22269,22269,0,0.0,4,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",LineTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,22269,22269,0,0.0,20991,False,Available - definition review,False
+SalesOrderLine,"Sales, Customer & Service Management",PriceListLineID,TEXT,TEXT,False,False,Other identifier,22269,22030,239,1.0732,1860,False,Available - missing-value review,False
+SalesOrderLine,"Sales, Customer & Service Management",PromotionID,TEXT,TEXT,False,False,Other identifier,22269,1650,20619,92.5906,9,False,Available - missing-value review,False
+SalesOrderLine,"Sales, Customer & Service Management",PriceOverrideApprovalID,TEXT,TEXT,False,False,Other identifier,22269,409,21860,98.1634,409,False,Available - missing-value review,False
+SalesOrderLine,"Sales, Customer & Service Management",PricingMethod,TEXT,TEXT,False,False,Categorical dimension,22269,22269,0,0.0,4,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",SalesReturnID,TEXT,TEXT,True,False,Primary identifier,612,612,0,0.0,612,False,Identifier - join or grain,False
+SalesReturn,"Sales, Customer & Service Management",ReturnNumber,TEXT,TEXT,False,False,Descriptive attribute,612,612,0,0.0,612,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",ReturnDate,TEXT,DATE,False,False,Temporal attribute,612,612,0,0.0,447,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,162,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,583,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",WarehouseID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,2,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",ReceivedByEmployeeID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,7,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",ReasonCode,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,5,False,Available - definition review,False
+SalesReturn,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,612,612,0,0.0,2,False,Available - definition review,False
+SalesReturnLine,"Sales, Customer & Service Management",SalesReturnLineID,TEXT,TEXT,True,False,Primary identifier,637,637,0,0.0,637,False,Identifier - join or grain,False
+SalesReturnLine,"Sales, Customer & Service Management",SalesReturnID,TEXT,TEXT,False,True,Foreign identifier,637,637,0,0.0,612,False,Identifier - join or grain,False
+SalesReturnLine,"Sales, Customer & Service Management",ShipmentLineID,TEXT,TEXT,False,False,Other identifier,637,637,0,0.0,637,False,Available - definition review,False
+SalesReturnLine,"Sales, Customer & Service Management",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,637,637,0,0.0,2,False,Available - definition review,False
+SalesReturnLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,True,Foreign identifier,637,637,0,0.0,184,False,Identifier - join or grain,False
+SalesReturnLine,"Sales, Customer & Service Management",QuantityReturned,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,637,637,0,0.0,298,False,Available - definition review,False
+SalesReturnLine,"Sales, Customer & Service Management",ExtendedStandardCost,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,637,637,0,0.0,589,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",ServiceBillingLineID,TEXT,TEXT,True,False,Primary identifier,439,439,0,0.0,439,False,Identifier - join or grain,False
+ServiceBillingLine,"Sales, Customer & Service Management",ServiceEngagementID,TEXT,TEXT,False,True,Foreign identifier,439,439,0,0.0,239,False,Identifier - join or grain,False
+ServiceBillingLine,"Sales, Customer & Service Management",SalesInvoiceLineID,TEXT,TEXT,False,False,Other identifier,439,439,0,0.0,439,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",BillingPeriodStartDate,TEXT,DATE,False,False,Temporal attribute,439,439,0,0.0,315,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",BillingPeriodEndDate,TEXT,DATE,False,False,Temporal attribute,439,439,0,0.0,184,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",BilledHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,439,439,0,0.0,407,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",HourlyRate,TEXT,"DECIMAL(4,1)",False,False,Potential time measure,439,439,0,0.0,4,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",LineAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,439,439,0,0.0,434,False,Available - definition review,False
+ServiceBillingLine,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,439,439,0,0.0,1,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",ServiceEngagementID,TEXT,TEXT,True,False,Primary identifier,239,239,0,0.0,239,False,Identifier - join or grain,False
+ServiceEngagement,"Sales, Customer & Service Management",EngagementNumber,TEXT,TEXT,False,False,Descriptive attribute,239,239,0,0.0,239,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,239,239,0,0.0,19,False,Identifier - join or grain,False
+ServiceEngagement,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,239,239,0,0.0,239,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",SalesOrderLineID,TEXT,TEXT,False,False,Other identifier,239,239,0,0.0,239,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,False,Other identifier,239,239,0,0.0,4,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",LeadEmployeeID,TEXT,TEXT,False,False,Other identifier,239,239,0,0.0,9,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",StartDate,TEXT,DATE,False,False,Temporal attribute,239,239,0,0.0,221,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",EndDate,TEXT,DATE,False,False,Temporal attribute,239,239,0,0.0,36,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",PlannedHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,239,239,0,0.0,238,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",HourlyRate,TEXT,"DECIMAL(4,1)",False,False,Potential time measure,239,239,0,0.0,4,False,Available - definition review,False
+ServiceEngagement,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,239,239,0,0.0,2,False,Available - definition review,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",ServiceEngagementAssignmentID,TEXT,TEXT,True,False,Primary identifier,561,561,0,0.0,561,False,Identifier - join or grain,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",ServiceEngagementID,TEXT,TEXT,False,True,Foreign identifier,561,561,0,0.0,239,False,Identifier - join or grain,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,561,561,0,0.0,9,False,Identifier - join or grain,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",AssignedRole,TEXT,TEXT,False,False,Descriptive attribute,561,561,0,0.0,3,False,Available - definition review,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",AssignedHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,561,561,0,0.0,540,False,Available - definition review,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,561,561,0,0.0,2,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ServiceTimeEntryID,TEXT,TEXT,True,False,Primary identifier,2872,2872,0,0.0,2872,False,Identifier - join or grain,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ServiceEngagementID,TEXT,TEXT,False,True,Foreign identifier,2872,2872,0,0.0,239,False,Identifier - join or grain,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ServiceEngagementAssignmentID,TEXT,TEXT,False,False,Other identifier,2872,2872,0,0.0,561,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,2872,2872,0,0.0,9,False,Identifier - join or grain,False
+ServiceTimeEntry,"Sales, Customer & Service Management",WorkDate,TEXT,DATE,False,False,Temporal attribute,2872,2872,0,0.0,737,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",BillableHours,TEXT,"DECIMAL(4,2)",False,False,Potential time measure,2872,2872,0,0.0,1389,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",NonBillableHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,2872,2872,0,0.0,193,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",CostRateUsed,TEXT,"DECIMAL(4,2)",False,False,Potential monetary measure,2872,2872,0,0.0,9,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ExtendedCost,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,2872,2872,0,0.0,2488,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,2872,2872,0,0.0,1,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,2872,2872,0,0.0,903,False,Available - definition review,False
+ServiceTimeEntry,"Sales, Customer & Service Management",BillingStatus,TEXT,TEXT,False,False,Categorical dimension,2872,2872,0,0.0,2,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",ShiftDefinitionID,TEXT,TEXT,True,False,Primary identifier,4,4,0,0.0,4,False,Identifier - join or grain,False
+ShiftDefinition,"Human Resources, Time & Payroll",ShiftCode,TEXT,TEXT,False,False,Other identifier,4,4,0,0.0,4,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",ShiftName,TEXT,TEXT,False,False,Descriptive attribute,4,4,0,0.0,4,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",Department,TEXT,TEXT,False,False,Categorical dimension,4,4,0,0.0,3,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,4,2,2,50.0,1,False,Available - missing-value review,False
+ShiftDefinition,"Human Resources, Time & Payroll",StartTime,TEXT,TEXT,False,False,Descriptive attribute,4,4,0,0.0,4,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",EndTime,TEXT,TEXT,False,False,Descriptive attribute,4,4,0,0.0,4,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",StandardBreakMinutes,INTEGER,BIGINT,False,False,Potential time measure,4,4,0,0.0,1,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",ShiftType,TEXT,TEXT,False,False,Categorical dimension,4,4,0,0.0,2,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",IsOvernight,INTEGER,BIGINT,False,False,Other numeric measure,4,4,0,0.0,1,False,Available - definition review,False
+ShiftDefinition,"Human Resources, Time & Payroll",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,4,4,0,0.0,1,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",ShipmentID,TEXT,TEXT,True,False,Primary identifier,9707,9707,0,0.0,9707,False,Identifier - join or grain,False
+Shipment,"Sales, Customer & Service Management",ShipmentNumber,TEXT,TEXT,False,False,Descriptive attribute,9707,9707,0,0.0,9707,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,True,Foreign identifier,9707,9707,0,0.0,5529,False,Identifier - join or grain,False
+Shipment,"Sales, Customer & Service Management",ShipmentDate,TEXT,DATE,False,False,Temporal attribute,9707,9707,0,0.0,1081,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",WarehouseID,TEXT,TEXT,False,False,Other identifier,9707,9707,0,0.0,2,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",ShippedBy,TEXT,TEXT,False,False,Descriptive attribute,9707,9707,0,0.0,4,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",TrackingNumber,TEXT,TEXT,False,False,Descriptive attribute,9707,9315,392,4.0383,9315,False,Available - missing-value review,False
+Shipment,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,9707,9707,0,0.0,2,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",DeliveryDate,TEXT,DATE,False,False,Temporal attribute,9707,9707,0,0.0,1038,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",FreightCost,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,9707,9707,0,0.0,7764,False,Available - definition review,False
+Shipment,"Sales, Customer & Service Management",BillableFreightAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,9707,9707,0,0.0,901,False,Available - definition review,False
+ShipmentLine,"Sales, Customer & Service Management",ShipmentLineID,TEXT,TEXT,True,False,Primary identifier,27503,27503,0,0.0,27503,False,Identifier - join or grain,False
+ShipmentLine,"Sales, Customer & Service Management",ShipmentID,TEXT,TEXT,False,True,Foreign identifier,27503,27503,0,0.0,9707,False,Identifier - join or grain,False
+ShipmentLine,"Sales, Customer & Service Management",SalesOrderLineID,TEXT,TEXT,False,True,Foreign identifier,27503,27503,0,0.0,21817,False,Identifier - join or grain,False
+ShipmentLine,"Sales, Customer & Service Management",LineNumber,TEXT,TEXT,False,False,Descriptive attribute,27503,27503,0,0.0,7,False,Available - definition review,False
+ShipmentLine,"Sales, Customer & Service Management",ItemID,TEXT,TEXT,False,True,Foreign identifier,27503,27503,0,0.0,207,False,Identifier - join or grain,False
+ShipmentLine,"Sales, Customer & Service Management",QuantityShipped,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,27503,27503,0,0.0,1794,False,Available - definition review,False
+ShipmentLine,"Sales, Customer & Service Management",ExtendedStandardCost,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,27503,27503,0,0.0,24738,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,True,False,Primary identifier,110,110,0,0.0,110,False,Identifier - join or grain,False
+Supplier,Procurement & Accounts Payable,SupplierName,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,ContactName,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,Address,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,City,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,State,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,53,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,PostalCode,TEXT,TEXT,False,False,Other identifier,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,Country,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,1,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,Phone,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,Email,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,PaymentTerms,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,3,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,IsApproved,INTEGER,BIGINT,False,False,Other numeric measure,110,110,0,0.0,2,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,TaxID,TEXT,TEXT,False,False,Other identifier,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,BankAccount,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,110,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,SupplierCategory,TEXT,TEXT,False,False,Categorical dimension,110,110,0,0.0,8,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,SupplierRiskRating,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,3,False,Available - definition review,False
+Supplier,Procurement & Accounts Payable,DefaultCurrency,TEXT,TEXT,False,False,Descriptive attribute,110,110,0,0.0,1,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",SupplyPlanRecommendationID,TEXT,TEXT,True,False,Primary identifier,18732,18732,0,0.0,18732,False,Identifier - join or grain,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",RecommendationDate,TEXT,DATE,False,False,Temporal attribute,18732,18732,0,0.0,36,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",BucketWeekStartDate,TEXT,DATE,False,False,Temporal attribute,18732,18732,0,0.0,164,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",BucketWeekEndDate,TEXT,DATE,False,False,Temporal attribute,18732,18732,0,0.0,164,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ItemID,TEXT,TEXT,False,True,Foreign identifier,18732,18732,0,0.0,228,False,Identifier - join or grain,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",WarehouseID,TEXT,TEXT,False,True,Foreign identifier,18732,18732,0,0.0,2,False,Identifier - join or grain,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",RecommendationType,TEXT,TEXT,False,False,Categorical dimension,18732,18732,0,0.0,2,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",PriorityCode,TEXT,TEXT,False,False,Other identifier,18732,18732,0,0.0,2,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",SupplyMode,TEXT,TEXT,False,False,Descriptive attribute,18732,18732,0,0.0,2,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",GrossRequirementQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,18732,18732,0,0.0,3266,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ProjectedAvailableQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,18732,18732,0,0.0,2768,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",NetRequirementQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,18732,18732,0,0.0,3350,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",RecommendedOrderQuantity,TEXT,"DECIMAL(5,2)",False,False,Potential quantity measure,18732,18732,0,0.0,2898,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",NeedByDate,TEXT,DATE,False,False,Temporal attribute,18732,18732,0,0.0,411,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ReleaseByDate,TEXT,DATE,False,False,Temporal attribute,18732,18732,0,0.0,906,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",RecommendationStatus,TEXT,TEXT,False,False,Categorical dimension,18732,18732,0,0.0,3,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",DriverType,TEXT,TEXT,False,False,Categorical dimension,18732,18732,0,0.0,4,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",PlannerEmployeeID,TEXT,TEXT,False,False,Other identifier,18732,18732,0,0.0,2,False,Available - definition review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ConvertedDocumentType,TEXT,TEXT,False,False,Categorical dimension,18732,17583,1149,6.1339,2,False,Available - missing-value review,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ConvertedDocumentID,TEXT,TEXT,False,False,Other identifier,18732,17583,1149,6.1339,14778,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",TimeClockEntryID,TEXT,TEXT,True,False,Primary identifier,52967,52967,0,0.0,52967,False,Identifier - join or grain,False
+TimeClockEntry,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,52967,52967,0,0.0,76,False,Identifier - join or grain,False
+TimeClockEntry,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,52967,52967,0,0.0,77,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",WorkDate,TEXT,DATE,False,False,Temporal attribute,52967,52967,0,0.0,770,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ShiftDefinitionID,TEXT,TEXT,False,True,Foreign identifier,52967,52967,0,0.0,4,False,Identifier - join or grain,False
+TimeClockEntry,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,False,False,Other identifier,52967,52967,0,0.0,52967,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",OvertimeApprovalID,TEXT,TEXT,False,False,Other identifier,52967,18142,34825,65.7485,18142,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,52967,46927,6040,11.4033,5,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",WorkOrderID,TEXT,TEXT,False,False,Other identifier,52967,25077,27890,52.6554,7734,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",WorkOrderOperationID,TEXT,TEXT,False,False,Other identifier,52967,25077,27890,52.6554,17805,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ClockInTime,TEXT,TEXT,False,False,Descriptive attribute,52967,52967,0,0.0,20488,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ClockOutTime,TEXT,TEXT,False,False,Descriptive attribute,52967,52964,3,0.0057,41394,False,Available - missing-value review,False
+TimeClockEntry,"Human Resources, Time & Payroll",BreakMinutes,INTEGER,BIGINT,False,False,Potential time measure,52967,52967,0,0.0,2,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",RegularHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,52967,52967,0,0.0,825,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",OvertimeHours,TEXT,"DECIMAL(3,2)",False,False,Potential time measure,52967,52967,0,0.0,406,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ClockStatus,TEXT,TEXT,False,False,Categorical dimension,52967,52967,0,0.0,2,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,52967,52967,0,0.0,4,False,Available - definition review,False
+TimeClockEntry,"Human Resources, Time & Payroll",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,52967,52964,3,0.0057,770,False,Available - missing-value review,False
+TimeClockPunch,"Human Resources, Time & Payroll",TimeClockPunchID,TEXT,TEXT,True,False,Primary identifier,165137,165137,0,0.0,165137,False,Identifier - join or grain,False
+TimeClockPunch,"Human Resources, Time & Payroll",EmployeeID,TEXT,TEXT,False,True,Foreign identifier,165137,165137,0,0.0,76,False,Identifier - join or grain,False
+TimeClockPunch,"Human Resources, Time & Payroll",PayrollPeriodID,TEXT,TEXT,False,False,Other identifier,165137,165137,0,0.0,77,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",WorkDate,TEXT,DATE,False,False,Temporal attribute,165137,165137,0,0.0,770,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",EmployeeShiftRosterID,TEXT,TEXT,False,False,Other identifier,165137,165134,3,0.0018,52967,False,Available - missing-value review,False
+TimeClockPunch,"Human Resources, Time & Payroll",TimeClockEntryID,TEXT,TEXT,False,False,Other identifier,165137,165137,0,0.0,52967,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",WorkCenterID,TEXT,TEXT,False,False,Other identifier,165137,141174,23963,14.511,5,False,Available - missing-value review,False
+TimeClockPunch,"Human Resources, Time & Payroll",PunchTimestamp,TEXT,TIMESTAMP,False,False,Temporal attribute,165137,165137,0,0.0,96137,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",PunchType,TEXT,TEXT,False,False,Categorical dimension,165137,165137,0,0.0,4,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",PunchSource,TEXT,TEXT,False,False,Descriptive attribute,165137,165137,0,0.0,1,False,Available - definition review,False
+TimeClockPunch,"Human Resources, Time & Payroll",SequenceNumber,TEXT,TEXT,False,False,Descriptive attribute,165137,165137,0,0.0,4,False,Available - definition review,False
+Warehouse,"Inventory, Demand & Supply Planning",WarehouseID,TEXT,TEXT,True,False,Primary identifier,2,2,0,0.0,2,False,Identifier - join or grain,False
+Warehouse,"Inventory, Demand & Supply Planning",WarehouseName,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False
+Warehouse,"Inventory, Demand & Supply Planning",Address,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False
+Warehouse,"Inventory, Demand & Supply Planning",City,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False
+Warehouse,"Inventory, Demand & Supply Planning",State,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False
+Warehouse,"Inventory, Demand & Supply Planning",ManagerID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,1,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,WorkCenterID,TEXT,TEXT,True,False,Primary identifier,5,5,0,0.0,5,False,Identifier - join or grain,False
+WorkCenter,Manufacturing & Production,WorkCenterCode,TEXT,TEXT,False,False,Other identifier,5,5,0,0.0,5,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,WorkCenterName,TEXT,TEXT,False,False,Descriptive attribute,5,5,0,0.0,5,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,Department,TEXT,TEXT,False,False,Categorical dimension,5,5,0,0.0,1,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,WarehouseID,TEXT,TEXT,False,False,Other identifier,5,5,0,0.0,2,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,ManagerEmployeeID,TEXT,TEXT,False,False,Other identifier,5,5,0,0.0,3,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,NominalDailyCapacityHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,5,5,0,0.0,5,False,Available - definition review,False
+WorkCenter,Manufacturing & Production,IsActive,INTEGER,BIGINT,False,False,Other numeric measure,5,5,0,0.0,1,False,Available - definition review,False
+WorkCenterCalendar,Manufacturing & Production,WorkCenterCalendarID,TEXT,TEXT,True,False,Primary identifier,5900,5900,0,0.0,5900,False,Identifier - join or grain,False
+WorkCenterCalendar,Manufacturing & Production,WorkCenterID,TEXT,TEXT,False,True,Foreign identifier,5900,5900,0,0.0,5,False,Identifier - join or grain,False
+WorkCenterCalendar,Manufacturing & Production,CalendarDate,TEXT,DATE,False,False,Temporal attribute,5900,5900,0,0.0,1180,False,Available - definition review,False
+WorkCenterCalendar,Manufacturing & Production,IsWorkingDay,INTEGER,BIGINT,False,False,Other numeric measure,5900,5900,0,0.0,2,False,Available - definition review,False
+WorkCenterCalendar,Manufacturing & Production,AvailableHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,5900,5900,0,0.0,199,False,Available - definition review,False
+WorkCenterCalendar,Manufacturing & Production,ExceptionReason,TEXT,TEXT,False,False,Categorical dimension,5900,5900,0,0.0,5,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,WorkOrderID,TEXT,TEXT,True,False,Primary identifier,13668,13668,0,0.0,13668,False,Identifier - join or grain,False
+WorkOrder,Manufacturing & Production,WorkOrderNumber,TEXT,TEXT,False,False,Descriptive attribute,13668,13668,0,0.0,13668,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,ItemID,TEXT,TEXT,False,True,Foreign identifier,13668,13668,0,0.0,83,False,Identifier - join or grain,False
+WorkOrder,Manufacturing & Production,BOMID,TEXT,TEXT,False,True,Foreign identifier,13668,13668,0,0.0,83,False,Identifier - join or grain,False
+WorkOrder,Manufacturing & Production,RoutingID,TEXT,TEXT,False,True,Foreign identifier,13668,13668,0,0.0,83,False,Identifier - join or grain,False
+WorkOrder,Manufacturing & Production,WarehouseID,TEXT,TEXT,False,False,Other identifier,13668,13668,0,0.0,2,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,PlannedQuantity,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,13668,13668,0,0.0,2862,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,ReleasedDate,TEXT,DATE,False,False,Temporal attribute,13668,13668,0,0.0,621,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,DueDate,TEXT,DATE,False,False,Temporal attribute,13668,13668,0,0.0,157,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,CompletedDate,TEXT,DATE,False,False,Temporal attribute,13668,13083,585,4.2801,1036,False,Available - missing-value review,False
+WorkOrder,Manufacturing & Production,ClosedDate,TEXT,DATE,False,False,Temporal attribute,13668,12998,670,4.902,76,False,Available - missing-value review,False
+WorkOrder,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,13668,13668,0,0.0,4,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,CostCenterID,TEXT,TEXT,False,True,Foreign identifier,13668,13668,0,0.0,1,False,Identifier - join or grain,False
+WorkOrder,Manufacturing & Production,ReleasedByEmployeeID,TEXT,TEXT,False,False,Other identifier,13668,13668,0,0.0,67,False,Available - definition review,False
+WorkOrder,Manufacturing & Production,ClosedByEmployeeID,TEXT,TEXT,False,False,Other identifier,13668,12998,670,4.902,67,False,Available - missing-value review,False
+WorkOrder,Manufacturing & Production,SupplyPlanRecommendationID,TEXT,TEXT,False,False,Other identifier,13668,13665,3,0.0219,13665,False,Available - missing-value review,False
+WorkOrderClose,Manufacturing & Production,WorkOrderCloseID,TEXT,TEXT,True,False,Primary identifier,12998,12998,0,0.0,12998,False,Identifier - join or grain,False
+WorkOrderClose,Manufacturing & Production,WorkOrderID,TEXT,TEXT,False,True,Foreign identifier,12998,12998,0,0.0,12998,False,Identifier - join or grain,False
+WorkOrderClose,Manufacturing & Production,CloseDate,TEXT,DATE,False,False,Temporal attribute,12998,12998,0,0.0,76,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,MaterialVarianceAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,12998,12998,0,0.0,7484,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,DirectLaborVarianceAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,12998,12998,0,0.0,9642,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,OverheadVarianceAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,12998,12998,0,0.0,12512,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,ConversionVarianceAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,12998,12998,0,0.0,12557,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,TotalVarianceAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,12998,12998,0,0.0,12556,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,12998,12998,0,0.0,1,False,Available - definition review,False
+WorkOrderClose,Manufacturing & Production,ClosedByEmployeeID,TEXT,TEXT,False,False,Other identifier,12998,12998,0,0.0,67,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,WorkOrderOperationID,TEXT,TEXT,True,False,Primary identifier,50969,50969,0,0.0,50969,False,Identifier - join or grain,False
+WorkOrderOperation,Manufacturing & Production,WorkOrderID,TEXT,TEXT,False,True,Foreign identifier,50969,50969,0,0.0,13665,False,Identifier - join or grain,False
+WorkOrderOperation,Manufacturing & Production,RoutingOperationID,TEXT,TEXT,False,False,Other identifier,50969,50969,0,0.0,310,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,OperationSequence,INTEGER,BIGINT,False,False,Potential rate measure,50969,50969,0,0.0,4,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,WorkCenterID,TEXT,TEXT,False,True,Foreign identifier,50969,50969,0,0.0,5,False,Identifier - join or grain,False
+WorkOrderOperation,Manufacturing & Production,PlannedQuantity,TEXT,"DECIMAL(4,2)",False,False,Potential quantity measure,50969,50969,0,0.0,2862,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,PlannedLoadHours,TEXT,"DECIMAL(4,2)",False,False,Potential time measure,50969,50969,0,0.0,1992,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,PlannedStartDate,TEXT,DATE,False,False,Temporal attribute,50969,50969,0,0.0,766,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,PlannedEndDate,TEXT,DATE,False,False,Temporal attribute,50969,50969,0,0.0,766,False,Available - definition review,False
+WorkOrderOperation,Manufacturing & Production,ActualStartDate,TEXT,DATE,False,False,Temporal attribute,50969,48952,2017,3.9573,756,False,Available - missing-value review,False
+WorkOrderOperation,Manufacturing & Production,ActualEndDate,TEXT,DATE,False,False,Temporal attribute,50969,48933,2036,3.9946,754,False,Available - missing-value review,False
+WorkOrderOperation,Manufacturing & Production,Status,TEXT,TEXT,False,False,Categorical dimension,50969,50969,0,0.0,3,False,Available - definition review,False
+WorkOrderOperationSchedule,Manufacturing & Production,WorkOrderOperationScheduleID,TEXT,TEXT,True,False,Primary identifier,52004,52004,0,0.0,52004,False,Identifier - join or grain,False
+WorkOrderOperationSchedule,Manufacturing & Production,WorkOrderOperationID,TEXT,TEXT,False,True,Foreign identifier,52004,52004,0,0.0,50969,False,Identifier - join or grain,False
+WorkOrderOperationSchedule,Manufacturing & Production,WorkCenterID,TEXT,TEXT,False,False,Other identifier,52004,52004,0,0.0,5,False,Available - definition review,False
+WorkOrderOperationSchedule,Manufacturing & Production,ScheduleDate,TEXT,DATE,False,False,Temporal attribute,52004,52004,0,0.0,769,False,Available - definition review,False
+WorkOrderOperationSchedule,Manufacturing & Production,ScheduledHours,TEXT,"DECIMAL(5,2)",False,False,Potential time measure,52004,52004,0,0.0,1995,False,Available - definition review,False

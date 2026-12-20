@@ -1,0 +1,99 @@
+Parent_Table,Parent_Key,Child_Table,Foreign_Key,Parent_Department,Child_Department,Cross_Department,Observed_Cardinality,Child_Key_Nullable,On_Update,On_Delete,Implemented_In_SQLite
+Employee,EmployeeID,AttendanceException,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+BillOfMaterial,BOMID,BillOfMaterialLine,BOMID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Account,AccountID,Budget,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Account,AccountID,BudgetLine,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Customer,CustomerID,CashReceipt,CustomerID,"Sales, Customer & Service Management","Finance, Accounting & Corporate Assets",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesInvoice,SalesInvoiceID,CashReceiptApplication,SalesInvoiceID,"Sales, Customer & Service Management","Finance, Accounting & Corporate Assets",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+CashReceipt,CashReceiptID,CashReceiptApplication,CashReceiptID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+CreditMemo,CreditMemoID,CreditMemoLine,CreditMemoID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+CreditMemo,CreditMemoID,CustomerRefund,CreditMemoID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+Customer,CustomerID,CustomerRefund,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+JournalEntry,JournalEntryID,DebtScheduleLine,JournalEntryID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+DebtAgreement,DebtAgreementID,DebtScheduleLine,DebtAgreementID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Warehouse,WarehouseID,DemandForecast,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,DemandForecast,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseInvoice,PurchaseInvoiceID,DisbursementPayment,PurchaseInvoiceID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Supplier,SupplierID,DisbursementPayment,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+CostCenter,CostCenterID,Employee,CostCenterID,"Finance, Accounting & Corporate Assets","Human Resources, Time & Payroll",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,EmployeeAbsence,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,EmployeeShiftAssignment,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+ShiftDefinition,ShiftDefinitionID,EmployeeShiftRoster,ShiftDefinitionID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,EmployeeShiftRoster,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+JournalEntry,JournalEntryID,FixedAssetEvent,JournalEntryID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+FixedAsset,FixedAssetID,FixedAssetEvent,FixedAssetID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Account,AccountID,GLEntry,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseOrder,PurchaseOrderID,GoodsReceipt,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,GoodsReceiptLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseOrderLine,POLineID,GoodsReceiptLine,POLineID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+GoodsReceipt,GoodsReceiptID,GoodsReceiptLine,GoodsReceiptID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Warehouse,WarehouseID,InventoryPolicy,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,InventoryPolicy,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,LaborTimeEntry,EmployeeID,"Human Resources, Time & Payroll",Manufacturing & Production,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkOrder,WorkOrderID,MaterialIssue,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,MaterialIssueLine,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+MaterialIssue,MaterialIssueID,MaterialIssueLine,MaterialIssueID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Warehouse,WarehouseID,MaterialRequirementPlan,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,OvertimeApproval,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PayrollPeriod,PayrollPeriodID,PayrollLiabilityRemittance,PayrollPeriodID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PayrollRegister,PayrollRegisterID,PayrollPayment,PayrollRegisterID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+CostCenter,CostCenterID,PayrollRegister,CostCenterID,"Finance, Accounting & Corporate Assets","Human Resources, Time & Payroll",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,PayrollRegister,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PayrollPeriod,PayrollPeriodID,PayrollRegister,PayrollPeriodID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PayrollRegister,PayrollRegisterID,PayrollRegisterLine,PayrollRegisterID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,PriceListLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+PriceList,PriceListID,PriceListLine,PriceListID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkOrder,WorkOrderID,ProductionCompletion,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,ProductionCompletionLine,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+ProductionCompletion,ProductionCompletionID,ProductionCompletionLine,ProductionCompletionID,Manufacturing & Production,Manufacturing & Production,False,One-to-one observed,True,NO ACTION,NO ACTION,True
+Supplier,SupplierID,PurchaseInvoice,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseOrder,PurchaseOrderID,PurchaseInvoice,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,PurchaseInvoiceLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseOrderLine,POLineID,PurchaseInvoiceLine,POLineID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseInvoice,PurchaseInvoiceID,PurchaseInvoiceLine,PurchaseInvoiceID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Supplier,SupplierID,PurchaseOrder,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,PurchaseOrderLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+PurchaseRequisition,RequisitionID,PurchaseOrderLine,RequisitionID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-one observed,True,NO ACTION,NO ACTION,True
+PurchaseOrder,PurchaseOrderID,PurchaseOrderLine,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkCenter,WorkCenterID,RoughCutCapacityPlan,WorkCenterID,Manufacturing & Production,"Inventory, Demand & Supply Planning",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkCenter,WorkCenterID,RoutingOperation,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Routing,RoutingID,RoutingOperation,RoutingID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesCommissionRate,SalesCommissionRateID,SalesCommissionAccrual,SalesCommissionRateID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesInvoice,SalesInvoiceID,SalesCommissionAccrual,SalesInvoiceID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesCommissionAccrual,SalesCommissionAccrualID,SalesCommissionAdjustment,SalesCommissionAccrualID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-one observed,True,NO ACTION,NO ACTION,True
+SalesCommissionPayment,SalesCommissionPaymentID,SalesCommissionPaymentLine,SalesCommissionPaymentID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Customer,CustomerID,SalesInvoice,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesOrder,SalesOrderID,SalesInvoice,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,SalesInvoiceLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesOrderLine,SalesOrderLineID,SalesInvoiceLine,SalesOrderLineID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesInvoice,SalesInvoiceID,SalesInvoiceLine,SalesInvoiceID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+CostCenter,CostCenterID,SalesOrder,CostCenterID,"Finance, Accounting & Corporate Assets","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+Customer,CustomerID,SalesOrder,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,SalesOrderLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesOrder,SalesOrderID,SalesOrderLine,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,SalesReturnLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesReturn,SalesReturnID,SalesReturnLine,SalesReturnID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+ServiceEngagement,ServiceEngagementID,ServiceBillingLine,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Customer,CustomerID,ServiceEngagement,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,ServiceEngagementAssignment,EmployeeID,"Human Resources, Time & Payroll","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+ServiceEngagement,ServiceEngagementID,ServiceEngagementAssignment,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,ServiceTimeEntry,EmployeeID,"Human Resources, Time & Payroll","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+ServiceEngagement,ServiceEngagementID,ServiceTimeEntry,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesOrder,SalesOrderID,Shipment,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,ShipmentLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,One-to-many observed,True,NO ACTION,NO ACTION,True
+SalesOrderLine,SalesOrderLineID,ShipmentLine,SalesOrderLineID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Shipment,ShipmentID,ShipmentLine,ShipmentID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Warehouse,WarehouseID,SupplyPlanRecommendation,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,SupplyPlanRecommendation,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+ShiftDefinition,ShiftDefinitionID,TimeClockEntry,ShiftDefinitionID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,TimeClockEntry,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Employee,EmployeeID,TimeClockPunch,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkCenter,WorkCenterID,WorkCenterCalendar,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+CostCenter,CostCenterID,WorkOrder,CostCenterID,"Finance, Accounting & Corporate Assets",Manufacturing & Production,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+Routing,RoutingID,WorkOrder,RoutingID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+BillOfMaterial,BOMID,WorkOrder,BOMID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+Item,ItemID,WorkOrder,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkOrder,WorkOrderID,WorkOrderClose,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,One-to-one observed,True,NO ACTION,NO ACTION,True
+WorkCenter,WorkCenterID,WorkOrderOperation,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkOrder,WorkOrderID,WorkOrderOperation,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True
+WorkOrderOperation,WorkOrderOperationID,WorkOrderOperationSchedule,WorkOrderOperationID,Manufacturing & Production,Manufacturing & Production,False,One-to-many observed,True,NO ACTION,NO ACTION,True

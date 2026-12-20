@@ -1,0 +1,99 @@
+Parent_Table,Parent_Key,Child_Table,Foreign_Key,Parent_Department,Child_Department,Cross_Department,Implemented_In_SQLite,Analytical_Join_Approved,Fanout_Assessment_Required,Business_Semantics_Confirmed
+Employee,EmployeeID,AttendanceException,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+BillOfMaterial,BOMID,BillOfMaterialLine,BOMID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Account,AccountID,Budget,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+Account,AccountID,BudgetLine,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+Customer,CustomerID,CashReceipt,CustomerID,"Sales, Customer & Service Management","Finance, Accounting & Corporate Assets",True,True,False,True,False
+SalesInvoice,SalesInvoiceID,CashReceiptApplication,SalesInvoiceID,"Sales, Customer & Service Management","Finance, Accounting & Corporate Assets",True,True,False,True,False
+CashReceipt,CashReceiptID,CashReceiptApplication,CashReceiptID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+CreditMemo,CreditMemoID,CreditMemoLine,CreditMemoID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+CreditMemo,CreditMemoID,CustomerRefund,CreditMemoID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Customer,CustomerID,CustomerRefund,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+JournalEntry,JournalEntryID,DebtScheduleLine,JournalEntryID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+DebtAgreement,DebtAgreementID,DebtScheduleLine,DebtAgreementID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+Warehouse,WarehouseID,DemandForecast,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+Item,ItemID,DemandForecast,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+PurchaseInvoice,PurchaseInvoiceID,DisbursementPayment,PurchaseInvoiceID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Supplier,SupplierID,DisbursementPayment,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+CostCenter,CostCenterID,Employee,CostCenterID,"Finance, Accounting & Corporate Assets","Human Resources, Time & Payroll",True,True,False,True,False
+Employee,EmployeeID,EmployeeAbsence,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+Employee,EmployeeID,EmployeeShiftAssignment,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+ShiftDefinition,ShiftDefinitionID,EmployeeShiftRoster,ShiftDefinitionID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+Employee,EmployeeID,EmployeeShiftRoster,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+JournalEntry,JournalEntryID,FixedAssetEvent,JournalEntryID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+FixedAsset,FixedAssetID,FixedAssetEvent,FixedAssetID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+Account,AccountID,GLEntry,AccountID,"Finance, Accounting & Corporate Assets","Finance, Accounting & Corporate Assets",False,True,False,True,False
+PurchaseOrder,PurchaseOrderID,GoodsReceipt,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Item,ItemID,GoodsReceiptLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,True,False,True,False
+PurchaseOrderLine,POLineID,GoodsReceiptLine,POLineID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+GoodsReceipt,GoodsReceiptID,GoodsReceiptLine,GoodsReceiptID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Warehouse,WarehouseID,InventoryPolicy,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+Item,ItemID,InventoryPolicy,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+Employee,EmployeeID,LaborTimeEntry,EmployeeID,"Human Resources, Time & Payroll",Manufacturing & Production,True,True,False,True,False
+WorkOrder,WorkOrderID,MaterialIssue,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Item,ItemID,MaterialIssueLine,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,True,False,True,False
+MaterialIssue,MaterialIssueID,MaterialIssueLine,MaterialIssueID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Warehouse,WarehouseID,MaterialRequirementPlan,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+Employee,EmployeeID,OvertimeApproval,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+PayrollPeriod,PayrollPeriodID,PayrollLiabilityRemittance,PayrollPeriodID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+PayrollRegister,PayrollRegisterID,PayrollPayment,PayrollRegisterID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+CostCenter,CostCenterID,PayrollRegister,CostCenterID,"Finance, Accounting & Corporate Assets","Human Resources, Time & Payroll",True,True,False,True,False
+Employee,EmployeeID,PayrollRegister,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+PayrollPeriod,PayrollPeriodID,PayrollRegister,PayrollPeriodID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+PayrollRegister,PayrollRegisterID,PayrollRegisterLine,PayrollRegisterID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+Item,ItemID,PriceListLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,True,False,True,False
+PriceList,PriceListID,PriceListLine,PriceListID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+WorkOrder,WorkOrderID,ProductionCompletion,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Item,ItemID,ProductionCompletionLine,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,True,False,True,False
+ProductionCompletion,ProductionCompletionID,ProductionCompletionLine,ProductionCompletionID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Supplier,SupplierID,PurchaseInvoice,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+PurchaseOrder,PurchaseOrderID,PurchaseInvoice,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Item,ItemID,PurchaseInvoiceLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,True,False,True,False
+PurchaseOrderLine,POLineID,PurchaseInvoiceLine,POLineID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+PurchaseInvoice,PurchaseInvoiceID,PurchaseInvoiceLine,PurchaseInvoiceID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Supplier,SupplierID,PurchaseOrder,SupplierID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+Item,ItemID,PurchaseOrderLine,ItemID,"Inventory, Demand & Supply Planning",Procurement & Accounts Payable,True,True,False,True,False
+PurchaseRequisition,RequisitionID,PurchaseOrderLine,RequisitionID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+PurchaseOrder,PurchaseOrderID,PurchaseOrderLine,PurchaseOrderID,Procurement & Accounts Payable,Procurement & Accounts Payable,False,True,False,True,False
+WorkCenter,WorkCenterID,RoughCutCapacityPlan,WorkCenterID,Manufacturing & Production,"Inventory, Demand & Supply Planning",True,True,False,True,False
+WorkCenter,WorkCenterID,RoutingOperation,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Routing,RoutingID,RoutingOperation,RoutingID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+SalesCommissionRate,SalesCommissionRateID,SalesCommissionAccrual,SalesCommissionRateID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesInvoice,SalesInvoiceID,SalesCommissionAccrual,SalesInvoiceID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesCommissionAccrual,SalesCommissionAccrualID,SalesCommissionAdjustment,SalesCommissionAccrualID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesCommissionPayment,SalesCommissionPaymentID,SalesCommissionPaymentLine,SalesCommissionPaymentID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Customer,CustomerID,SalesInvoice,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesOrder,SalesOrderID,SalesInvoice,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Item,ItemID,SalesInvoiceLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,True,False,True,False
+SalesOrderLine,SalesOrderLineID,SalesInvoiceLine,SalesOrderLineID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesInvoice,SalesInvoiceID,SalesInvoiceLine,SalesInvoiceID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+CostCenter,CostCenterID,SalesOrder,CostCenterID,"Finance, Accounting & Corporate Assets","Sales, Customer & Service Management",True,True,False,True,False
+Customer,CustomerID,SalesOrder,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Item,ItemID,SalesOrderLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,True,False,True,False
+SalesOrder,SalesOrderID,SalesOrderLine,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Item,ItemID,SalesReturnLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,True,False,True,False
+SalesReturn,SalesReturnID,SalesReturnLine,SalesReturnID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+ServiceEngagement,ServiceEngagementID,ServiceBillingLine,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Customer,CustomerID,ServiceEngagement,CustomerID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Employee,EmployeeID,ServiceEngagementAssignment,EmployeeID,"Human Resources, Time & Payroll","Sales, Customer & Service Management",True,True,False,True,False
+ServiceEngagement,ServiceEngagementID,ServiceEngagementAssignment,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Employee,EmployeeID,ServiceTimeEntry,EmployeeID,"Human Resources, Time & Payroll","Sales, Customer & Service Management",True,True,False,True,False
+ServiceEngagement,ServiceEngagementID,ServiceTimeEntry,ServiceEngagementID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+SalesOrder,SalesOrderID,Shipment,SalesOrderID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Item,ItemID,ShipmentLine,ItemID,"Inventory, Demand & Supply Planning","Sales, Customer & Service Management",True,True,False,True,False
+SalesOrderLine,SalesOrderLineID,ShipmentLine,SalesOrderLineID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Shipment,ShipmentID,ShipmentLine,ShipmentID,"Sales, Customer & Service Management","Sales, Customer & Service Management",False,True,False,True,False
+Warehouse,WarehouseID,SupplyPlanRecommendation,WarehouseID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+Item,ItemID,SupplyPlanRecommendation,ItemID,"Inventory, Demand & Supply Planning","Inventory, Demand & Supply Planning",False,True,False,True,False
+ShiftDefinition,ShiftDefinitionID,TimeClockEntry,ShiftDefinitionID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+Employee,EmployeeID,TimeClockEntry,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+Employee,EmployeeID,TimeClockPunch,EmployeeID,"Human Resources, Time & Payroll","Human Resources, Time & Payroll",False,True,False,True,False
+WorkCenter,WorkCenterID,WorkCenterCalendar,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+CostCenter,CostCenterID,WorkOrder,CostCenterID,"Finance, Accounting & Corporate Assets",Manufacturing & Production,True,True,False,True,False
+Routing,RoutingID,WorkOrder,RoutingID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+BillOfMaterial,BOMID,WorkOrder,BOMID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+Item,ItemID,WorkOrder,ItemID,"Inventory, Demand & Supply Planning",Manufacturing & Production,True,True,False,True,False
+WorkOrder,WorkOrderID,WorkOrderClose,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+WorkCenter,WorkCenterID,WorkOrderOperation,WorkCenterID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+WorkOrder,WorkOrderID,WorkOrderOperation,WorkOrderID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False
+WorkOrderOperation,WorkOrderOperationID,WorkOrderOperationSchedule,WorkOrderOperationID,Manufacturing & Production,Manufacturing & Production,False,True,False,True,False

@@ -1,0 +1,204 @@
+Table_Name,Business_Process,Column_Name,Logical_Type,Analytical_Role,Populated_Values,Missing_Values,Exact_Minimum,Exact_Maximum,Negative_Values,Zero_Values,Positive_Values,Invalid_Numeric_Values,Aggregation_Approved,Unit_Of_Measure_Confirmed
+Account,"Finance, Accounting & Corporate Assets",IsActive,BIGINT,Other numeric measure,104,0,0,1,0,8,96,0,False,False
+AttendanceException,"Human Resources, Time & Payroll",MinutesVariance,"DECIMAL(4,1)",Potential time measure,18,0,0.0,120.0,0,15,3,0,False,False
+BillOfMaterial,Manufacturing & Production,StandardBatchQuantity,"DECIMAL(2,1)",Potential quantity measure,83,0,1.0,1.0,0,0,83,0,False,False
+BillOfMaterialLine,Manufacturing & Production,QuantityPerUnit,"DECIMAL(3,2)",Potential quantity measure,300,0,0.83,3.53,0,0,300,0,False,False
+BillOfMaterialLine,Manufacturing & Production,ScrapFactorPct,"DECIMAL(4,4)",Other numeric measure,300,0,0.0001,0.0696,0,0,300,0,False,False
+Budget,"Finance, Accounting & Corporate Assets",FiscalYear,BIGINT,Other numeric measure,1385,0,2024,2027,0,0,1385,0,False,False
+Budget,"Finance, Accounting & Corporate Assets",Month,BIGINT,Other numeric measure,1385,0,1,12,0,0,1385,0,False,False
+Budget,"Finance, Accounting & Corporate Assets",BudgetAmount,"DECIMAL(9,2)",Potential monetary measure,1385,0,1369.27,7472871.35,0,0,1385,0,False,False
+BudgetLine,"Finance, Accounting & Corporate Assets",FiscalYear,BIGINT,Other numeric measure,31426,0,2024,2027,0,0,31426,0,False,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Month,BIGINT,Other numeric measure,31426,0,1,12,0,0,31426,0,False,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Quantity,"DECIMAL(8,2)",Potential quantity measure,29712,1714,2.07,223533.95,0,0,29712,0,False,False
+BudgetLine,"Finance, Accounting & Corporate Assets",UnitAmount,"DECIMAL(7,2)",Potential monetary measure,29712,1714,0.02,20828.1,0,0,29712,0,False,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetAmount,"DECIMAL(11,2)",Potential monetary measure,31426,0,-495125.0,144409199.16,76,0,31350,0,False,False
+CashReceipt,"Finance, Accounting & Corporate Assets",Amount,"DECIMAL(8,2)",Potential monetary measure,7409,0,0.01,106868.74,0,0,7409,0,False,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",AppliedAmount,"DECIMAL(7,2)",Potential monetary measure,27117,0,0.01,44041.68,0,0,27117,0,False,False
+CostCenter,"Finance, Accounting & Corporate Assets",IsActive,BIGINT,Other numeric measure,10,0,1,1,0,0,10,0,False,False
+CreditMemo,"Sales, Customer & Service Management",SubTotal,"DECIMAL(7,2)",Other numeric measure,612,0,8.24,16662.87,0,0,612,0,False,False
+CreditMemo,"Sales, Customer & Service Management",FreightCreditAmount,"DECIMAL(5,2)",Potential monetary measure,612,0,0.0,204.25,0,513,99,0,False,False
+CreditMemo,"Sales, Customer & Service Management",TaxAmount,"DECIMAL(6,2)",Potential monetary measure,612,0,0.6,1083.09,0,0,612,0,False,False
+CreditMemo,"Sales, Customer & Service Management",GrandTotal,"DECIMAL(7,2)",Other numeric measure,612,0,9.83,17745.96,0,0,612,0,False,False
+CreditMemoLine,"Sales, Customer & Service Management",Quantity,"DECIMAL(4,2)",Potential quantity measure,637,0,0.1,18.0,0,0,637,0,False,False
+CreditMemoLine,"Sales, Customer & Service Management",BaseListPrice,"DECIMAL(6,2)",Potential monetary measure,637,0,18.72,1755.65,0,0,637,0,False,False
+CreditMemoLine,"Sales, Customer & Service Management",UnitPrice,"DECIMAL(6,2)",Potential monetary measure,637,0,15.91,1702.98,0,0,637,0,False,False
+CreditMemoLine,"Sales, Customer & Service Management",Discount,"DECIMAL(2,2)",Potential quantity measure,637,0,0.0,0.12,0,584,53,0,False,False
+CreditMemoLine,"Sales, Customer & Service Management",LineTotal,"DECIMAL(7,2)",Other numeric measure,637,0,8.24,16066.3,0,0,637,0,False,False
+Customer,"Sales, Customer & Service Management",CreditLimit,"DECIMAL(8,2)",Potential monetary measure,220,0,7636.62,348394.4,0,0,220,0,False,False
+Customer,"Sales, Customer & Service Management",IsActive,BIGINT,Other numeric measure,220,0,0,1,0,9,211,0,False,False
+CustomerRefund,"Sales, Customer & Service Management",Amount,"DECIMAL(7,2)",Potential monetary measure,222,0,9.83,17745.96,0,0,222,0,False,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",PrincipalAmount,"DECIMAL(7,1)",Potential monetary measure,2,0,280000.0,360000.0,0,0,2,0,False,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",AnnualInterestRate,"DECIMAL(4,4)",Potential rate measure,2,0,0.064,0.0675,0,0,2,0,False,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",TermMonths,BIGINT,Other numeric measure,2,0,48,60,0,0,2,0,False,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",ScheduledPaymentAmount,"DECIMAL(6,2)",Potential monetary measure,2,0,5465.42,8578.95,0,0,2,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentSequence,BIGINT,Potential monetary measure,108,0,1,60,0,0,108,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",BeginningPrincipal,"DECIMAL(8,2)",Other numeric measure,108,0,5436.13,360000.0,0,0,108,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PrincipalAmount,"DECIMAL(6,2)",Potential monetary measure,108,0,3972.09,8531.16,0,0,108,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",InterestAmount,"DECIMAL(6,2)",Potential monetary measure,108,0,28.99,2025.0,0,0,108,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentAmount,"DECIMAL(6,2)",Potential monetary measure,108,0,5465.12,8579.15,0,0,108,0,False,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",EndingPrincipal,"DECIMAL(8,2)",Other numeric measure,108,0,0.0,353446.05,0,2,106,0,False,False
+DemandForecast,"Inventory, Demand & Supply Planning",BaselineForecastQuantity,"DECIMAL(4,2)",Potential quantity measure,66496,0,0.98,41.76,0,0,66496,0,False,False
+DemandForecast,"Inventory, Demand & Supply Planning",ForecastQuantity,"DECIMAL(4,2)",Potential quantity measure,66496,0,0.92,43.84,0,0,66496,0,False,False
+DemandForecast,"Inventory, Demand & Supply Planning",IsCurrent,BIGINT,Other numeric measure,66496,0,1,1,0,0,66496,0,False,False
+DisbursementPayment,Procurement & Accounts Payable,Amount,"DECIMAL(8,2)",Potential monetary measure,40127,0,0.12,220000.0,0,0,40127,0,False,False
+Employee,"Human Resources, Time & Payroll",IsActive,BIGINT,Other numeric measure,120,0,0,1,0,13,107,0,False,False
+Employee,"Human Resources, Time & Payroll",BaseHourlyRate,"DECIMAL(4,2)",Potential time measure,120,0,0.0,32.92,0,44,76,0,False,False
+Employee,"Human Resources, Time & Payroll",BaseAnnualSalary,"DECIMAL(8,2)",Potential monetary measure,120,0,0.0,245047.76,0,76,44,0,False,False
+Employee,"Human Resources, Time & Payroll",StandardHoursPerWeek,"DECIMAL(3,1)",Potential time measure,120,0,40.0,40.0,0,0,120,0,False,False
+Employee,"Human Resources, Time & Payroll",OvertimeEligible,BIGINT,Other numeric measure,120,0,0,1,0,44,76,0,False,False
+Employee,"Human Resources, Time & Payroll",MaxApprovalAmount,"DECIMAL(7,1)",Potential monetary measure,120,0,0.0,250000.0,0,107,13,0,False,False
+EmployeeAbsence,"Human Resources, Time & Payroll",HoursAbsent,"DECIMAL(3,2)",Potential time measure,38,0,8.0,9.1,0,0,38,0,False,False
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",IsPrimary,BIGINT,Other numeric measure,76,0,1,1,0,0,76,0,False,False
+EmployeeShiftRoster,"Human Resources, Time & Payroll",ScheduledHours,"DECIMAL(3,2)",Potential time measure,53002,0,0.01,8.72,0,0,53002,0,False,False
+FixedAsset,"Finance, Accounting & Corporate Assets",UsefulLifeMonths,BIGINT,Other numeric measure,18,0,48,120,0,0,18,0,False,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OriginalCost,"DECIMAL(7,1)",Potential monetary measure,18,0,65000.0,780000.0,0,0,18,0,False,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OpeningAccumulatedDepreciation,"DECIMAL(7,1)",Other numeric measure,18,0,0.0,180000.0,0,6,12,0,False,False
+FixedAsset,"Finance, Accounting & Corporate Assets",ResidualValue,"DECIMAL(1,1)",Potential monetary measure,18,0,0.0,0.0,0,18,0,0,False,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",Amount,"DECIMAL(7,1)",Potential monetary measure,20,0,0.0,780000.0,0,2,18,0,False,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",ProceedsAmount,"DECIMAL(6,1)",Potential monetary measure,20,0,0.0,28000.0,0,19,1,0,False,False
+GLEntry,"Finance, Accounting & Corporate Assets",Debit,"DECIMAL(10,2)",Potential monetary measure,815921,0,0.0,17482550.65,0,424173,391748,0,False,False
+GLEntry,"Finance, Accounting & Corporate Assets",Credit,"DECIMAL(10,2)",Potential monetary measure,815921,0,0.0,10183821.46,0,391876,424045,0,False,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalYear,BIGINT,Other numeric measure,815921,0,2024,2027,0,0,815921,0,False,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalPeriod,BIGINT,Other numeric measure,815921,0,1,12,0,0,815921,0,False,False
+GoodsReceiptLine,Procurement & Accounts Payable,QuantityReceived,"DECIMAL(5,2)",Potential quantity measure,29597,0,0.01,684.0,0,0,29597,0,False,False
+GoodsReceiptLine,Procurement & Accounts Payable,ExtendedStandardCost,"DECIMAL(8,2)",Potential monetary measure,29597,0,0.12,360000.0,0,0,29597,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",SafetyStockQuantity,"DECIMAL(4,1)",Potential quantity measure,478,0,8.0,420.0,0,0,478,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",ReorderPointQuantity,"DECIMAL(5,2)",Potential quantity measure,478,0,10.8,567.0,0,0,478,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",ReorderQuantity,"DECIMAL(5,2)",Potential quantity measure,478,0,8.0,684.0,0,0,478,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",TargetDaysSupply,BIGINT,Potential time measure,478,0,12,28,0,0,478,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",PlanningLeadTimeDays,BIGINT,Potential time measure,478,0,9,28,0,0,478,0,False,False
+InventoryPolicy,"Inventory, Demand & Supply Planning",IsActive,BIGINT,Other numeric measure,478,0,0,1,0,3,475,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardCost,"DECIMAL(7,2)",Potential monetary measure,266,0,0.0,30000.0,0,4,262,0,False,False
+Item,"Inventory, Demand & Supply Planning",ListPrice,"DECIMAL(6,2)",Potential monetary measure,223,43,18.72,1762.44,0,0,223,0,False,False
+Item,"Inventory, Demand & Supply Planning",ProductionLeadTimeDays,BIGINT,Potential time measure,266,0,0,10,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardLaborHoursPerUnit,"DECIMAL(3,2)",Potential time measure,266,0,0.0,2.14,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardDirectLaborCost,"DECIMAL(4,2)",Potential monetary measure,266,0,0.0,65.97,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardVariableOverheadCost,"DECIMAL(4,2)",Potential monetary measure,266,0,0.0,25.6,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardFixedOverheadCost,"DECIMAL(4,2)",Potential monetary measure,266,0,0.0,23.25,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",StandardConversionCost,"DECIMAL(5,2)",Potential monetary measure,266,0,0.0,112.43,0,178,88,0,False,False
+Item,"Inventory, Demand & Supply Planning",IsActive,BIGINT,Other numeric measure,266,0,0,1,0,15,251,0,False,False
+JournalEntry,"Finance, Accounting & Corporate Assets",TotalAmount,"DECIMAL(10,2)",Potential monetary measure,851,0,4.44,29973822.48,0,0,851,0,False,False
+LaborTimeEntry,Manufacturing & Production,RegularHours,"DECIMAL(3,2)",Potential time measure,68859,0,0.0,8.25,0,1800,67059,0,False,False
+LaborTimeEntry,Manufacturing & Production,OvertimeHours,"DECIMAL(3,2)",Potential time measure,68859,0,0.0,4.5,0,43794,25065,0,False,False
+LaborTimeEntry,Manufacturing & Production,HourlyRateUsed,"DECIMAL(4,2)",Potential time measure,68859,0,20.03,32.92,0,0,68859,0,False,False
+LaborTimeEntry,Manufacturing & Production,ExtendedLaborCost,"DECIMAL(5,2)",Potential monetary measure,68859,0,0.22,485.57,0,0,68859,0,False,False
+MaterialIssueLine,Manufacturing & Production,QuantityIssued,"DECIMAL(5,2)",Potential quantity measure,70126,0,0.01,118.32,0,0,70126,0,False,False
+MaterialIssueLine,Manufacturing & Production,ExtendedStandardCost,"DECIMAL(6,2)",Potential monetary measure,70126,0,0.02,6352.6,0,0,70126,0,False,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",GrossRequirementQuantity,"DECIMAL(5,2)",Potential quantity measure,53852,0,0.01,121.89,0,0,53852,0,False,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ScheduledSupplyQuantity,"DECIMAL(6,2)",Potential quantity measure,53852,0,0.0,1254.0,0,52216,1636,0,False,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",ProjectedAvailableQuantity,"DECIMAL(8,2)",Potential quantity measure,53852,0,0.0,123463.08,0,180,53672,0,False,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",NetRequirementQuantity,"DECIMAL(5,2)",Potential quantity measure,53852,0,0.0,429.07,0,52896,956,0,False,False
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",RecommendedOrderQuantity,"DECIMAL(5,2)",Potential quantity measure,53852,0,0.0,684.0,0,52896,956,0,False,False
+OvertimeApproval,"Human Resources, Time & Payroll",RequestedHours,"DECIMAL(3,2)",Potential time measure,18145,0,0.51,4.5,0,0,18145,0,False,False
+OvertimeApproval,"Human Resources, Time & Payroll",ApprovedHours,"DECIMAL(3,2)",Potential time measure,18145,0,0.51,4.5,0,0,18145,0,False,False
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",Amount,"DECIMAL(7,2)",Potential monetary measure,231,0,9603.91,39521.23,0,0,231,0,False,False
+PayrollPeriod,"Human Resources, Time & Payroll",FiscalYear,BIGINT,Other numeric measure,79,0,2024,2027,0,0,79,0,False,False
+PayrollPeriod,"Human Resources, Time & Payroll",FiscalPeriod,BIGINT,Other numeric measure,79,0,1,12,0,0,79,0,False,False
+PayrollRegister,"Human Resources, Time & Payroll",GrossPay,"DECIMAL(6,2)",Other numeric measure,8197,0,0.0,9424.91,0,64,8133,0,False,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployeeWithholdings,"DECIMAL(6,2)",Other numeric measure,8197,0,0.0,1560.51,0,64,8133,0,False,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployerPayrollTax,"DECIMAL(5,2)",Potential monetary measure,8197,0,0.0,721.01,0,64,8133,0,False,False
+PayrollRegister,"Human Resources, Time & Payroll",EmployerBenefits,"DECIMAL(5,2)",Other numeric measure,8197,0,0.0,595.13,0,64,8133,0,False,False
+PayrollRegister,"Human Resources, Time & Payroll",NetPay,"DECIMAL(6,2)",Other numeric measure,8197,0,0.0,7971.1,0,64,8133,0,False,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Hours,"DECIMAL(3,2)",Potential time measure,92124,35448,0.01,8.25,0,0,92124,0,False,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Rate,"DECIMAL(4,2)",Potential rate measure,92124,35448,20.03,49.38,0,0,92124,0,False,False
+PayrollRegisterLine,"Human Resources, Time & Payroll",Amount,"DECIMAL(6,2)",Potential monetary measure,127572,0,0.0,9424.91,0,256,127316,0,False,False
+PriceListLine,"Sales, Customer & Service Management",MinimumQuantity,BIGINT,Potential quantity measure,2346,0,1,10,0,0,2346,0,False,False
+PriceListLine,"Sales, Customer & Service Management",UnitPrice,"DECIMAL(6,2)",Potential monetary measure,2346,0,15.72,1709.57,0,0,2346,0,False,False
+PriceListLine,"Sales, Customer & Service Management",MinimumUnitPrice,"DECIMAL(6,2)",Potential monetary measure,2346,0,15.35,1621.44,0,0,2346,0,False,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ReferenceUnitPrice,"DECIMAL(6,2)",Potential monetary measure,412,0,16.85,1586.2,0,0,412,0,False,False
+PriceOverrideApproval,"Sales, Customer & Service Management",RequestedUnitPrice,"DECIMAL(6,2)",Potential monetary measure,412,0,14.93,1406.43,0,0,412,0,False,False
+PriceOverrideApproval,"Sales, Customer & Service Management",ApprovedUnitPrice,"DECIMAL(6,2)",Potential monetary measure,412,0,15.41,1450.84,0,0,412,0,False,False
+ProductionCompletionLine,Manufacturing & Production,QuantityCompleted,"DECIMAL(4,2)",Potential quantity measure,17352,0,0.01,41.74,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardMaterialCost,"DECIMAL(7,2)",Potential monetary measure,17352,0,0.58,13245.25,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardDirectLaborCost,"DECIMAL(6,2)",Potential monetary measure,17352,0,0.17,1833.52,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardVariableOverheadCost,"DECIMAL(5,2)",Potential monetary measure,17352,0,0.05,614.08,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardFixedOverheadCost,"DECIMAL(5,2)",Potential monetary measure,17352,0,0.04,580.96,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardConversionCost,"DECIMAL(6,2)",Potential monetary measure,17352,0,0.27,2906.05,0,0,17352,0,False,False
+ProductionCompletionLine,Manufacturing & Production,ExtendedStandardTotalCost,"DECIMAL(7,2)",Potential monetary measure,17352,0,1.0,14658.96,0,0,17352,0,False,False
+PromotionProgram,"Sales, Customer & Service Management",DiscountPct,"DECIMAL(2,2)",Potential quantity measure,9,0,0.08,0.12,0,0,9,0,False,False
+PurchaseInvoice,Procurement & Accounts Payable,SubTotal,"DECIMAL(8,2)",Other numeric measure,40204,0,0.12,360000.0,0,0,40204,0,False,False
+PurchaseInvoice,Procurement & Accounts Payable,TaxAmount,"DECIMAL(5,2)",Potential monetary measure,40204,0,0.0,534.39,0,32285,7919,0,False,False
+PurchaseInvoice,Procurement & Accounts Payable,GrandTotal,"DECIMAL(8,2)",Other numeric measure,40204,0,0.12,360000.0,0,0,40204,0,False,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,Quantity,"DECIMAL(5,2)",Potential quantity measure,40648,0,0.01,684.0,0,0,40648,0,False,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,UnitCost,"DECIMAL(8,2)",Potential monetary measure,40648,0,1.66,360000.0,0,0,40648,0,False,False
+PurchaseInvoiceLine,Procurement & Accounts Payable,LineTotal,"DECIMAL(8,2)",Other numeric measure,40648,0,0.12,360000.0,0,0,40648,0,False,False
+PurchaseOrder,Procurement & Accounts Payable,OrderTotal,"DECIMAL(8,2)",Other numeric measure,18832,0,0.12,360000.0,0,0,18832,0,False,False
+PurchaseOrderLine,Procurement & Accounts Payable,Quantity,"DECIMAL(5,2)",Potential quantity measure,24842,0,0.01,684.0,0,0,24842,0,False,False
+PurchaseOrderLine,Procurement & Accounts Payable,UnitCost,"DECIMAL(8,2)",Potential monetary measure,24842,0,1.67,360000.0,0,0,24842,0,False,False
+PurchaseOrderLine,Procurement & Accounts Payable,LineTotal,"DECIMAL(8,2)",Other numeric measure,24842,0,0.12,360000.0,0,0,24842,0,False,False
+PurchaseRequisition,Procurement & Accounts Payable,Quantity,"DECIMAL(5,2)",Potential quantity measure,25364,0,0.01,684.0,0,0,25364,0,False,False
+PurchaseRequisition,Procurement & Accounts Payable,EstimatedUnitCost,"DECIMAL(8,2)",Potential monetary measure,25364,0,1.7,360000.0,0,0,25364,0,False,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",PlannedLoadHours,"DECIMAL(4,2)",Potential time measure,55051,0,0.09,32.35,0,0,55051,0,False,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",AvailableHours,"DECIMAL(6,2)",Potential time measure,55051,0,54.88,1097.6,0,0,55051,0,False,False
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",UtilizationPct,"DECIMAL(5,4)",Other numeric measure,55051,0,0.0004,1.4293,0,0,55051,0,False,False
+RoutingOperation,Manufacturing & Production,OperationSequence,BIGINT,Potential rate measure,310,0,1,4,0,0,310,0,False,False
+RoutingOperation,Manufacturing & Production,StandardSetupHours,"DECIMAL(2,2)",Potential time measure,310,0,0.08,0.7,0,0,310,0,False,False
+RoutingOperation,Manufacturing & Production,StandardRunHoursPerUnit,"DECIMAL(2,2)",Potential time measure,310,0,0.04,0.94,0,0,310,0,False,False
+RoutingOperation,Manufacturing & Production,StandardQueueDays,BIGINT,Potential time measure,310,0,0,2,0,109,201,0,False,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionBaseAmount,"DECIMAL(7,2)",Potential monetary measure,27933,0,1.82,30342.9,0,0,27933,0,False,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionRatePct,"DECIMAL(3,3)",Potential rate measure,27933,0,0.015,0.04,0,0,27933,0,False,False
+SalesCommissionAccrual,"Sales, Customer & Service Management",CommissionAmount,"DECIMAL(6,2)",Potential monetary measure,27933,0,0.05,1213.72,0,0,27933,0,False,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionBaseReductionAmount,"DECIMAL(7,2)",Potential monetary measure,637,0,8.24,16066.3,0,0,637,0,False,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionRatePct,"DECIMAL(3,3)",Potential rate measure,637,0,0.015,0.03,0,0,637,0,False,False
+SalesCommissionAdjustment,"Sales, Customer & Service Management",CommissionAdjustmentAmount,"DECIMAL(5,2)",Potential monetary measure,637,0,0.25,321.33,0,0,637,0,False,False
+SalesCommissionPayment,"Sales, Customer & Service Management",GrossAccrualAmount,"DECIMAL(7,2)",Potential monetary measure,196,0,1532.55,32836.9,0,0,196,0,False,False
+SalesCommissionPayment,"Sales, Customer & Service Management",AdjustmentAmount,"DECIMAL(5,2)",Potential monetary measure,196,0,0.0,401.98,0,17,179,0,False,False
+SalesCommissionPayment,"Sales, Customer & Service Management",NetPaymentAmount,"DECIMAL(7,2)",Potential monetary measure,196,0,1532.55,32648.42,0,0,196,0,False,False
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",Amount,"DECIMAL(5,2)",Potential monetary measure,27795,0,-321.33,592.12,619,0,27176,0,False,False
+SalesCommissionRate,"Sales, Customer & Service Management",RatePct,"DECIMAL(3,3)",Potential rate measure,8,0,0.015,0.04,0,0,8,0,False,False
+SalesInvoice,"Sales, Customer & Service Management",SubTotal,"DECIMAL(7,2)",Other numeric measure,20914,0,1.82,49358.52,0,0,20914,0,False,False
+SalesInvoice,"Sales, Customer & Service Management",FreightAmount,"DECIMAL(5,2)",Potential monetary measure,20914,0,0.0,846.0,0,16232,4682,0,False,False
+SalesInvoice,"Sales, Customer & Service Management",TaxAmount,"DECIMAL(6,2)",Potential monetary measure,20914,0,0.13,3208.3,0,0,20914,0,False,False
+SalesInvoice,"Sales, Customer & Service Management",GrandTotal,"DECIMAL(7,2)",Other numeric measure,20914,0,2.17,52566.82,0,0,20914,0,False,False
+SalesInvoiceLine,"Sales, Customer & Service Management",Quantity,"DECIMAL(5,2)",Potential quantity measure,27933,0,0.01,144.49,0,0,27933,0,False,False
+SalesInvoiceLine,"Sales, Customer & Service Management",BaseListPrice,"DECIMAL(6,2)",Potential monetary measure,27933,0,18.72,1762.44,0,0,27933,0,False,False
+SalesInvoiceLine,"Sales, Customer & Service Management",UnitPrice,"DECIMAL(6,2)",Potential monetary measure,27933,0,15.41,1709.57,0,0,27933,0,False,False
+SalesInvoiceLine,"Sales, Customer & Service Management",Discount,"DECIMAL(2,2)",Potential quantity measure,27933,0,0.0,0.12,0,25825,2108,0,False,False
+SalesInvoiceLine,"Sales, Customer & Service Management",LineTotal,"DECIMAL(7,2)",Other numeric measure,27933,0,1.82,30342.9,0,0,27933,0,False,False
+SalesOrder,"Sales, Customer & Service Management",OrderTotal,"DECIMAL(7,2)",Other numeric measure,5819,0,108.36,61044.76,0,0,5819,0,False,False
+SalesOrderLine,"Sales, Customer & Service Management",Quantity,"DECIMAL(5,2)",Potential quantity measure,22269,0,1.01,155.62,0,0,22269,0,False,False
+SalesOrderLine,"Sales, Customer & Service Management",BaseListPrice,"DECIMAL(6,2)",Potential monetary measure,22269,0,18.72,1762.44,0,0,22269,0,False,False
+SalesOrderLine,"Sales, Customer & Service Management",UnitPrice,"DECIMAL(6,2)",Potential monetary measure,22269,0,15.41,1709.57,0,0,22269,0,False,False
+SalesOrderLine,"Sales, Customer & Service Management",Discount,"DECIMAL(2,2)",Potential quantity measure,22269,0,0.0,0.12,0,20619,1650,0,False,False
+SalesOrderLine,"Sales, Customer & Service Management",LineTotal,"DECIMAL(7,2)",Other numeric measure,22269,0,29.27,30620.1,0,0,22269,0,False,False
+SalesReturnLine,"Sales, Customer & Service Management",QuantityReturned,"DECIMAL(4,2)",Potential quantity measure,637,0,0.1,18.0,0,0,637,0,False,False
+SalesReturnLine,"Sales, Customer & Service Management",ExtendedStandardCost,"DECIMAL(6,2)",Potential monetary measure,637,0,1.14,9210.3,0,0,637,0,False,False
+ServiceBillingLine,"Sales, Customer & Service Management",BilledHours,"DECIMAL(5,2)",Potential time measure,439,0,25.06,144.49,0,0,439,0,False,False
+ServiceBillingLine,"Sales, Customer & Service Management",HourlyRate,"DECIMAL(4,1)",Potential time measure,439,0,145.0,210.0,0,0,439,0,False,False
+ServiceBillingLine,"Sales, Customer & Service Management",LineAmount,"DECIMAL(7,2)",Potential monetary measure,439,0,3948.35,30342.9,0,0,439,0,False,False
+ServiceEngagement,"Sales, Customer & Service Management",PlannedHours,"DECIMAL(5,2)",Potential time measure,239,0,25.06,155.62,0,0,239,0,False,False
+ServiceEngagement,"Sales, Customer & Service Management",HourlyRate,"DECIMAL(4,1)",Potential time measure,239,0,145.0,210.0,0,0,239,0,False,False
+ServiceEngagementAssignment,"Sales, Customer & Service Management",AssignedHours,"DECIMAL(5,2)",Potential time measure,561,0,0.14,142.06,0,0,561,0,False,False
+ServiceTimeEntry,"Sales, Customer & Service Management",BillableHours,"DECIMAL(4,2)",Potential time measure,2872,0,0.0,49.12,0,3,2869,0,False,False
+ServiceTimeEntry,"Sales, Customer & Service Management",NonBillableHours,"DECIMAL(3,2)",Potential time measure,2872,0,0.0,3.57,0,84,2788,0,False,False
+ServiceTimeEntry,"Sales, Customer & Service Management",CostRateUsed,"DECIMAL(4,2)",Potential monetary measure,2872,0,26.77,60.94,0,0,2872,0,False,False
+ServiceTimeEntry,"Sales, Customer & Service Management",ExtendedCost,"DECIMAL(6,2)",Potential monetary measure,2872,0,0.0,2098.16,0,1,2871,0,False,False
+ShiftDefinition,"Human Resources, Time & Payroll",StandardBreakMinutes,BIGINT,Potential time measure,4,0,30,30,0,0,4,0,False,False
+ShiftDefinition,"Human Resources, Time & Payroll",IsOvernight,BIGINT,Other numeric measure,4,0,0,0,0,4,0,0,False,False
+ShiftDefinition,"Human Resources, Time & Payroll",IsActive,BIGINT,Other numeric measure,4,0,1,1,0,0,4,0,False,False
+Shipment,"Sales, Customer & Service Management",FreightCost,"DECIMAL(5,2)",Potential monetary measure,9707,0,23.24,873.95,0,0,9707,0,False,False
+Shipment,"Sales, Customer & Service Management",BillableFreightAmount,"DECIMAL(5,2)",Potential monetary measure,9707,0,0.0,846.0,0,5024,4683,0,False,False
+ShipmentLine,"Sales, Customer & Service Management",QuantityShipped,"DECIMAL(4,2)",Potential quantity measure,27503,0,0.01,18.0,0,0,27503,0,False,False
+ShipmentLine,"Sales, Customer & Service Management",ExtendedStandardCost,"DECIMAL(7,2)",Potential monetary measure,27503,0,0.79,13227.79,0,0,27503,0,False,False
+Supplier,Procurement & Accounts Payable,IsApproved,BIGINT,Other numeric measure,110,0,0,1,0,7,103,0,False,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",GrossRequirementQuantity,"DECIMAL(5,2)",Potential quantity measure,18732,0,0.0,119.14,0,4,18728,0,False,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",ProjectedAvailableQuantity,"DECIMAL(5,2)",Potential quantity measure,18732,0,0.0,419.89,0,9708,9024,0,False,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",NetRequirementQuantity,"DECIMAL(5,2)",Potential quantity measure,18732,0,0.01,429.07,0,0,18732,0,False,False
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",RecommendedOrderQuantity,"DECIMAL(5,2)",Potential quantity measure,18732,0,0.01,684.0,0,0,18732,0,False,False
+TimeClockEntry,"Human Resources, Time & Payroll",BreakMinutes,BIGINT,Potential time measure,52967,0,0,30,0,23364,29603,0,False,False
+TimeClockEntry,"Human Resources, Time & Payroll",RegularHours,"DECIMAL(3,2)",Potential time measure,52967,0,0.01,8.25,0,0,52967,0,False,False
+TimeClockEntry,"Human Resources, Time & Payroll",OvertimeHours,"DECIMAL(3,2)",Potential time measure,52967,0,0.0,4.5,0,29699,23268,0,False,False
+WorkCenter,Manufacturing & Production,NominalDailyCapacityHours,"DECIMAL(5,2)",Potential time measure,5,0,15.68,219.52,0,0,5,0,False,False
+WorkCenter,Manufacturing & Production,IsActive,BIGINT,Other numeric measure,5,0,1,1,0,0,5,0,False,False
+WorkCenterCalendar,Manufacturing & Production,IsWorkingDay,BIGINT,Other numeric measure,5900,0,0,1,0,1770,4130,0,False,False
+WorkCenterCalendar,Manufacturing & Production,AvailableHours,"DECIMAL(5,2)",Potential time measure,5900,0,0.0,219.52,0,1770,4130,0,False,False
+WorkOrder,Manufacturing & Production,PlannedQuantity,"DECIMAL(4,2)",Potential quantity measure,13668,0,0.01,46.9,0,0,13668,0,False,False
+WorkOrderClose,Manufacturing & Production,MaterialVarianceAmount,"DECIMAL(5,2)",Potential monetary measure,12998,0,-114.48,647.23,2481,12,10505,0,False,False
+WorkOrderClose,Manufacturing & Production,DirectLaborVarianceAmount,"DECIMAL(6,2)",Potential monetary measure,12998,0,-1283.79,667.28,5514,5,7479,0,False,False
+WorkOrderClose,Manufacturing & Production,OverheadVarianceAmount,"DECIMAL(6,2)",Potential monetary measure,12998,0,-953.57,4702.69,1956,0,11042,0,False,False
+WorkOrderClose,Manufacturing & Production,ConversionVarianceAmount,"DECIMAL(6,2)",Potential monetary measure,12998,0,-2237.36,4816.15,2173,1,10824,0,False,False
+WorkOrderClose,Manufacturing & Production,TotalVarianceAmount,"DECIMAL(6,2)",Potential monetary measure,12998,0,-2279.78,5463.38,2151,0,10847,0,False,False
+WorkOrderOperation,Manufacturing & Production,OperationSequence,BIGINT,Potential rate measure,50969,0,1,4,0,0,50969,0,False,False
+WorkOrderOperation,Manufacturing & Production,PlannedQuantity,"DECIMAL(4,2)",Potential quantity measure,50969,0,0.01,46.9,0,0,50969,0,False,False
+WorkOrderOperation,Manufacturing & Production,PlannedLoadHours,"DECIMAL(4,2)",Potential time measure,50969,0,0.09,32.35,0,0,50969,0,False,False
+WorkOrderOperationSchedule,Manufacturing & Production,ScheduledHours,"DECIMAL(5,2)",Potential time measure,52004,0,0.01,220.52,0,0,52004,0,False,False

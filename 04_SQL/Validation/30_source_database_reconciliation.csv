@@ -1,0 +1,83 @@
+Table_Name,Business_Process,Source_Records,Database_Records,Matched_Records,Missing_Database_Records,Unexpected_Database_Records,Duplicate_Source_Keys,Column_Count,Source_Cells_Assessed,Matched_Cells_Compared,Source_Missing_Cells,Database_NULL_Cells,Value_Mismatches,Storage_Type_Mismatches,Missing_Position_Mismatches,Numeric_Mismatches,Invalid_Temporal_Values,Table_Reconciliation_Passed
+Account,"Finance, Accounting & Corporate Assets",104,104,104,0,0,0,8,832,832,8,8,0,0,0,0,0,True
+AttendanceException,"Human Resources, Time & Payroll",18,18,18,0,0,0,13,234,234,45,45,0,0,0,0,0,True
+BillOfMaterial,Manufacturing & Production,83,83,83,0,0,0,7,581,581,83,83,0,0,0,0,0,True
+BillOfMaterialLine,Manufacturing & Production,300,300,300,0,0,0,6,1800,1800,0,0,0,0,0,0,0,True
+Budget,"Finance, Accounting & Corporate Assets",1385,1385,1385,0,0,0,8,11080,11080,0,0,0,0,0,0,0,True
+BudgetLine,"Finance, Accounting & Corporate Assets",31426,31426,31426,0,0,0,14,439964,439964,10209,10209,0,0,0,0,0,True
+CashReceipt,"Finance, Accounting & Corporate Assets",7409,7409,7409,0,0,0,10,74090,74090,6878,6878,0,0,0,0,0,True
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",27117,27117,27117,0,0,0,6,162702,162702,0,0,0,0,0,0,0,True
+CostCenter,"Finance, Accounting & Corporate Assets",10,10,10,0,0,0,5,50,50,10,10,0,0,0,0,0,True
+CreditMemo,"Sales, Customer & Service Management",612,612,612,0,0,0,14,8568,8568,0,0,0,0,0,0,0,True
+CreditMemoLine,"Sales, Customer & Service Management",637,637,637,0,0,0,14,8918,8918,1205,1205,0,0,0,0,0,True
+Customer,"Sales, Customer & Service Management",220,220,220,0,0,0,18,3960,3960,0,0,0,0,0,0,0,True
+CustomerRefund,"Sales, Customer & Service Management",222,222,222,0,0,0,10,2220,2220,0,0,0,0,0,0,0,True
+DebtAgreement,"Finance, Accounting & Corporate Assets",2,2,2,0,0,0,12,24,24,0,0,0,0,0,0,0,True
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",108,108,108,0,0,0,11,1188,1188,68,68,0,0,0,0,0,True
+DemandForecast,"Inventory, Demand & Supply Planning",66496,66496,66496,0,0,0,13,864448,864448,6,6,0,0,0,0,0,True
+DisbursementPayment,Procurement & Accounts Payable,40127,40127,40127,0,0,0,10,401270,401270,27997,27997,0,0,0,0,0,True
+Employee,"Human Resources, Time & Payroll",120,120,120,0,0,0,25,3000,3000,215,215,0,0,0,0,0,True
+EmployeeAbsence,"Human Resources, Time & Payroll",38,38,38,0,0,0,11,418,418,0,0,0,0,0,0,0,True
+EmployeeShiftAssignment,"Human Resources, Time & Payroll",76,76,76,0,0,0,7,532,532,12,12,0,0,0,0,0,True
+EmployeeShiftRoster,"Human Resources, Time & Payroll",53002,53002,53002,0,0,0,11,583022,583022,6075,6075,0,0,0,0,0,True
+FixedAsset,"Finance, Accounting & Corporate Assets",18,18,18,0,0,0,19,342,342,27,27,0,0,0,0,0,True
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",20,20,20,0,0,0,16,320,320,120,120,0,0,0,0,0,True
+GLEntry,"Finance, Accounting & Corporate Assets",815921,815921,815921,0,0,0,16,13054736,13054736,457349,457349,0,0,0,0,0,True
+GoodsReceipt,Procurement & Accounts Payable,27683,27683,27683,0,0,0,7,193781,193781,0,0,0,0,0,0,0,True
+GoodsReceiptLine,Procurement & Accounts Payable,29597,29597,29597,0,0,0,7,207179,207179,0,0,0,0,0,0,0,True
+InventoryPolicy,"Inventory, Demand & Supply Planning",478,478,478,0,0,0,15,7170,7170,0,0,0,0,0,0,0,True
+Item,"Inventory, Demand & Supply Planning",266,266,266,0,0,0,30,7980,7980,949,949,0,0,0,0,0,True
+JournalEntry,"Finance, Accounting & Corporate Assets",851,851,851,0,0,0,11,9361,9361,702,702,0,0,0,0,0,True
+LaborTimeEntry,Manufacturing & Production,68859,68859,68859,0,0,0,14,964026,964026,35487,35487,0,0,0,0,0,True
+MaterialIssue,Manufacturing & Production,19240,19240,19240,0,0,0,7,134680,134680,0,0,0,0,0,0,0,True
+MaterialIssueLine,Manufacturing & Production,70126,70126,70126,0,0,0,7,490882,490882,0,0,0,0,0,0,0,True
+MaterialRequirementPlan,"Inventory, Demand & Supply Planning",53852,53852,53852,0,0,0,12,646224,646224,0,0,0,0,0,0,0,True
+OvertimeApproval,"Human Resources, Time & Payroll",18145,18145,18145,0,0,0,14,254030,254030,30015,30015,0,0,0,0,0,True
+PayrollLiabilityRemittance,"Human Resources, Time & Payroll",231,231,231,0,0,0,9,2079,2079,0,0,0,0,0,0,0,True
+PayrollPayment,"Human Resources, Time & Payroll",8194,8194,8194,0,0,0,7,57358,57358,0,0,0,0,0,0,0,True
+PayrollPeriod,"Human Resources, Time & Payroll",79,79,79,0,0,0,8,632,632,0,0,0,0,0,0,0,True
+PayrollRegister,"Human Resources, Time & Payroll",8197,8197,8197,0,0,0,12,98364,98364,0,0,0,0,0,0,0,True
+PayrollRegisterLine,"Human Resources, Time & Payroll",127572,127572,127572,0,0,0,9,1148148,1148148,172853,172853,0,0,0,0,0,True
+PriceList,"Sales, Customer & Service Management",14,14,14,0,0,0,11,154,154,7,7,0,0,0,0,0,True
+PriceListLine,"Sales, Customer & Service Management",2346,2346,2346,0,0,0,7,16422,16422,0,0,0,0,0,0,0,True
+PriceOverrideApproval,"Sales, Customer & Service Management",412,412,412,0,0,0,13,5356,5356,6,6,0,0,0,0,0,True
+ProductionCompletion,Manufacturing & Production,17352,17352,17352,0,0,0,7,121464,121464,0,0,0,0,0,0,0,True
+ProductionCompletionLine,Manufacturing & Production,17352,17352,17352,0,0,0,11,190872,190872,0,0,0,0,0,0,0,True
+PromotionProgram,"Sales, Customer & Service Management",9,9,9,0,0,0,13,117,117,18,18,0,0,0,0,0,True
+PurchaseInvoice,Procurement & Accounts Payable,40204,40204,40204,0,0,0,13,522652,522652,355,355,0,0,0,0,0,True
+PurchaseInvoiceLine,Procurement & Accounts Payable,40648,40648,40648,0,0,0,10,406480,406480,41003,41003,0,0,0,0,0,True
+PurchaseOrder,Procurement & Accounts Payable,18832,18832,18832,0,0,0,10,188320,188320,4408,4408,0,0,0,0,0,True
+PurchaseOrderLine,Procurement & Accounts Payable,24842,24842,24842,0,0,0,8,198736,198736,0,0,0,0,0,0,0,True
+PurchaseRequisition,Procurement & Accounts Payable,25364,25364,25364,0,0,0,13,329732,329732,21458,21458,0,0,0,0,0,True
+RoughCutCapacityPlan,"Inventory, Demand & Supply Planning",55051,55051,55051,0,0,0,10,550510,550510,0,0,0,0,0,0,0,True
+Routing,Manufacturing & Production,83,83,83,0,0,0,6,498,498,83,83,0,0,0,0,0,True
+RoutingOperation,Manufacturing & Production,310,310,310,0,0,0,9,2790,2790,0,0,0,0,0,0,0,True
+SalesCommissionAccrual,"Sales, Customer & Service Management",27933,27933,27933,0,0,0,17,474861,474861,0,0,0,0,0,0,0,True
+SalesCommissionAdjustment,"Sales, Customer & Service Management",637,637,637,0,0,0,17,10829,10829,0,0,0,0,0,0,0,True
+SalesCommissionPayment,"Sales, Customer & Service Management",196,196,196,0,0,0,14,2744,2744,0,0,0,0,0,0,0,True
+SalesCommissionPaymentLine,"Sales, Customer & Service Management",27795,27795,27795,0,0,0,7,194565,194565,0,0,0,0,0,0,0,True
+SalesCommissionRate,"Sales, Customer & Service Management",8,8,8,0,0,0,9,72,72,0,0,0,0,0,0,0,True
+SalesInvoice,"Sales, Customer & Service Management",20914,20914,20914,0,0,0,12,250968,250968,911,911,0,0,0,0,0,True
+SalesInvoiceLine,"Sales, Customer & Service Management",27933,27933,27933,0,0,0,15,418995,418995,54122,54122,0,0,0,0,0,True
+SalesOrder,"Sales, Customer & Service Management",5819,5819,5819,0,0,0,11,64009,64009,5580,5580,0,0,0,0,0,True
+SalesOrderLine,"Sales, Customer & Service Management",22269,22269,22269,0,0,0,13,289497,289497,42718,42718,0,0,0,0,0,True
+SalesReturn,"Sales, Customer & Service Management",612,612,612,0,0,0,9,5508,5508,0,0,0,0,0,0,0,True
+SalesReturnLine,"Sales, Customer & Service Management",637,637,637,0,0,0,7,4459,4459,0,0,0,0,0,0,0,True
+ServiceBillingLine,"Sales, Customer & Service Management",439,439,439,0,0,0,9,3951,3951,0,0,0,0,0,0,0,True
+ServiceEngagement,"Sales, Customer & Service Management",239,239,239,0,0,0,12,2868,2868,0,0,0,0,0,0,0,True
+ServiceEngagementAssignment,"Sales, Customer & Service Management",561,561,561,0,0,0,6,3366,3366,0,0,0,0,0,0,0,True
+ServiceTimeEntry,"Sales, Customer & Service Management",2872,2872,2872,0,0,0,12,34464,34464,0,0,0,0,0,0,0,True
+ShiftDefinition,"Human Resources, Time & Payroll",4,4,4,0,0,0,11,44,44,2,2,0,0,0,0,0,True
+Shipment,"Sales, Customer & Service Management",9707,9707,9707,0,0,0,11,106777,106777,392,392,0,0,0,0,0,True
+ShipmentLine,"Sales, Customer & Service Management",27503,27503,27503,0,0,0,7,192521,192521,0,0,0,0,0,0,0,True
+Supplier,Procurement & Accounts Payable,110,110,110,0,0,0,17,1870,1870,0,0,0,0,0,0,0,True
+SupplyPlanRecommendation,"Inventory, Demand & Supply Planning",18732,18732,18732,0,0,0,20,374640,374640,2298,2298,0,0,0,0,0,True
+TimeClockEntry,"Human Resources, Time & Payroll",52967,52967,52967,0,0,0,18,953406,953406,96651,96651,0,0,0,0,0,True
+TimeClockPunch,"Human Resources, Time & Payroll",165137,165137,165137,0,0,0,11,1816507,1816507,23966,23966,0,0,0,0,0,True
+Warehouse,"Inventory, Demand & Supply Planning",2,2,2,0,0,0,6,12,12,0,0,0,0,0,0,0,True
+WorkCenter,Manufacturing & Production,5,5,5,0,0,0,8,40,40,0,0,0,0,0,0,0,True
+WorkCenterCalendar,Manufacturing & Production,5900,5900,5900,0,0,0,6,35400,35400,0,0,0,0,0,0,0,True
+WorkOrder,Manufacturing & Production,13668,13668,13668,0,0,0,16,218688,218688,1928,1928,0,0,0,0,0,True
+WorkOrderClose,Manufacturing & Production,12998,12998,12998,0,0,0,10,129980,129980,0,0,0,0,0,0,0,True
+WorkOrderOperation,Manufacturing & Production,50969,50969,50969,0,0,0,12,611628,611628,4053,4053,0,0,0,0,0,True
+WorkOrderOperationSchedule,Manufacturing & Production,52004,52004,52004,0,0,0,5,260020,260020,0,0,0,0,0,0,0,True
