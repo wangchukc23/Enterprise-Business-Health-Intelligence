@@ -1,0 +1,13 @@
+﻿Department,Feature,Missing,TrainingMissing
+prc,calendar_month,0,0
+prc,weekday,0,0
+prc,elapsed_days,0,0
+prc,entity_prior_completed,0,0
+prc,entity_prior_mean_target,284,284
+prc,entity_history_missing,0,0
+mfg,calendar_month,0,0
+mfg,weekday,0,0
+mfg,elapsed_days,0,0
+mfg,entity_prior_completed,0,0
+mfg,entity_prior_mean_target,405,389
+mfg,entity_history_missing,0,0

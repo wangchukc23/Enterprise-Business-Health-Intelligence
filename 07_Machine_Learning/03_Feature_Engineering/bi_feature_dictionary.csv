@@ -1,0 +1,13 @@
+﻿Department,Feature,Role,Definition,AsOfVerified,Approved
+prc,calendar_month,candidate,Month of recorded start,FALSE,FALSE
+prc,weekday,candidate,Monday=0,FALSE,FALSE
+prc,elapsed_days,candidate,Days since 2024-01-01,FALSE,FALSE
+prc,entity_prior_completed,candidate,Earlier eligible completed outcomes for snapshot entity,FALSE,FALSE
+prc,entity_prior_mean_target,candidate,Mean earlier eligible target for snapshot entity; null without history,FALSE,FALSE
+prc,entity_history_missing,candidate,1 if no prior eligible history,FALSE,FALSE
+mfg,calendar_month,candidate,Month of recorded start,FALSE,FALSE
+mfg,weekday,candidate,Monday=0,FALSE,FALSE
+mfg,elapsed_days,candidate,Days since 2024-01-01,FALSE,FALSE
+mfg,entity_prior_completed,candidate,Earlier eligible completed outcomes for snapshot entity,FALSE,FALSE
+mfg,entity_prior_mean_target,candidate,Mean earlier eligible target for snapshot entity; null without history,FALSE,FALSE
+mfg,entity_history_missing,candidate,1 if no prior eligible history,FALSE,FALSE
