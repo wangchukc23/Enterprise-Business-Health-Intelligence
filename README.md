@@ -236,4 +236,3 @@ Unless and until the disclosure review establishes permission, operational artif
 **Cheki Wangchuk**  
 Business analytics researcher and analyst | M.S. in Business Analytics
 
-Project documentation and technical evidence are maintained in the original local project. This README is a private portfolio draft and requires completion of the release and reproducibility review before publication.
