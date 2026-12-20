@@ -1,0 +1,18 @@
+import ast
+
+
+def historical_values_equal(expected, actual):
+    if expected == actual:
+        return True
+
+    try:
+        expected_value = ast.literal_eval(expected)
+        actual_value = ast.literal_eval(actual)
+
+        if isinstance(expected_value, set) and isinstance(actual_value, set):
+            return expected_value == actual_value
+
+    except (ValueError, SyntaxError, TypeError):
+        pass
+
+    return False
