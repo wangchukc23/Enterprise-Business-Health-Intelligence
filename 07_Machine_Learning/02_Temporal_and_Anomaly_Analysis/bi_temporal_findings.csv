@@ -1,0 +1,19 @@
+﻿Department,Measure,CompleteMonths,SlopePerMonth,Recent3VsPrior3,Interpretation,Certified
+fin,ActivityCount,34,0.7654698242933561,-3.666666666666657,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+fin,ReceiptAmount,0,,,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+sales,ActivityCount,35,-0.024649859943975814,0.3333333333333428,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+sales,Customer,35,-0.0008403361344537283,0.0,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+prc,ActivityCount,35,16.171988795518207,64.33333333333337,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+prc,DelayDays,35,-0.27548799612645974,-0.9758658483366807,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+prc,LateFlag,35,-0.0002868594911854565,-0.0007972215106568648,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+mfg,ActivityCount,34,-4.825362872421697,14.0,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+mfg,CycleDays,34,0.6465284280865352,-17.69908771203198,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+inv,ActivityCount,35,-7.523249299719892,132.0,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+inv,NegativeProjectionFlag,35,0.0,0.0,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+hr,ActivityCount,35,0.38039215686276684,-54.66666666666674,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+hr,OvertimeHours,35,0.02438885980859672,-0.04224948951483287,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+hr,RegularHours,35,0.0180512030451135,0.04355641466797966,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+service,ActivityCount,34,0.060809778456837243,33.333333333333336,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+service,BillableHours,34,0.0013678479026593613,-0.47619881931110086,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+service,NonBillableHours,34,-4.677205465889306e-05,-0.023352984537868937,"Investigate recorded change; cohort mix, censoring and source policies may explain differences",FALSE
+payroll,Undated reconciliation,,,,Temporal comparisons withheld; retain undated diagnostic,FALSE

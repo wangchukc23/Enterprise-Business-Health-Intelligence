@@ -1,0 +1,11 @@
+﻿Department,Measure,Population,UniqueFlagged,FlagRate,MethodCounts,TemporalFlags,Certified,Recommendation
+fin,Amount,7320,445,0.060792349726775954,"{""IQR"":380,""MODIFIED_Z"":445,""UPPER_P99"":74}",0,FALSE,Review currency and allocation before interpreting raw receipt flags
+sales,OrdersPerObservedCustomer,211,2,0.009478672985781991,"{""IQR"":1,""UPPER_P99"":2}",0,FALSE,Review customer tenure and purchasing frequency
+prc,DelayDays,18305,15237,0.8323955203496313,"{""IQR"":761,""MODIFIED_Z"":4421,""PEER_IQR"":1131,""PEER_MODIFIED_Z"":4519,""PEER_UPPER_P99"":215,""RECORDED_LATE"":15237,""UPPER_P99"":173}",4,FALSE,Review supplier and due-date history; assess incomplete outcomes
+mfg,CycleDays,12997,3108,0.23913210740940216,"{""IQR"":1825,""MODIFIED_Z"":2370,""PEER_IQR"":1099,""PEER_MODIFIED_Z"":2286,""PEER_UPPER_P99"":153,""UPPER_P99"":129}",9,FALSE,Investigate item-specific cycles and incomplete release cohorts
+inv,NegativeProjectionFlag,18732,0,0.0,{},0,FALSE,Review alternative shortage indicators and planning horizons
+hr,RegularHours,52967,20006,0.3777068740914154,"{""MODIFIED_Z"":19518,""UPPER_P99"":488}",3,FALSE,Review aggregate scheduling and overtime policy
+hr,OvertimeHours,52967,8299,0.1566824626654332,"{""IQR"":8299}",8,FALSE,Review aggregate scheduling and overtime policy
+payroll,Difference_S100,8197,0,0.0,{},0,FALSE,Review reconciliation controls and date mapping
+service,BillableHours,2800,63,0.0225,"{""IQR"":63,""MODIFIED_Z"":44,""UPPER_P99"":28}",8,FALSE,Review labour recording and engagement mix
+service,NonBillableHours,2800,176,0.06285714285714286,"{""IQR"":160,""MODIFIED_Z"":176,""UPPER_P99"":28}",7,FALSE,Review labour recording and engagement mix
