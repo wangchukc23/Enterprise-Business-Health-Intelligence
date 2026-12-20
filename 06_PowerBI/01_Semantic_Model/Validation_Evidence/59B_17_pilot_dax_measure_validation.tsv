@@ -1,9 +1,0 @@
-[Test]	[Expected]	[Actual]	[Validation]
-01 - Eligible February 2024	139	139	PASS
-02 - Eligible March 2024	181	181	PASS
-03 - Incomplete January 2024			PASS
-04 - Incomplete December 2026			PASS
-05 - Multiple periods			PASS
-06 - No period selected			PASS
-07 - Conflicting department			PASS
-08 - Conflicting measure			PASS

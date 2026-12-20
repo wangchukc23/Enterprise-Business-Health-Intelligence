@@ -1,3 +1,0 @@
-[ID]	[Name]	[Relationship]	[Model]	[IsActive]	[CrossFilteringBehavior]	[RelyOnReferentialIntegrity]	[FromTable]	[FromColumn]	[FromCardinality]	[ToTable]	[ToColumn]	[ToCardinality]	[State]	[SecurityFilteringBehavior]
-1249	AutoDetected_5a0f6be3-4225-4caf-b64a-4099af6f2632	'Monthly'[Department] *[<-]1 'Departments'[Department]	ab9c70f4-aed6-430f-ae77-13bceba62a29	true	OneDirection	false	Monthly	Department	Many	Departments	Department	One	Ready	Single
-1250	AutoDetected_daa1d1be-d92d-4a69-b9d1-3b98c9053657	'Quarterly'[Department] *[<-]1 'Departments'[Department]	ab9c70f4-aed6-430f-ae77-13bceba62a29	true	OneDirection	false	Quarterly	Department	Many	Departments	Department	One	Ready	Single
