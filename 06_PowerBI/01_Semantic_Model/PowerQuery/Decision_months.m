@@ -1,0 +1,7 @@
+let
+    Source = Csv.Document(File.Contents(pSourceFolder & "\bi_decision_months.csv"), [Delimiter=",", Columns=34, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    EmptyToNull = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+    Typed = Table.TransformColumnTypes(EmptyToNull, {{"Department", type text}, {"Partition", type text}, {"PredictionMonth", type text}, {"Policy", type text}, {"N", Int64.Type}, {"Status", type text}, {"IncompleteCalendarMonth", type logical}, {"CompletedOutcomeSelection", type logical}, {"TN", Int64.Type}, {"FP", Int64.Type}, {"FN", Int64.Type}, {"TP", Int64.Type}, {"Alerts", Int64.Type}, {"NoAlerts", Int64.Type}, {"ActualLate", Int64.Type}, {"ActualOnTime", Int64.Type}, {"AlertRate", type number}, {"RetrospectiveLateCapture", type number}, {"MissRate", type number}, {"FalseAlertShare", type number}, {"AlertPrecision", type number}, {"ActualMean", type number}, {"PredictedMean", type number}, {"UnderCount", Int64.Type}, {"OverCount", Int64.Type}, {"ExactCount", Int64.Type}, {"TotalUnderDays", type number}, {"TotalOverDays", type number}, {"MeanUnderDaysAll", type number}, {"MeanOverDaysAll", type number}, {"MeanUnderDaysConditional", type number}, {"MeanOverDaysConditional", type number}, {"MAE", type number}, {"Bias", type number}}, "en-US")
+in
+    Typed
