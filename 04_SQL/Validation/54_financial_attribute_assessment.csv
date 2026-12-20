@@ -1,0 +1,196 @@
+Table_Name,Business_Process,Column_Name,SQLite_Type,Logical_Type,Primary_Key,Implemented_Foreign_Key,Analytical_Role,Record_Count,Populated_Values,Missing_Values,Missing_Percentage,Distinct_Populated_Values,Entirely_Empty,Analytical_Readiness,Business_Definition_Confirmed,Source_Scope,Financial_Definition_Approved
+Account,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,True,False,Primary identifier,104,104,0,0.0,104,False,Identifier - join or grain,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",AccountNumber,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,104,False,Available - definition review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",AccountName,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,104,False,Available - definition review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",AccountType,TEXT,TEXT,False,False,Categorical dimension,104,104,0,0.0,5,False,Available - definition review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",AccountSubType,TEXT,TEXT,False,False,Categorical dimension,104,104,0,0.0,18,False,Available - definition review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",ParentAccountID,TEXT,TEXT,False,False,Other identifier,104,96,8,7.6923,10,False,Available - missing-value review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",NormalBalance,TEXT,TEXT,False,False,Descriptive attribute,104,104,0,0.0,2,False,Available - definition review,False,Finance,False
+Account,"Finance, Accounting & Corporate Assets",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,104,104,0,0.0,2,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",BudgetID,TEXT,TEXT,True,False,Primary identifier,1385,1385,0,0.0,1385,False,Identifier - join or grain,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,1385,1385,0,0.0,4,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,1385,1385,0,0.0,10,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,1385,1385,0,0.0,21,False,Identifier - join or grain,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",Month,INTEGER,BIGINT,False,False,Other numeric measure,1385,1385,0,0.0,12,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",BudgetAmount,TEXT,"DECIMAL(9,2)",False,False,Potential monetary measure,1385,1385,0,0.0,586,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,1385,1385,0,0.0,1,False,Available - definition review,False,Finance,False
+Budget,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,1385,1385,0,0.0,4,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetLineID,TEXT,TEXT,True,False,Primary identifier,31426,31426,0,0.0,31426,False,Identifier - join or grain,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,31426,31426,0,0.0,4,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Month,INTEGER,BIGINT,False,False,Other numeric measure,31426,31426,0,0.0,12,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,31426,31426,0,0.0,55,False,Identifier - join or grain,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,31426,29801,1625,5.1709,10,False,Available - missing-value review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ItemID,TEXT,TEXT,False,False,Other identifier,31426,28848,2578,8.2034,207,False,Available - missing-value review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",WarehouseID,TEXT,TEXT,False,False,Other identifier,31426,28848,2578,8.2034,1,False,Available - missing-value review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",Quantity,TEXT,"DECIMAL(8,2)",False,False,Potential quantity measure,31426,29712,1714,5.4541,16747,False,Available - missing-value review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",UnitAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,31426,29712,1714,5.4541,1284,False,Available - missing-value review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetAmount,TEXT,"DECIMAL(11,2)",False,False,Potential monetary measure,31426,31426,0,0.0,29776,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",BudgetCategory,TEXT,TEXT,False,False,Categorical dimension,31426,31426,0,0.0,4,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",DriverType,TEXT,TEXT,False,False,Categorical dimension,31426,31426,0,0.0,22,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,31426,31426,0,0.0,1,False,Available - definition review,False,Finance,False
+BudgetLine,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,31426,31426,0,0.0,4,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",CashReceiptID,TEXT,TEXT,True,False,Primary identifier,7409,7409,0,0.0,7409,False,Identifier - join or grain,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReceiptNumber,TEXT,TEXT,False,False,Descriptive attribute,7409,7409,0,0.0,7409,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReceiptDate,TEXT,DATE,False,False,Temporal attribute,7409,7409,0,0.0,751,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",CustomerID,TEXT,TEXT,False,True,Foreign identifier,7409,7409,0,0.0,211,False,Identifier - join or grain,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",SalesInvoiceID,TEXT,TEXT,False,False,Other identifier,7409,531,6878,92.833,457,False,Available - missing-value review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",Amount,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,7409,7409,0,0.0,7348,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,7409,7409,0,0.0,4,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,7409,7409,0,0.0,7409,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",DepositDate,TEXT,DATE,False,False,Temporal attribute,7409,7409,0,0.0,802,False,Available - definition review,False,Finance,False
+CashReceipt,"Finance, Accounting & Corporate Assets",RecordedByEmployeeID,TEXT,TEXT,False,False,Other identifier,7409,7409,0,0.0,4,False,Available - definition review,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",CashReceiptApplicationID,TEXT,TEXT,True,False,Primary identifier,27117,27117,0,0.0,27117,False,Identifier - join or grain,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",CashReceiptID,TEXT,TEXT,False,True,Foreign identifier,27117,27117,0,0.0,7409,False,Identifier - join or grain,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",SalesInvoiceID,TEXT,TEXT,False,True,Foreign identifier,27117,27117,0,0.0,20003,False,Identifier - join or grain,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",ApplicationDate,TEXT,DATE,False,False,Temporal attribute,27117,27117,0,0.0,878,False,Available - definition review,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",AppliedAmount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,27117,27117,0,0.0,26314,False,Available - definition review,False,Finance,False
+CashReceiptApplication,"Finance, Accounting & Corporate Assets",AppliedByEmployeeID,TEXT,TEXT,False,False,Other identifier,27117,27117,0,0.0,4,False,Available - definition review,False,Finance,False
+CostCenter,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,True,False,Primary identifier,10,10,0,0.0,10,False,Identifier - join or grain,False,Finance,False
+CostCenter,"Finance, Accounting & Corporate Assets",CostCenterName,TEXT,TEXT,False,False,Descriptive attribute,10,10,0,0.0,10,False,Available - definition review,False,Finance,False
+CostCenter,"Finance, Accounting & Corporate Assets",ParentCostCenterID,TEXT,TEXT,False,False,Other identifier,10,0,10,100.0,0,True,Unavailable - entirely empty,False,Finance,False
+CostCenter,"Finance, Accounting & Corporate Assets",ManagerID,TEXT,TEXT,False,False,Other identifier,10,10,0,0.0,10,False,Available - definition review,False,Finance,False
+CostCenter,"Finance, Accounting & Corporate Assets",IsActive,INTEGER,BIGINT,False,False,Other numeric measure,10,10,0,0.0,1,False,Available - definition review,False,Finance,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,True,False,Primary identifier,612,612,0,0.0,612,False,Identifier - join or grain,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoNumber,TEXT,TEXT,False,False,Descriptive attribute,612,612,0,0.0,612,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",CreditMemoDate,TEXT,DATE,False,False,Temporal attribute,612,612,0,0.0,469,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",SalesReturnID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,612,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,583,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,162,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",OriginalSalesInvoiceID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,612,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",SubTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,612,612,0,0.0,604,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",FreightCreditAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,612,612,0,0.0,99,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",TaxAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,612,612,0,0.0,595,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",GrandTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,612,612,0,0.0,607,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,612,612,0,0.0,3,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,612,612,0,0.0,4,False,Available - definition review,False,Supporting department,False
+CreditMemo,"Sales, Customer & Service Management",ApprovedDate,TEXT,DATE,False,False,Temporal attribute,612,612,0,0.0,469,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",CustomerRefundID,TEXT,TEXT,True,False,Primary identifier,222,222,0,0.0,222,False,Identifier - join or grain,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",RefundNumber,TEXT,TEXT,False,False,Descriptive attribute,222,222,0,0.0,222,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",RefundDate,TEXT,DATE,False,False,Temporal attribute,222,222,0,0.0,202,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,222,222,0,0.0,103,False,Identifier - join or grain,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",CreditMemoID,TEXT,TEXT,False,True,Foreign identifier,222,222,0,0.0,222,False,Identifier - join or grain,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",Amount,TEXT,"DECIMAL(7,2)",False,False,Potential monetary measure,222,222,0,0.0,222,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,222,222,0,0.0,4,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",ReferenceNumber,TEXT,TEXT,False,False,Descriptive attribute,222,222,0,0.0,222,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,222,222,0,0.0,7,False,Available - definition review,False,Supporting department,False
+CustomerRefund,"Sales, Customer & Service Management",ClearedDate,TEXT,DATE,False,False,Temporal attribute,222,222,0,0.0,196,False,Available - definition review,False,Supporting department,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,True,False,Primary identifier,2,2,0,0.0,2,False,Identifier - join or grain,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",AgreementNumber,TEXT,TEXT,False,False,Descriptive attribute,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",OriginationDate,TEXT,DATE,False,False,Temporal attribute,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",PrincipalAmount,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",AnnualInterestRate,TEXT,"DECIMAL(4,4)",False,False,Potential rate measure,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",TermMonths,INTEGER,BIGINT,False,False,Other numeric measure,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",PaymentStartDate,TEXT,DATE,False,False,Temporal attribute,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",ScheduledPaymentAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,2,2,0,0.0,2,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",NotesPayableAccountID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,1,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",InterestExpenseAccountID,TEXT,TEXT,False,False,Other identifier,2,2,0,0.0,1,False,Available - definition review,False,Finance,False
+DebtAgreement,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,2,2,0,0.0,1,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",DebtScheduleLineID,TEXT,TEXT,True,False,Primary identifier,108,108,0,0.0,108,False,Identifier - join or grain,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,False,True,Foreign identifier,108,108,0,0.0,2,False,Identifier - join or grain,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentSequence,INTEGER,BIGINT,False,False,Potential monetary measure,108,108,0,0.0,60,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentDate,TEXT,DATE,False,False,Temporal attribute,108,108,0,0.0,99,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",BeginningPrincipal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,108,108,0,0.0,108,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PrincipalAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,108,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",InterestAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,108,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",PaymentAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,108,108,0,0.0,4,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",EndingPrincipal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,108,108,0,0.0,107,False,Available - definition review,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,False,True,Foreign identifier,108,40,68,62.963,40,False,Identifier - join or grain,False,Finance,False
+DebtScheduleLine,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,108,108,0,0.0,2,False,Available - definition review,False,Finance,False
+DisbursementPayment,Procurement & Accounts Payable,DisbursementID,TEXT,TEXT,True,False,Primary identifier,40127,40127,0,0.0,40127,False,Identifier - join or grain,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentNumber,TEXT,TEXT,False,False,Descriptive attribute,40127,40127,0,0.0,40127,False,Available - definition review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentDate,TEXT,DATE,False,False,Temporal attribute,40127,40127,0,0.0,1080,False,Available - definition review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,False,True,Foreign identifier,40127,40127,0,0.0,103,False,Identifier - join or grain,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,PurchaseInvoiceID,TEXT,TEXT,False,True,Foreign identifier,40127,40127,0,0.0,37163,False,Identifier - join or grain,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,Amount,TEXT,"DECIMAL(8,2)",False,False,Potential monetary measure,40127,40127,0,0.0,35379,False,Available - definition review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,PaymentMethod,TEXT,TEXT,False,False,Categorical dimension,40127,40127,0,0.0,3,False,Available - definition review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,CheckNumber,TEXT,TEXT,False,False,Descriptive attribute,40127,12130,27997,69.771,12128,False,Available - missing-value review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,40127,40127,0,0.0,1,False,Available - definition review,False,Supporting department,False
+DisbursementPayment,Procurement & Accounts Payable,ClearedDate,TEXT,DATE,False,False,Temporal attribute,40127,40127,0,0.0,1083,False,Available - definition review,False,Supporting department,False
+FixedAsset,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,True,False,Primary identifier,18,18,0,0.0,18,False,Identifier - join or grain,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetCode,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,18,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetDescription,TEXT,TEXT,False,False,Descriptive attribute,18,18,0,0.0,18,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetCategory,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,4,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",BehaviorGroup,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,3,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",ItemID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,11,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AssetAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,4,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",AccumulatedDepreciationAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,4,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",DepreciationDebitAccountID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,2,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,3,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",WarehouseID,TEXT,TEXT,False,False,Other identifier,18,18,0,0.0,1,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",WorkCenterID,TEXT,TEXT,False,False,Other identifier,18,7,11,61.1111,7,False,Available - missing-value review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",InServiceDate,TEXT,DATE,False,False,Temporal attribute,18,18,0,0.0,16,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",UsefulLifeMonths,INTEGER,BIGINT,False,False,Other numeric measure,18,18,0,0.0,5,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OriginalCost,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,18,18,0,0.0,16,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",OpeningAccumulatedDepreciation,TEXT,"DECIMAL(7,1)",False,False,Other numeric measure,18,18,0,0.0,12,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",ResidualValue,TEXT,"DECIMAL(1,1)",False,False,Potential monetary measure,18,18,0,0.0,1,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",Status,TEXT,TEXT,False,False,Categorical dimension,18,18,0,0.0,2,False,Available - definition review,False,Finance,False
+FixedAsset,"Finance, Accounting & Corporate Assets",DisposalDate,TEXT,DATE,False,False,Temporal attribute,18,2,16,88.8889,2,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FixedAssetEventID,TEXT,TEXT,True,False,Primary identifier,20,20,0,0.0,20,False,Identifier - join or grain,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FixedAssetID,TEXT,TEXT,False,True,Foreign identifier,20,20,0,0.0,18,False,Identifier - join or grain,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",EventType,TEXT,TEXT,False,False,Categorical dimension,20,20,0,0.0,4,False,Available - definition review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",EventDate,TEXT,DATE,False,False,Temporal attribute,20,20,0,0.0,8,False,Available - definition review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",Amount,TEXT,"DECIMAL(7,1)",False,False,Potential monetary measure,20,20,0,0.0,17,False,Available - definition review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseRequisitionID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseOrderID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",GoodsReceiptID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseInvoiceID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",PurchaseInvoiceLineID,TEXT,TEXT,False,False,Other identifier,20,6,14,70.0,6,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",DisbursementID,TEXT,TEXT,False,False,Other identifier,20,4,16,80.0,4,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",DebtAgreementID,TEXT,TEXT,False,False,Other identifier,20,2,18,90.0,2,False,Available - missing-value review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,False,True,Foreign identifier,20,4,16,80.0,4,False,Identifier - join or grain,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",FinancingType,TEXT,TEXT,False,False,Categorical dimension,20,20,0,0.0,4,False,Available - definition review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",ProceedsAmount,TEXT,"DECIMAL(6,1)",False,False,Potential monetary measure,20,20,0,0.0,2,False,Available - definition review,False,Finance,False
+FixedAssetEvent,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,20,20,0,0.0,20,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",GLEntryID,TEXT,TEXT,True,False,Primary identifier,815921,815921,0,0.0,815921,False,Identifier - join or grain,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",PostingDate,TEXT,DATE,False,False,Temporal attribute,815921,815921,0,0.0,1144,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",AccountID,TEXT,TEXT,False,True,Foreign identifier,815921,815921,0,0.0,71,False,Identifier - join or grain,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",Debit,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,815921,815921,0,0.0,157959,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",Credit,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,815921,815921,0,0.0,174496,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",VoucherType,TEXT,TEXT,False,False,Categorical dimension,815921,815921,0,0.0,20,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",VoucherNumber,TEXT,TEXT,False,False,Descriptive attribute,815921,815921,0,0.0,262857,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceDocumentType,TEXT,TEXT,False,False,Categorical dimension,815921,815921,0,0.0,20,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceDocumentID,TEXT,TEXT,False,False,Other identifier,815921,815921,0,0.0,40974,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",SourceLineID,TEXT,TEXT,False,False,Other identifier,815921,474195,341726,41.8822,70126,False,Available - missing-value review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",CostCenterID,TEXT,TEXT,False,False,Other identifier,815921,700298,115623,14.1709,10,False,Available - missing-value review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,815921,815921,0,0.0,224,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,815921,815921,0,0.0,89,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",CreatedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,815921,815921,0,0.0,1351,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalYear,INTEGER,BIGINT,False,False,Other numeric measure,815921,815921,0,0.0,4,False,Available - definition review,False,Finance,False
+GLEntry,"Finance, Accounting & Corporate Assets",FiscalPeriod,INTEGER,BIGINT,False,False,Other numeric measure,815921,815921,0,0.0,12,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",JournalEntryID,TEXT,TEXT,True,False,Primary identifier,851,851,0,0.0,851,False,Identifier - join or grain,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",EntryNumber,TEXT,TEXT,False,False,Descriptive attribute,851,851,0,0.0,851,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",PostingDate,TEXT,DATE,False,False,Temporal attribute,851,851,0,0.0,208,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",EntryType,TEXT,TEXT,False,False,Categorical dimension,851,851,0,0.0,14,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",Description,TEXT,TEXT,False,False,Descriptive attribute,851,851,0,0.0,640,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",TotalAmount,TEXT,"DECIMAL(10,2)",False,False,Potential monetary measure,851,851,0,0.0,823,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",CreatedByEmployeeID,TEXT,TEXT,False,False,Other identifier,851,851,0,0.0,4,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",CreatedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,851,851,0,0.0,211,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,851,851,0,0.0,3,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ApprovedDate,TEXT,TIMESTAMP,False,False,Temporal attribute,851,851,0,0.0,211,False,Available - definition review,False,Finance,False
+JournalEntry,"Finance, Accounting & Corporate Assets",ReversesJournalEntryID,TEXT,TEXT,False,False,Other identifier,851,149,702,82.4912,149,False,Available - missing-value review,False,Finance,False
+PurchaseInvoice,Procurement & Accounts Payable,PurchaseInvoiceID,TEXT,TEXT,True,False,Primary identifier,40204,40204,0,0.0,40204,False,Identifier - join or grain,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,InvoiceNumber,TEXT,TEXT,False,False,Descriptive attribute,40204,40204,0,0.0,40198,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,InvoiceDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1071,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,ReceivedDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1072,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,DueDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1095,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,PurchaseOrderID,TEXT,TEXT,False,True,Foreign identifier,40204,39849,355,0.883,18440,False,Identifier - join or grain,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,SupplierID,TEXT,TEXT,False,True,Foreign identifier,40204,40204,0,0.0,103,False,Identifier - join or grain,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,SubTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,40204,40204,0,0.0,35289,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,TaxAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,40204,40204,0,0.0,3047,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,GrandTotal,TEXT,"DECIMAL(8,2)",False,False,Other numeric measure,40204,40204,0,0.0,35428,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,Status,TEXT,TEXT,False,False,Categorical dimension,40204,40204,0,0.0,3,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,ApprovedByEmployeeID,TEXT,TEXT,False,False,Other identifier,40204,40204,0,0.0,4,False,Available - definition review,False,Supporting department,False
+PurchaseInvoice,Procurement & Accounts Payable,ApprovedDate,TEXT,DATE,False,False,Temporal attribute,40204,40204,0,0.0,1072,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",SalesInvoiceID,TEXT,TEXT,True,False,Primary identifier,20914,20914,0,0.0,20914,False,Identifier - join or grain,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",InvoiceNumber,TEXT,TEXT,False,False,Descriptive attribute,20914,20914,0,0.0,20914,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",InvoiceDate,TEXT,DATE,False,False,Temporal attribute,20914,20914,0,0.0,1092,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",DueDate,TEXT,DATE,False,False,Temporal attribute,20914,20914,0,0.0,1139,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",SalesOrderID,TEXT,TEXT,False,True,Foreign identifier,20914,20914,0,0.0,5768,False,Identifier - join or grain,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",CustomerID,TEXT,TEXT,False,True,Foreign identifier,20914,20914,0,0.0,211,False,Identifier - join or grain,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",SubTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,20914,20914,0,0.0,20336,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",FreightAmount,TEXT,"DECIMAL(5,2)",False,False,Potential monetary measure,20914,20914,0,0.0,901,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",TaxAmount,TEXT,"DECIMAL(6,2)",False,False,Potential monetary measure,20914,20914,0,0.0,17205,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",GrandTotal,TEXT,"DECIMAL(7,2)",False,False,Other numeric measure,20914,20914,0,0.0,20456,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",Status,TEXT,TEXT,False,False,Categorical dimension,20914,20914,0,0.0,3,False,Available - definition review,False,Supporting department,False
+SalesInvoice,"Sales, Customer & Service Management",PaymentDate,TEXT,DATE,False,False,Temporal attribute,20914,20003,911,4.3559,784,False,Available - missing-value review,False,Supporting department,False

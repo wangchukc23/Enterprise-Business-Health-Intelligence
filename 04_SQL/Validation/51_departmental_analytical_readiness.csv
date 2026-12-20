@@ -1,0 +1,7 @@
+Business_Process,Business_Tables,Business_Records,Business_Attributes,Numeric_Attributes,Potential_Monetary_Attributes,Temporal_Attributes,Entirely_Empty_Attributes,Missing_Cells,Missing_Percentage,Proposed_KPIs,KPIs_With_All_Source_Tables,Validated_KPIs,Approved_SQL_Views
+"Finance, Accounting & Corporate Assets",12,884371,136,33,18,16,1,475371,3.4561,12,12,0,0
+"Human Resources, Time & Payroll",14,433780,166,29,5,23,2,329834,6.707,9,9,0,0
+"Inventory, Demand & Supply Planning",7,194877,106,30,6,15,0,3253,0.1327,8,8,0,0
+Manufacturing & Production,15,329249,131,34,13,17,2,41634,1.3161,10,10,0,0
+Procurement & Accounts Payable,9,247407,95,16,6,11,0,95221,3.8865,9,9,0,0
+"Sales, Customer & Service Management",25,180546,288,61,32,37,0,104959,4.9834,12,12,0,0

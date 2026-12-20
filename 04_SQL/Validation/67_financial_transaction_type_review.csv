@@ -1,0 +1,58 @@
+VoucherType,SourceDocumentType,Financial_Category,Ledger_Record_Count,Exact_Total_Debit,Exact_Total_Credit,Closing_Treatment_Confirmed
+JournalEntry,JournalEntry,Current Assets,513,15060488.75,7485345.12,False
+JournalEntry,JournalEntry,Current Liabilities,585,2127590.10,6328817.74,False
+JournalEntry,JournalEntry,Equity,5,0.0,25432095.68,False
+JournalEntry,JournalEntry,Gross Fixed Assets,6,3582000.0,378000.0,False
+JournalEntry,JournalEntry,Accumulated Depreciation,531,215500.0,2477756.46,False
+JournalEntry,JournalEntry,Operating Expenses,1043,6610013.85,18915537.53,False
+JournalEntry,JournalEntry,Cost of Goods Sold,22,9354.82,52672545.38,False
+JournalEntry,JournalEntry,Long-Term Liabilities,42,250695.32,640000.0,False
+JournalEntry,JournalEntry,Other Expenses,43,58213.85,58213.85,False
+JournalEntry,JournalEntry,Other Gains or Losses,4,134500.0,134500.0,False
+Shipment,Shipment,Cost of Goods Sold,37210,47139705.97,0.0,False
+Shipment,Shipment,Current Assets,27503,0.0,45662307.91,False
+Shipment,Shipment,Current Liabilities,9707,0.0,1477398.06,False
+SalesInvoice,SalesInvoice,Current Assets,20914,92727541.64,0.0,False
+SalesInvoice,SalesInvoice,Gross Operating Revenue,32615,0.0,87068113.18,False
+SalesInvoice,SalesInvoice,Current Liabilities,20914,0.0,5659428.46,False
+CashReceipt,CashReceipt,Current Assets,7409,87896623.29,0.0,False
+CashReceipt,CashReceipt,Current Liabilities,7409,0.0,87896623.29,False
+CashReceiptApplication,CashReceiptApplication,Current Liabilities,27117,87896623.29,0.0,False
+CashReceiptApplication,CashReceiptApplication,Current Assets,27117,0.0,87896623.29,False
+SalesReturn,SalesReturn,Current Assets,637,325840.19,0.0,False
+SalesReturn,SalesReturn,Cost of Goods Sold,637,0.0,325840.19,False
+CreditMemo,CreditMemo,Contra Revenue,637,589524.29,0.0,False
+CreditMemo,CreditMemo,Current Liabilities,837,38587.80,220131.88,False
+CreditMemo,CreditMemo,Current Assets,415,0.0,412114.03,False
+CreditMemo,CreditMemo,Gross Operating Revenue,99,4133.82,0.0,False
+CustomerRefund,CustomerRefund,Current Liabilities,222,216718.42,0.0,False
+CustomerRefund,CustomerRefund,Current Assets,222,0.0,216718.42,False
+SalesCommissionAccrual,SalesCommissionAccrual,Operating Expenses,27933,1661605.41,0.0,False
+SalesCommissionAccrual,SalesCommissionAccrual,Current Liabilities,27933,0.0,1661605.41,False
+SalesCommissionAdjustment,SalesCommissionAdjustment,Current Liabilities,637,10832.09,0.0,False
+SalesCommissionAdjustment,SalesCommissionAdjustment,Operating Expenses,637,0.0,10832.09,False
+SalesCommissionPayment,SalesCommissionPayment,Current Liabilities,196,1601914.77,0.0,False
+SalesCommissionPayment,SalesCommissionPayment,Current Assets,196,0.0,1601914.77,False
+PayrollSummary,PayrollSummary,Current Liabilities,3080,0.0,20594542.97,False
+PayrollSummary,PayrollSummary,Operating Expenses,1386,10569193.19,0.0,False
+PayrollSummary,PayrollSummary,Cost of Goods Sold,1,11520.94,0.0,False
+PayrollSummary,PayrollSummary,Current Assets,76,10013828.84,0.0,False
+PayrollLiabilityRemittance,PayrollLiabilityRemittance,Current Liabilities,231,5574925.84,0.0,False
+PayrollLiabilityRemittance,PayrollLiabilityRemittance,Current Assets,231,0.0,5574925.84,False
+MaterialIssue,MaterialIssue,Current Assets,140252,30727191.33,30727191.33,False
+ProductionCompletion,ProductionCompletion,Current Assets,52056,40099313.03,40099313.03,False
+WorkOrderClose,WorkOrderClose,Cost of Goods Sold,25983,6746951.25,1322312.73,False
+WorkOrderClose,WorkOrderClose,Current Assets,25983,1322312.73,6746951.25,False
+GoodsReceipt,GoodsReceipt,Current Assets,29591,52186880.22,0.0,False
+GoodsReceipt,GoodsReceipt,Current Liabilities,29597,0.0,53336880.22,False
+GoodsReceipt,GoodsReceipt,Gross Fixed Assets,6,1150000.0,0.0,False
+PurchaseInvoice,PurchaseInvoice,Current Liabilities,80852,55962590.38,56461312.87,False
+PurchaseInvoice,PurchaseInvoice,Cost of Goods Sold,47765,558220.51,145055.19,False
+PurchaseInvoice,PurchaseInvoice,Operating Expenses,209,85557.17,0.0,False
+DisbursementPayment,DisbursementPayment,Current Liabilities,40127,51951544.50,0.0,False
+DisbursementPayment,DisbursementPayment,Current Assets,40127,0.0,51951544.50,False
+PayrollPayment,PayrollPayment,Current Liabilities,8197,15019617.13,0.0,False
+PayrollPayment,PayrollPayment,Current Assets,8197,0.0,15019617.13,False
+JournalEntry,JournalEntry,Gross Operating Revenue,18,87063979.36,0.0,False
+JournalEntry,JournalEntry,Contra Revenue,3,0.0,589524.29,False
+JournalEntry,JournalEntry,Closing Account,6,14748274.22,14748274.22,False

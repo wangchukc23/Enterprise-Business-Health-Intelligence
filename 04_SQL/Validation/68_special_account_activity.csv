@@ -1,0 +1,620 @@
+AccountID,AccountNumber,AccountName,FiscalYear,FiscalPeriod,VoucherType,SourceDocumentType,Ledger_Record_Count,Exact_Total_Debit,Exact_Total_Credit,Review_Status
+2,1010,Cash and Cash Equivalents,2024,1,JournalEntry,JournalEntry,5,2096371.12,57810.79,Pending
+3,1020,Accounts Receivable,2024,1,JournalEntry,JournalEntry,1,380000.0,0.0,Pending
+22,2010,Accounts Payable,2024,1,JournalEntry,JournalEntry,1,0.0,2096371.12,Pending
+38,3030,Retained Earnings,2024,1,JournalEntry,JournalEntry,1,0.0,10183821.46,Pending
+92,1090,Manufacturing Cost Clearing,2024,1,JournalEntry,JournalEntry,5,20875.0,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,2,JournalEntry,JournalEntry,5,0.0,236138.16,Pending
+92,1090,Manufacturing Cost Clearing,2024,2,JournalEntry,JournalEntry,6,187141.69,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,3,JournalEntry,JournalEntry,5,0.0,243306.11,Pending
+92,1090,Manufacturing Cost Clearing,2024,3,JournalEntry,JournalEntry,6,180301.7,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,4,JournalEntry,JournalEntry,5,0.0,244482.76,Pending
+92,1090,Manufacturing Cost Clearing,2024,4,JournalEntry,JournalEntry,6,182987.75,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,5,JournalEntry,JournalEntry,5,0.0,207918.01,Pending
+92,1090,Manufacturing Cost Clearing,2024,5,JournalEntry,JournalEntry,6,140274.06,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,6,JournalEntry,JournalEntry,5,0.0,250861.33,Pending
+92,1090,Manufacturing Cost Clearing,2024,6,JournalEntry,JournalEntry,6,179650.76,0.0,Pending
+22,2010,Accounts Payable,2024,7,JournalEntry,JournalEntry,1,360000.0,0.0,Pending
+32,2110,Notes Payable,2024,7,JournalEntry,JournalEntry,1,0.0,360000.0,Pending
+2,1010,Cash and Cash Equivalents,2024,7,JournalEntry,JournalEntry,5,0.0,175866.89,Pending
+92,1090,Manufacturing Cost Clearing,2024,7,JournalEntry,JournalEntry,6,106678.76,0.0,Pending
+32,2110,Notes Payable,2024,8,JournalEntry,JournalEntry,1,6553.95,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,8,JournalEntry,JournalEntry,7,0.0,182419.58,Pending
+92,1090,Manufacturing Cost Clearing,2024,8,JournalEntry,JournalEntry,7,111500.21,0.0,Pending
+32,2110,Notes Payable,2024,9,JournalEntry,JournalEntry,1,6590.82,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,9,JournalEntry,JournalEntry,7,0.0,150558.71,Pending
+92,1090,Manufacturing Cost Clearing,2024,9,JournalEntry,JournalEntry,7,80669.32,0.0,Pending
+32,2110,Notes Payable,2024,10,JournalEntry,JournalEntry,1,6627.89,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,10,JournalEntry,JournalEntry,7,0.0,202861.45,Pending
+92,1090,Manufacturing Cost Clearing,2024,10,JournalEntry,JournalEntry,7,130377.25,0.0,Pending
+32,2110,Notes Payable,2024,11,JournalEntry,JournalEntry,1,6665.17,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,11,JournalEntry,JournalEntry,7,0.0,192482.84,Pending
+92,1090,Manufacturing Cost Clearing,2024,11,JournalEntry,JournalEntry,7,121687.5,0.0,Pending
+32,2110,Notes Payable,2024,12,JournalEntry,JournalEntry,1,6702.66,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,12,JournalEntry,JournalEntry,7,0.0,255350.27,Pending
+92,1090,Manufacturing Cost Clearing,2024,12,JournalEntry,JournalEntry,7,178864.98,0.0,Pending
+32,2110,Notes Payable,2025,1,JournalEntry,JournalEntry,1,6740.37,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,1,JournalEntry,JournalEntry,7,0.0,207646.81,Pending
+92,1090,Manufacturing Cost Clearing,2025,1,JournalEntry,JournalEntry,7,126475.5,0.0,Pending
+32,2110,Notes Payable,2025,2,JournalEntry,JournalEntry,1,6778.28,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,2,JournalEntry,JournalEntry,8,28000.0,195892.01,Pending
+92,1090,Manufacturing Cost Clearing,2025,2,JournalEntry,JournalEntry,7,119470.73,0.0,Pending
+82,7020,Gain or Loss on Asset Disposal,2025,2,JournalEntry,JournalEntry,1,42000.0,0.0,Pending
+32,2110,Notes Payable,2025,3,JournalEntry,JournalEntry,1,6816.41,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,3,JournalEntry,JournalEntry,7,0.0,169603.01,Pending
+92,1090,Manufacturing Cost Clearing,2025,3,JournalEntry,JournalEntry,7,100545.85,0.0,Pending
+32,2110,Notes Payable,2025,4,JournalEntry,JournalEntry,1,6854.75,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,4,JournalEntry,JournalEntry,7,0.0,193816.67,Pending
+92,1090,Manufacturing Cost Clearing,2025,4,JournalEntry,JournalEntry,7,116180.26,0.0,Pending
+32,2110,Notes Payable,2025,5,JournalEntry,JournalEntry,1,6893.31,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,5,JournalEntry,JournalEntry,7,0.0,188557.24,Pending
+92,1090,Manufacturing Cost Clearing,2025,5,JournalEntry,JournalEntry,7,119005.27,0.0,Pending
+32,2110,Notes Payable,2025,6,JournalEntry,JournalEntry,1,6932.08,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,6,JournalEntry,JournalEntry,7,0.0,215432.25,Pending
+92,1090,Manufacturing Cost Clearing,2025,6,JournalEntry,JournalEntry,7,133841.82,0.0,Pending
+32,2110,Notes Payable,2025,7,JournalEntry,JournalEntry,1,6971.08,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,7,JournalEntry,JournalEntry,7,0.0,200570.60,Pending
+92,1090,Manufacturing Cost Clearing,2025,7,JournalEntry,JournalEntry,7,124136.49,0.0,Pending
+32,2110,Notes Payable,2025,8,JournalEntry,JournalEntry,1,7010.29,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,8,JournalEntry,JournalEntry,7,0.0,210484.91,Pending
+92,1090,Manufacturing Cost Clearing,2025,8,JournalEntry,JournalEntry,7,135330.98,0.0,Pending
+32,2110,Notes Payable,2025,9,JournalEntry,JournalEntry,1,7049.72,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,9,JournalEntry,JournalEntry,7,0.0,199844.99,Pending
+92,1090,Manufacturing Cost Clearing,2025,9,JournalEntry,JournalEntry,7,122675.81,0.0,Pending
+32,2110,Notes Payable,2025,10,JournalEntry,JournalEntry,1,7089.38,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,10,JournalEntry,JournalEntry,7,0.0,243845.98,Pending
+92,1090,Manufacturing Cost Clearing,2025,10,JournalEntry,JournalEntry,7,171555.79,0.0,Pending
+32,2110,Notes Payable,2025,11,JournalEntry,JournalEntry,1,7129.25,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,11,JournalEntry,JournalEntry,7,0.0,221639.32,Pending
+92,1090,Manufacturing Cost Clearing,2025,11,JournalEntry,JournalEntry,7,140548.16,0.0,Pending
+32,2110,Notes Payable,2025,12,JournalEntry,JournalEntry,1,7169.36,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,12,JournalEntry,JournalEntry,7,0.0,225225.45,Pending
+92,1090,Manufacturing Cost Clearing,2025,12,JournalEntry,JournalEntry,7,153984.84,0.0,Pending
+22,2010,Accounts Payable,2026,1,JournalEntry,JournalEntry,1,280000.0,0.0,Pending
+32,2110,Notes Payable,2026,1,JournalEntry,JournalEntry,2,7209.68,280000.0,Pending
+2,1010,Cash and Cash Equivalents,2026,1,JournalEntry,JournalEntry,7,0.0,209314.28,Pending
+92,1090,Manufacturing Cost Clearing,2026,1,JournalEntry,JournalEntry,7,130836.83,0.0,Pending
+32,2110,Notes Payable,2026,2,JournalEntry,JournalEntry,2,11222.33,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,2,JournalEntry,JournalEntry,9,0.0,199016.00,Pending
+92,1090,Manufacturing Cost Clearing,2026,2,JournalEntry,JournalEntry,8,114727.41,0.0,Pending
+32,2110,Notes Payable,2026,3,JournalEntry,JournalEntry,2,11284.29,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,3,JournalEntry,JournalEntry,9,0.0,198096.75,Pending
+92,1090,Manufacturing Cost Clearing,2026,3,JournalEntry,JournalEntry,8,118971.00,0.0,Pending
+32,2110,Notes Payable,2026,4,JournalEntry,JournalEntry,2,11346.60,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,4,JournalEntry,JournalEntry,9,0.0,215050.99,Pending
+92,1090,Manufacturing Cost Clearing,2026,4,JournalEntry,JournalEntry,8,130219.26,0.0,Pending
+32,2110,Notes Payable,2026,5,JournalEntry,JournalEntry,2,11409.25,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,5,JournalEntry,JournalEntry,9,0.0,210371.89,Pending
+92,1090,Manufacturing Cost Clearing,2026,5,JournalEntry,JournalEntry,8,128913.02,0.0,Pending
+32,2110,Notes Payable,2026,6,JournalEntry,JournalEntry,2,11472.25,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,6,JournalEntry,JournalEntry,9,0.0,245112.69,Pending
+92,1090,Manufacturing Cost Clearing,2026,6,JournalEntry,JournalEntry,7,157634.01,0.0,Pending
+82,7020,Gain or Loss on Asset Disposal,2026,6,JournalEntry,JournalEntry,1,92500.0,0.0,Pending
+32,2110,Notes Payable,2026,7,JournalEntry,JournalEntry,2,11535.60,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,7,JournalEntry,JournalEntry,9,0.0,227637.18,Pending
+92,1090,Manufacturing Cost Clearing,2026,7,JournalEntry,JournalEntry,7,140693.13,0.0,Pending
+32,2110,Notes Payable,2026,8,JournalEntry,JournalEntry,2,11599.3,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,8,JournalEntry,JournalEntry,9,0.0,211031.90,Pending
+92,1090,Manufacturing Cost Clearing,2026,8,JournalEntry,JournalEntry,7,128516.46,0.0,Pending
+32,2110,Notes Payable,2026,9,JournalEntry,JournalEntry,2,11663.35,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,9,JournalEntry,JournalEntry,9,0.0,210700.75,Pending
+92,1090,Manufacturing Cost Clearing,2026,9,JournalEntry,JournalEntry,7,128426.92,0.0,Pending
+32,2110,Notes Payable,2026,10,JournalEntry,JournalEntry,2,11727.75,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,10,JournalEntry,JournalEntry,9,0.0,211934.74,Pending
+92,1090,Manufacturing Cost Clearing,2026,10,JournalEntry,JournalEntry,7,126872.77,0.0,Pending
+32,2110,Notes Payable,2026,11,JournalEntry,JournalEntry,2,11792.52,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,11,JournalEntry,JournalEntry,9,0.0,250542.17,Pending
+92,1090,Manufacturing Cost Clearing,2026,11,JournalEntry,JournalEntry,7,169559.12,0.0,Pending
+32,2110,Notes Payable,2026,12,JournalEntry,JournalEntry,2,11857.63,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,12,JournalEntry,JournalEntry,9,0.0,223919.64,Pending
+92,1090,Manufacturing Cost Clearing,2026,12,JournalEntry,JournalEntry,7,137165.76,0.0,Pending
+3,1020,Accounts Receivable,2024,1,SalesInvoice,SalesInvoice,279,1508719.55,0.0,Pending
+3,1020,Accounts Receivable,2024,2,SalesInvoice,SalesInvoice,512,2325150.82,0.0,Pending
+3,1020,Accounts Receivable,2024,3,SalesInvoice,SalesInvoice,564,2380805.55,0.0,Pending
+3,1020,Accounts Receivable,2024,4,SalesInvoice,SalesInvoice,600,2594189.27,0.0,Pending
+3,1020,Accounts Receivable,2024,5,SalesInvoice,SalesInvoice,588,2567681.40,0.0,Pending
+3,1020,Accounts Receivable,2024,6,SalesInvoice,SalesInvoice,583,2528945.59,0.0,Pending
+3,1020,Accounts Receivable,2024,7,SalesInvoice,SalesInvoice,593,2451363.06,0.0,Pending
+3,1020,Accounts Receivable,2024,8,SalesInvoice,SalesInvoice,570,2248784.39,0.0,Pending
+3,1020,Accounts Receivable,2024,9,SalesInvoice,SalesInvoice,591,2710818.67,0.0,Pending
+3,1020,Accounts Receivable,2024,10,SalesInvoice,SalesInvoice,583,2686835.68,0.0,Pending
+3,1020,Accounts Receivable,2024,11,SalesInvoice,SalesInvoice,632,2469525.18,0.0,Pending
+3,1020,Accounts Receivable,2024,12,SalesInvoice,SalesInvoice,637,2820128.60,0.0,Pending
+3,1020,Accounts Receivable,2025,1,SalesInvoice,SalesInvoice,603,2725677.88,0.0,Pending
+3,1020,Accounts Receivable,2025,2,SalesInvoice,SalesInvoice,559,2381679.37,0.0,Pending
+3,1020,Accounts Receivable,2025,3,SalesInvoice,SalesInvoice,588,2769449.97,0.0,Pending
+3,1020,Accounts Receivable,2025,4,SalesInvoice,SalesInvoice,554,2464684.30,0.0,Pending
+3,1020,Accounts Receivable,2025,5,SalesInvoice,SalesInvoice,633,2821185.60,0.0,Pending
+3,1020,Accounts Receivable,2025,6,SalesInvoice,SalesInvoice,570,2625719.45,0.0,Pending
+3,1020,Accounts Receivable,2025,7,SalesInvoice,SalesInvoice,539,2573564.60,0.0,Pending
+3,1020,Accounts Receivable,2025,8,SalesInvoice,SalesInvoice,601,2819604.08,0.0,Pending
+3,1020,Accounts Receivable,2025,9,SalesInvoice,SalesInvoice,567,2488886.30,0.0,Pending
+3,1020,Accounts Receivable,2025,10,SalesInvoice,SalesInvoice,628,2915316.78,0.0,Pending
+3,1020,Accounts Receivable,2025,11,SalesInvoice,SalesInvoice,572,2273801.08,0.0,Pending
+3,1020,Accounts Receivable,2025,12,SalesInvoice,SalesInvoice,594,2650989.54,0.0,Pending
+3,1020,Accounts Receivable,2026,1,SalesInvoice,SalesInvoice,641,2889214.91,0.0,Pending
+3,1020,Accounts Receivable,2026,2,SalesInvoice,SalesInvoice,579,2426785.20,0.0,Pending
+3,1020,Accounts Receivable,2026,3,SalesInvoice,SalesInvoice,628,2786070.25,0.0,Pending
+3,1020,Accounts Receivable,2026,4,SalesInvoice,SalesInvoice,593,2628384.22,0.0,Pending
+3,1020,Accounts Receivable,2026,5,SalesInvoice,SalesInvoice,603,2841853.28,0.0,Pending
+3,1020,Accounts Receivable,2026,6,SalesInvoice,SalesInvoice,586,2739324.05,0.0,Pending
+3,1020,Accounts Receivable,2026,7,SalesInvoice,SalesInvoice,545,2434704.15,0.0,Pending
+3,1020,Accounts Receivable,2026,8,SalesInvoice,SalesInvoice,577,2631704.62,0.0,Pending
+3,1020,Accounts Receivable,2026,9,SalesInvoice,SalesInvoice,634,2731589.58,0.0,Pending
+3,1020,Accounts Receivable,2026,10,SalesInvoice,SalesInvoice,584,2465380.92,0.0,Pending
+3,1020,Accounts Receivable,2026,11,SalesInvoice,SalesInvoice,637,2648060.04,0.0,Pending
+3,1020,Accounts Receivable,2026,12,SalesInvoice,SalesInvoice,567,2700963.71,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,1,CashReceipt,CashReceipt,84,82612.33,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,2,CashReceipt,CashReceipt,139,541586.93,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,3,CashReceipt,CashReceipt,181,1635617.91,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,4,CashReceipt,CashReceipt,194,2291230.16,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,5,CashReceipt,CashReceipt,201,2498257.30,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,6,CashReceipt,CashReceipt,204,2567456.09,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,7,CashReceipt,CashReceipt,208,2505371.47,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,8,CashReceipt,CashReceipt,212,2458509.67,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,9,CashReceipt,CashReceipt,210,2402775.35,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,10,CashReceipt,CashReceipt,217,2383063.58,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,11,CashReceipt,CashReceipt,213,2549463.53,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,12,CashReceipt,CashReceipt,211,2658664.04,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,1,CashReceipt,CashReceipt,212,2616112.07,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,2,CashReceipt,CashReceipt,212,2360714.07,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,3,CashReceipt,CashReceipt,212,2671022.63,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,4,CashReceipt,CashReceipt,212,2822570.56,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,5,CashReceipt,CashReceipt,217,2567642.85,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,6,CashReceipt,CashReceipt,217,2655490.24,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,7,CashReceipt,CashReceipt,212,2640811.52,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,8,CashReceipt,CashReceipt,215,2697019.38,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,9,CashReceipt,CashReceipt,217,2614872.95,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,10,CashReceipt,CashReceipt,216,2633245.41,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,11,CashReceipt,CashReceipt,215,2726825.27,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,12,CashReceipt,CashReceipt,209,2627606.25,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,1,CashReceipt,CashReceipt,214,2568978.33,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,2,CashReceipt,CashReceipt,217,2399077.07,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,3,CashReceipt,CashReceipt,212,2680504.47,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,4,CashReceipt,CashReceipt,217,2790531.93,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,5,CashReceipt,CashReceipt,215,2814390.56,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,6,CashReceipt,CashReceipt,215,2595258.53,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,7,CashReceipt,CashReceipt,212,2734736.60,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,8,CashReceipt,CashReceipt,220,2692485.90,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,9,CashReceipt,CashReceipt,214,2596063.78,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,10,CashReceipt,CashReceipt,209,2687464.12,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,11,CashReceipt,CashReceipt,213,2500559.92,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,12,CashReceipt,CashReceipt,211,2628030.52,0.0,Pending
+3,1020,Accounts Receivable,2024,1,CashReceiptApplication,CashReceiptApplication,92,0.0,80576.55,Pending
+3,1020,Accounts Receivable,2024,2,CashReceiptApplication,CashReceiptApplication,221,0.0,542189.77,Pending
+3,1020,Accounts Receivable,2024,3,CashReceiptApplication,CashReceiptApplication,481,0.0,1637050.85,Pending
+3,1020,Accounts Receivable,2024,4,CashReceiptApplication,CashReceiptApplication,678,0.0,2291230.16,Pending
+3,1020,Accounts Receivable,2024,5,CashReceiptApplication,CashReceiptApplication,776,0.0,2498257.30,Pending
+3,1020,Accounts Receivable,2024,6,CashReceiptApplication,CashReceiptApplication,792,0.0,2567456.09,Pending
+3,1020,Accounts Receivable,2024,7,CashReceiptApplication,CashReceiptApplication,793,0.0,2505371.47,Pending
+3,1020,Accounts Receivable,2024,8,CashReceiptApplication,CashReceiptApplication,798,0.0,2458509.67,Pending
+3,1020,Accounts Receivable,2024,9,CashReceiptApplication,CashReceiptApplication,776,0.0,2402775.35,Pending
+3,1020,Accounts Receivable,2024,10,CashReceiptApplication,CashReceiptApplication,795,0.0,2383063.58,Pending
+3,1020,Accounts Receivable,2024,11,CashReceiptApplication,CashReceiptApplication,765,0.0,2549463.53,Pending
+3,1020,Accounts Receivable,2024,12,CashReceiptApplication,CashReceiptApplication,835,0.0,2658664.04,Pending
+3,1020,Accounts Receivable,2025,1,CashReceiptApplication,CashReceiptApplication,818,0.0,2616112.07,Pending
+3,1020,Accounts Receivable,2025,2,CashReceiptApplication,CashReceiptApplication,785,0.0,2360714.07,Pending
+3,1020,Accounts Receivable,2025,3,CashReceiptApplication,CashReceiptApplication,787,0.0,2671022.63,Pending
+3,1020,Accounts Receivable,2025,4,CashReceiptApplication,CashReceiptApplication,858,0.0,2822570.56,Pending
+3,1020,Accounts Receivable,2025,5,CashReceiptApplication,CashReceiptApplication,779,0.0,2567642.85,Pending
+3,1020,Accounts Receivable,2025,6,CashReceiptApplication,CashReceiptApplication,826,0.0,2655490.24,Pending
+3,1020,Accounts Receivable,2025,7,CashReceiptApplication,CashReceiptApplication,774,0.0,2640811.52,Pending
+3,1020,Accounts Receivable,2025,8,CashReceiptApplication,CashReceiptApplication,774,0.0,2697019.38,Pending
+3,1020,Accounts Receivable,2025,9,CashReceiptApplication,CashReceiptApplication,795,0.0,2614872.95,Pending
+3,1020,Accounts Receivable,2025,10,CashReceiptApplication,CashReceiptApplication,786,0.0,2633245.41,Pending
+3,1020,Accounts Receivable,2025,11,CashReceiptApplication,CashReceiptApplication,805,0.0,2726825.27,Pending
+3,1020,Accounts Receivable,2025,12,CashReceiptApplication,CashReceiptApplication,804,0.0,2627606.25,Pending
+3,1020,Accounts Receivable,2026,1,CashReceiptApplication,CashReceiptApplication,839,0.0,2568978.33,Pending
+3,1020,Accounts Receivable,2026,2,CashReceiptApplication,CashReceiptApplication,772,0.0,2399077.07,Pending
+3,1020,Accounts Receivable,2026,3,CashReceiptApplication,CashReceiptApplication,817,0.0,2680504.47,Pending
+3,1020,Accounts Receivable,2026,4,CashReceiptApplication,CashReceiptApplication,847,0.0,2790531.93,Pending
+3,1020,Accounts Receivable,2026,5,CashReceiptApplication,CashReceiptApplication,834,0.0,2814390.56,Pending
+3,1020,Accounts Receivable,2026,6,CashReceiptApplication,CashReceiptApplication,781,0.0,2595258.53,Pending
+3,1020,Accounts Receivable,2026,7,CashReceiptApplication,CashReceiptApplication,800,0.0,2734736.60,Pending
+3,1020,Accounts Receivable,2026,8,CashReceiptApplication,CashReceiptApplication,775,0.0,2692485.90,Pending
+3,1020,Accounts Receivable,2026,9,CashReceiptApplication,CashReceiptApplication,803,0.0,2596063.78,Pending
+3,1020,Accounts Receivable,2026,10,CashReceiptApplication,CashReceiptApplication,814,0.0,2687464.12,Pending
+3,1020,Accounts Receivable,2026,11,CashReceiptApplication,CashReceiptApplication,812,0.0,2500559.92,Pending
+3,1020,Accounts Receivable,2026,12,CashReceiptApplication,CashReceiptApplication,830,0.0,2628030.52,Pending
+3,1020,Accounts Receivable,2024,1,CreditMemo,CreditMemo,1,0.0,596.54,Pending
+3,1020,Accounts Receivable,2024,2,CreditMemo,CreditMemo,7,0.0,4867.90,Pending
+3,1020,Accounts Receivable,2024,3,CreditMemo,CreditMemo,13,0.0,9148.29,Pending
+3,1020,Accounts Receivable,2024,4,CreditMemo,CreditMemo,14,0.0,14680.35,Pending
+3,1020,Accounts Receivable,2024,5,CreditMemo,CreditMemo,7,0.0,13847.19,Pending
+3,1020,Accounts Receivable,2024,6,CreditMemo,CreditMemo,8,0.0,6729.33,Pending
+3,1020,Accounts Receivable,2024,7,CreditMemo,CreditMemo,10,0.0,11924.32,Pending
+3,1020,Accounts Receivable,2024,8,CreditMemo,CreditMemo,12,0.0,5637.01,Pending
+3,1020,Accounts Receivable,2024,9,CreditMemo,CreditMemo,10,0.0,20257.56,Pending
+3,1020,Accounts Receivable,2024,10,CreditMemo,CreditMemo,11,0.0,10908.86,Pending
+3,1020,Accounts Receivable,2024,11,CreditMemo,CreditMemo,8,0.0,4330.38,Pending
+3,1020,Accounts Receivable,2024,12,CreditMemo,CreditMemo,10,0.0,5367.77,Pending
+3,1020,Accounts Receivable,2025,1,CreditMemo,CreditMemo,12,0.0,10346.52,Pending
+3,1020,Accounts Receivable,2025,2,CreditMemo,CreditMemo,14,0.0,10260.06,Pending
+3,1020,Accounts Receivable,2025,3,CreditMemo,CreditMemo,13,0.0,14344.83,Pending
+3,1020,Accounts Receivable,2025,4,CreditMemo,CreditMemo,13,0.0,9375.22,Pending
+3,1020,Accounts Receivable,2025,5,CreditMemo,CreditMemo,10,0.0,4581.57,Pending
+3,1020,Accounts Receivable,2025,6,CreditMemo,CreditMemo,19,0.0,10181.21,Pending
+3,1020,Accounts Receivable,2025,7,CreditMemo,CreditMemo,14,0.0,8867.86,Pending
+3,1020,Accounts Receivable,2025,8,CreditMemo,CreditMemo,13,0.0,19602.19,Pending
+3,1020,Accounts Receivable,2025,9,CreditMemo,CreditMemo,7,0.0,6754.84,Pending
+3,1020,Accounts Receivable,2025,10,CreditMemo,CreditMemo,14,0.0,11550.49,Pending
+3,1020,Accounts Receivable,2025,11,CreditMemo,CreditMemo,9,0.0,11786.70,Pending
+3,1020,Accounts Receivable,2025,12,CreditMemo,CreditMemo,16,0.0,13221.93,Pending
+3,1020,Accounts Receivable,2026,1,CreditMemo,CreditMemo,12,0.0,16845.03,Pending
+3,1020,Accounts Receivable,2026,2,CreditMemo,CreditMemo,11,0.0,11665.95,Pending
+3,1020,Accounts Receivable,2026,3,CreditMemo,CreditMemo,16,0.0,9494.63,Pending
+3,1020,Accounts Receivable,2026,4,CreditMemo,CreditMemo,5,0.0,1866.28,Pending
+3,1020,Accounts Receivable,2026,5,CreditMemo,CreditMemo,10,0.0,15343.59,Pending
+3,1020,Accounts Receivable,2026,6,CreditMemo,CreditMemo,14,0.0,11800.23,Pending
+3,1020,Accounts Receivable,2026,7,CreditMemo,CreditMemo,19,0.0,18964.68,Pending
+3,1020,Accounts Receivable,2026,8,CreditMemo,CreditMemo,13,0.0,26816.87,Pending
+3,1020,Accounts Receivable,2026,9,CreditMemo,CreditMemo,10,0.0,8812.33,Pending
+3,1020,Accounts Receivable,2026,10,CreditMemo,CreditMemo,15,0.0,20368.74,Pending
+3,1020,Accounts Receivable,2026,11,CreditMemo,CreditMemo,15,0.0,21246.86,Pending
+3,1020,Accounts Receivable,2026,12,CreditMemo,CreditMemo,10,0.0,9719.92,Pending
+2,1010,Cash and Cash Equivalents,2024,2,CustomerRefund,CustomerRefund,3,0.0,2937.55,Pending
+2,1010,Cash and Cash Equivalents,2024,3,CustomerRefund,CustomerRefund,2,0.0,2089.33,Pending
+2,1010,Cash and Cash Equivalents,2024,4,CustomerRefund,CustomerRefund,4,0.0,1949.89,Pending
+2,1010,Cash and Cash Equivalents,2024,5,CustomerRefund,CustomerRefund,8,0.0,7443.50,Pending
+2,1010,Cash and Cash Equivalents,2024,6,CustomerRefund,CustomerRefund,4,0.0,4302.61,Pending
+2,1010,Cash and Cash Equivalents,2024,7,CustomerRefund,CustomerRefund,4,0.0,3530.50,Pending
+2,1010,Cash and Cash Equivalents,2024,8,CustomerRefund,CustomerRefund,8,0.0,5522.31,Pending
+2,1010,Cash and Cash Equivalents,2024,9,CustomerRefund,CustomerRefund,7,0.0,5966.50,Pending
+2,1010,Cash and Cash Equivalents,2024,10,CustomerRefund,CustomerRefund,5,0.0,2624.49,Pending
+2,1010,Cash and Cash Equivalents,2024,11,CustomerRefund,CustomerRefund,3,0.0,3966.82,Pending
+2,1010,Cash and Cash Equivalents,2024,12,CustomerRefund,CustomerRefund,7,0.0,4695.25,Pending
+2,1010,Cash and Cash Equivalents,2025,1,CustomerRefund,CustomerRefund,6,0.0,5648.32,Pending
+2,1010,Cash and Cash Equivalents,2025,2,CustomerRefund,CustomerRefund,7,0.0,7708.65,Pending
+2,1010,Cash and Cash Equivalents,2025,3,CustomerRefund,CustomerRefund,9,0.0,10120.13,Pending
+2,1010,Cash and Cash Equivalents,2025,4,CustomerRefund,CustomerRefund,9,0.0,4269.64,Pending
+2,1010,Cash and Cash Equivalents,2025,5,CustomerRefund,CustomerRefund,7,0.0,6399.95,Pending
+2,1010,Cash and Cash Equivalents,2025,6,CustomerRefund,CustomerRefund,6,0.0,22471.71,Pending
+2,1010,Cash and Cash Equivalents,2025,7,CustomerRefund,CustomerRefund,4,0.0,2055.02,Pending
+2,1010,Cash and Cash Equivalents,2025,8,CustomerRefund,CustomerRefund,5,0.0,2439.31,Pending
+2,1010,Cash and Cash Equivalents,2025,9,CustomerRefund,CustomerRefund,6,0.0,10196.65,Pending
+2,1010,Cash and Cash Equivalents,2025,10,CustomerRefund,CustomerRefund,9,0.0,5508.35,Pending
+2,1010,Cash and Cash Equivalents,2025,11,CustomerRefund,CustomerRefund,7,0.0,4845.77,Pending
+2,1010,Cash and Cash Equivalents,2025,12,CustomerRefund,CustomerRefund,9,0.0,4918.35,Pending
+2,1010,Cash and Cash Equivalents,2026,1,CustomerRefund,CustomerRefund,7,0.0,5613.43,Pending
+2,1010,Cash and Cash Equivalents,2026,2,CustomerRefund,CustomerRefund,11,0.0,10339.99,Pending
+2,1010,Cash and Cash Equivalents,2026,3,CustomerRefund,CustomerRefund,5,0.0,6606.30,Pending
+2,1010,Cash and Cash Equivalents,2026,4,CustomerRefund,CustomerRefund,3,0.0,3559.19,Pending
+2,1010,Cash and Cash Equivalents,2026,5,CustomerRefund,CustomerRefund,9,0.0,9870.01,Pending
+2,1010,Cash and Cash Equivalents,2026,6,CustomerRefund,CustomerRefund,5,0.0,2081.34,Pending
+2,1010,Cash and Cash Equivalents,2026,7,CustomerRefund,CustomerRefund,5,0.0,4450.57,Pending
+2,1010,Cash and Cash Equivalents,2026,8,CustomerRefund,CustomerRefund,8,0.0,14196.64,Pending
+2,1010,Cash and Cash Equivalents,2026,9,CustomerRefund,CustomerRefund,5,0.0,6290.41,Pending
+2,1010,Cash and Cash Equivalents,2026,10,CustomerRefund,CustomerRefund,11,0.0,10058.27,Pending
+2,1010,Cash and Cash Equivalents,2026,11,CustomerRefund,CustomerRefund,6,0.0,3730.51,Pending
+2,1010,Cash and Cash Equivalents,2026,12,CustomerRefund,CustomerRefund,8,0.0,8311.16,Pending
+2,1010,Cash and Cash Equivalents,2024,2,SalesCommissionPayment,SalesCommissionPayment,3,0.0,27757.80,Pending
+2,1010,Cash and Cash Equivalents,2024,3,SalesCommissionPayment,SalesCommissionPayment,3,0.0,42729.78,Pending
+2,1010,Cash and Cash Equivalents,2024,4,SalesCommissionPayment,SalesCommissionPayment,3,0.0,43372.34,Pending
+2,1010,Cash and Cash Equivalents,2024,5,SalesCommissionPayment,SalesCommissionPayment,3,0.0,44874.01,Pending
+2,1010,Cash and Cash Equivalents,2024,6,SalesCommissionPayment,SalesCommissionPayment,5,0.0,43893.70,Pending
+2,1010,Cash and Cash Equivalents,2024,7,SalesCommissionPayment,SalesCommissionPayment,5,0.0,44879.77,Pending
+2,1010,Cash and Cash Equivalents,2024,8,SalesCommissionPayment,SalesCommissionPayment,6,0.0,43077.15,Pending
+2,1010,Cash and Cash Equivalents,2024,9,SalesCommissionPayment,SalesCommissionPayment,6,0.0,39638.85,Pending
+2,1010,Cash and Cash Equivalents,2024,10,SalesCommissionPayment,SalesCommissionPayment,6,0.0,47307.45,Pending
+2,1010,Cash and Cash Equivalents,2024,11,SalesCommissionPayment,SalesCommissionPayment,6,0.0,48325.89,Pending
+2,1010,Cash and Cash Equivalents,2024,12,SalesCommissionPayment,SalesCommissionPayment,6,0.0,44210.01,Pending
+2,1010,Cash and Cash Equivalents,2025,1,SalesCommissionPayment,SalesCommissionPayment,6,0.0,49227.86,Pending
+2,1010,Cash and Cash Equivalents,2025,2,SalesCommissionPayment,SalesCommissionPayment,6,0.0,47928.87,Pending
+2,1010,Cash and Cash Equivalents,2025,3,SalesCommissionPayment,SalesCommissionPayment,6,0.0,43747.64,Pending
+2,1010,Cash and Cash Equivalents,2025,4,SalesCommissionPayment,SalesCommissionPayment,6,0.0,50205.77,Pending
+2,1010,Cash and Cash Equivalents,2025,5,SalesCommissionPayment,SalesCommissionPayment,6,0.0,45166.17,Pending
+2,1010,Cash and Cash Equivalents,2025,6,SalesCommissionPayment,SalesCommissionPayment,6,0.0,51920.82,Pending
+2,1010,Cash and Cash Equivalents,2025,7,SalesCommissionPayment,SalesCommissionPayment,6,0.0,45989.89,Pending
+2,1010,Cash and Cash Equivalents,2025,8,SalesCommissionPayment,SalesCommissionPayment,6,0.0,45280.08,Pending
+2,1010,Cash and Cash Equivalents,2025,9,SalesCommissionPayment,SalesCommissionPayment,6,0.0,50882.69,Pending
+2,1010,Cash and Cash Equivalents,2025,10,SalesCommissionPayment,SalesCommissionPayment,6,0.0,45286.75,Pending
+2,1010,Cash and Cash Equivalents,2025,11,SalesCommissionPayment,SalesCommissionPayment,6,0.0,49576.54,Pending
+2,1010,Cash and Cash Equivalents,2025,12,SalesCommissionPayment,SalesCommissionPayment,6,0.0,41073.85,Pending
+2,1010,Cash and Cash Equivalents,2026,1,SalesCommissionPayment,SalesCommissionPayment,6,0.0,48071.71,Pending
+2,1010,Cash and Cash Equivalents,2026,2,SalesCommissionPayment,SalesCommissionPayment,6,0.0,48814.01,Pending
+2,1010,Cash and Cash Equivalents,2026,3,SalesCommissionPayment,SalesCommissionPayment,6,0.0,45451.89,Pending
+2,1010,Cash and Cash Equivalents,2026,4,SalesCommissionPayment,SalesCommissionPayment,6,0.0,50999.06,Pending
+2,1010,Cash and Cash Equivalents,2026,5,SalesCommissionPayment,SalesCommissionPayment,6,0.0,46969.06,Pending
+2,1010,Cash and Cash Equivalents,2026,6,SalesCommissionPayment,SalesCommissionPayment,6,0.0,49609.46,Pending
+2,1010,Cash and Cash Equivalents,2026,7,SalesCommissionPayment,SalesCommissionPayment,6,0.0,47757.89,Pending
+2,1010,Cash and Cash Equivalents,2026,8,SalesCommissionPayment,SalesCommissionPayment,6,0.0,42442.08,Pending
+2,1010,Cash and Cash Equivalents,2026,9,SalesCommissionPayment,SalesCommissionPayment,6,0.0,47232.72,Pending
+2,1010,Cash and Cash Equivalents,2026,10,SalesCommissionPayment,SalesCommissionPayment,6,0.0,48380.47,Pending
+2,1010,Cash and Cash Equivalents,2026,11,SalesCommissionPayment,SalesCommissionPayment,6,0.0,43548.87,Pending
+2,1010,Cash and Cash Equivalents,2026,12,SalesCommissionPayment,SalesCommissionPayment,6,0.0,46283.87,Pending
+92,1090,Manufacturing Cost Clearing,2024,2,PayrollSummary,PayrollSummary,2,285238.65,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,3,PayrollSummary,PayrollSummary,3,351489.33,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,4,PayrollSummary,PayrollSummary,2,241741.39,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,5,PayrollSummary,PayrollSummary,2,226727.36,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,6,PayrollSummary,PayrollSummary,2,227697.50,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,7,PayrollSummary,PayrollSummary,2,223053.95,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,8,PayrollSummary,PayrollSummary,3,381266.24,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,9,PayrollSummary,PayrollSummary,2,216255.66,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,10,PayrollSummary,PayrollSummary,2,228304.09,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,11,PayrollSummary,PayrollSummary,2,223410.34,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2024,12,PayrollSummary,PayrollSummary,2,243366.60,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,1,PayrollSummary,PayrollSummary,3,351318.77,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,2,PayrollSummary,PayrollSummary,2,285824.44,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,3,PayrollSummary,PayrollSummary,2,255083.43,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,4,PayrollSummary,PayrollSummary,2,259842.65,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,5,PayrollSummary,PayrollSummary,2,217391.38,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,6,PayrollSummary,PayrollSummary,2,239099.76,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,7,PayrollSummary,PayrollSummary,2,252814.39,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,8,PayrollSummary,PayrollSummary,3,425841.17,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,9,PayrollSummary,PayrollSummary,2,233324.71,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,10,PayrollSummary,PayrollSummary,2,283796.69,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,11,PayrollSummary,PayrollSummary,2,260375.25,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2025,12,PayrollSummary,PayrollSummary,2,285167.95,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,1,PayrollSummary,PayrollSummary,3,429856.39,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,2,PayrollSummary,PayrollSummary,2,296567.31,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,3,PayrollSummary,PayrollSummary,2,294373.86,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,4,PayrollSummary,PayrollSummary,2,277254.48,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,5,PayrollSummary,PayrollSummary,2,288507.49,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,6,PayrollSummary,PayrollSummary,2,302286.34,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,7,PayrollSummary,PayrollSummary,3,454227.15,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,8,PayrollSummary,PayrollSummary,2,284500.04,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,9,PayrollSummary,PayrollSummary,2,282857.64,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,10,PayrollSummary,PayrollSummary,2,296487.56,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,11,PayrollSummary,PayrollSummary,2,302213.28,0.0,Pending
+92,1090,Manufacturing Cost Clearing,2026,12,PayrollSummary,PayrollSummary,2,306265.60,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,1,PayrollLiabilityRemittance,PayrollLiabilityRemittance,3,0.0,38298.37,Pending
+2,1010,Cash and Cash Equivalents,2024,2,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,149382.62,Pending
+2,1010,Cash and Cash Equivalents,2024,3,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,134178.52,Pending
+2,1010,Cash and Cash Equivalents,2024,4,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,138917.27,Pending
+2,1010,Cash and Cash Equivalents,2024,5,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,165525.56,Pending
+2,1010,Cash and Cash Equivalents,2024,6,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,132028.42,Pending
+2,1010,Cash and Cash Equivalents,2024,7,PayrollLiabilityRemittance,PayrollLiabilityRemittance,8,0.0,171189.42,Pending
+2,1010,Cash and Cash Equivalents,2024,8,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,146067.14,Pending
+2,1010,Cash and Cash Equivalents,2024,9,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,139248.69,Pending
+2,1010,Cash and Cash Equivalents,2024,10,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,139266.97,Pending
+2,1010,Cash and Cash Equivalents,2024,11,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,158428.94,Pending
+2,1010,Cash and Cash Equivalents,2024,12,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,157004.95,Pending
+2,1010,Cash and Cash Equivalents,2025,1,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,159890.06,Pending
+2,1010,Cash and Cash Equivalents,2025,2,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,151729.02,Pending
+2,1010,Cash and Cash Equivalents,2025,3,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,150287.49,Pending
+2,1010,Cash and Cash Equivalents,2025,4,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,143989.63,Pending
+2,1010,Cash and Cash Equivalents,2025,5,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,160867.30,Pending
+2,1010,Cash and Cash Equivalents,2025,6,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,156756.04,Pending
+2,1010,Cash and Cash Equivalents,2025,7,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,163830.03,Pending
+2,1010,Cash and Cash Equivalents,2025,8,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,153491.79,Pending
+2,1010,Cash and Cash Equivalents,2025,9,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,148415.82,Pending
+2,1010,Cash and Cash Equivalents,2025,10,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,178723.18,Pending
+2,1010,Cash and Cash Equivalents,2025,11,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,143181.95,Pending
+2,1010,Cash and Cash Equivalents,2025,12,PayrollLiabilityRemittance,PayrollLiabilityRemittance,8,0.0,188999.98,Pending
+2,1010,Cash and Cash Equivalents,2026,1,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,154701.18,Pending
+2,1010,Cash and Cash Equivalents,2026,2,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,161089.09,Pending
+2,1010,Cash and Cash Equivalents,2026,3,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,153944.77,Pending
+2,1010,Cash and Cash Equivalents,2026,4,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,155446.63,Pending
+2,1010,Cash and Cash Equivalents,2026,5,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,176032.18,Pending
+2,1010,Cash and Cash Equivalents,2026,6,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,168856.96,Pending
+2,1010,Cash and Cash Equivalents,2026,7,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,186580.66,Pending
+2,1010,Cash and Cash Equivalents,2026,8,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,161881.79,Pending
+2,1010,Cash and Cash Equivalents,2026,9,PayrollLiabilityRemittance,PayrollLiabilityRemittance,6,0.0,153348.31,Pending
+2,1010,Cash and Cash Equivalents,2026,10,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,179247.48,Pending
+2,1010,Cash and Cash Equivalents,2026,11,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,175199.66,Pending
+2,1010,Cash and Cash Equivalents,2026,12,PayrollLiabilityRemittance,PayrollLiabilityRemittance,7,0.0,178897.97,Pending
+92,1090,Manufacturing Cost Clearing,2024,1,ProductionCompletion,ProductionCompletion,89,0.0,23327.60,Pending
+92,1090,Manufacturing Cost Clearing,2024,2,ProductionCompletion,ProductionCompletion,793,0.0,390748.94,Pending
+92,1090,Manufacturing Cost Clearing,2024,3,ProductionCompletion,ProductionCompletion,752,0.0,397471.64,Pending
+92,1090,Manufacturing Cost Clearing,2024,4,ProductionCompletion,ProductionCompletion,762,0.0,423115.81,Pending
+92,1090,Manufacturing Cost Clearing,2024,5,ProductionCompletion,ProductionCompletion,519,0.0,282290.19,Pending
+92,1090,Manufacturing Cost Clearing,2024,6,ProductionCompletion,ProductionCompletion,680,0.0,373373.92,Pending
+92,1090,Manufacturing Cost Clearing,2024,7,ProductionCompletion,ProductionCompletion,445,0.0,202689.57,Pending
+92,1090,Manufacturing Cost Clearing,2024,8,ProductionCompletion,ProductionCompletion,507,0.0,234604.63,Pending
+92,1090,Manufacturing Cost Clearing,2024,9,ProductionCompletion,ProductionCompletion,308,0.0,141387.90,Pending
+92,1090,Manufacturing Cost Clearing,2024,10,ProductionCompletion,ProductionCompletion,538,0.0,277225.46,Pending
+92,1090,Manufacturing Cost Clearing,2024,11,ProductionCompletion,ProductionCompletion,444,0.0,258640.67,Pending
+92,1090,Manufacturing Cost Clearing,2024,12,ProductionCompletion,ProductionCompletion,605,0.0,353333.29,Pending
+92,1090,Manufacturing Cost Clearing,2025,1,ProductionCompletion,ProductionCompletion,503,0.0,256941.68,Pending
+92,1090,Manufacturing Cost Clearing,2025,2,ProductionCompletion,ProductionCompletion,446,0.0,231555.56,Pending
+92,1090,Manufacturing Cost Clearing,2025,3,ProductionCompletion,ProductionCompletion,388,0.0,188463.22,Pending
+92,1090,Manufacturing Cost Clearing,2025,4,ProductionCompletion,ProductionCompletion,448,0.0,217386.88,Pending
+92,1090,Manufacturing Cost Clearing,2025,5,ProductionCompletion,ProductionCompletion,441,0.0,233703.35,Pending
+92,1090,Manufacturing Cost Clearing,2025,6,ProductionCompletion,ProductionCompletion,492,0.0,288372.03,Pending
+92,1090,Manufacturing Cost Clearing,2025,7,ProductionCompletion,ProductionCompletion,477,0.0,266683.50,Pending
+92,1090,Manufacturing Cost Clearing,2025,8,ProductionCompletion,ProductionCompletion,485,0.0,270837.00,Pending
+92,1090,Manufacturing Cost Clearing,2025,9,ProductionCompletion,ProductionCompletion,435,0.0,229551.78,Pending
+92,1090,Manufacturing Cost Clearing,2025,10,ProductionCompletion,ProductionCompletion,592,0.0,343298.76,Pending
+92,1090,Manufacturing Cost Clearing,2025,11,ProductionCompletion,ProductionCompletion,416,0.0,289317.61,Pending
+92,1090,Manufacturing Cost Clearing,2025,12,ProductionCompletion,ProductionCompletion,472,0.0,317677.63,Pending
+92,1090,Manufacturing Cost Clearing,2026,1,ProductionCompletion,ProductionCompletion,413,0.0,248613.12,Pending
+92,1090,Manufacturing Cost Clearing,2026,2,ProductionCompletion,ProductionCompletion,385,0.0,237028.37,Pending
+92,1090,Manufacturing Cost Clearing,2026,3,ProductionCompletion,ProductionCompletion,407,0.0,222049.16,Pending
+92,1090,Manufacturing Cost Clearing,2026,4,ProductionCompletion,ProductionCompletion,453,0.0,263507.79,Pending
+92,1090,Manufacturing Cost Clearing,2026,5,ProductionCompletion,ProductionCompletion,398,0.0,260376.53,Pending
+92,1090,Manufacturing Cost Clearing,2026,6,ProductionCompletion,ProductionCompletion,498,0.0,309877.79,Pending
+92,1090,Manufacturing Cost Clearing,2026,7,ProductionCompletion,ProductionCompletion,449,0.0,279647.10,Pending
+92,1090,Manufacturing Cost Clearing,2026,8,ProductionCompletion,ProductionCompletion,422,0.0,254979.81,Pending
+92,1090,Manufacturing Cost Clearing,2026,9,ProductionCompletion,ProductionCompletion,491,0.0,276980.86,Pending
+92,1090,Manufacturing Cost Clearing,2026,10,ProductionCompletion,ProductionCompletion,433,0.0,257789.87,Pending
+92,1090,Manufacturing Cost Clearing,2026,11,ProductionCompletion,ProductionCompletion,525,0.0,352748.26,Pending
+92,1090,Manufacturing Cost Clearing,2026,12,ProductionCompletion,ProductionCompletion,441,0.0,302823.88,Pending
+92,1090,Manufacturing Cost Clearing,2024,2,WorkOrderClose,WorkOrderClose,290,6935.01,306669.45,Pending
+92,1090,Manufacturing Cost Clearing,2024,3,WorkOrderClose,WorkOrderClose,812,78433.52,75818.56,Pending
+92,1090,Manufacturing Cost Clearing,2024,4,WorkOrderClose,WorkOrderClose,566,68477.81,102414.53,Pending
+92,1090,Manufacturing Cost Clearing,2024,5,WorkOrderClose,WorkOrderClose,487,68881.33,69807.14,Pending
+92,1090,Manufacturing Cost Clearing,2024,6,WorkOrderClose,WorkOrderClose,466,53387.53,124287.49,Pending
+92,1090,Manufacturing Cost Clearing,2024,7,WorkOrderClose,WorkOrderClose,362,47696.85,134319.70,Pending
+92,1090,Manufacturing Cost Clearing,2024,8,WorkOrderClose,WorkOrderClose,462,47704.97,257105.10,Pending
+92,1090,Manufacturing Cost Clearing,2024,9,WorkOrderClose,WorkOrderClose,218,17834.30,182165.95,Pending
+92,1090,Manufacturing Cost Clearing,2024,10,WorkOrderClose,WorkOrderClose,378,31818.56,147516.88,Pending
+92,1090,Manufacturing Cost Clearing,2024,11,WorkOrderClose,WorkOrderClose,342,56023.03,148702.72,Pending
+92,1090,Manufacturing Cost Clearing,2024,12,WorkOrderClose,WorkOrderClose,405,48306.58,157866.53,Pending
+92,1090,Manufacturing Cost Clearing,2025,1,WorkOrderClose,WorkOrderClose,467,65247.21,206549.38,Pending
+92,1090,Manufacturing Cost Clearing,2025,2,WorkOrderClose,WorkOrderClose,349,25963.54,186350.48,Pending
+92,1090,Manufacturing Cost Clearing,2025,3,WorkOrderClose,WorkOrderClose,278,19765.57,198768.70,Pending
+92,1090,Manufacturing Cost Clearing,2025,4,WorkOrderClose,WorkOrderClose,320,26799.27,192231.36,Pending
+92,1090,Manufacturing Cost Clearing,2025,5,WorkOrderClose,WorkOrderClose,310,43404.99,160929.04,Pending
+92,1090,Manufacturing Cost Clearing,2025,6,WorkOrderClose,WorkOrderClose,314,37696.82,172613.41,Pending
+92,1090,Manufacturing Cost Clearing,2025,7,WorkOrderClose,WorkOrderClose,354,38821.93,152697.90,Pending
+92,1090,Manufacturing Cost Clearing,2025,8,WorkOrderClose,WorkOrderClose,472,47382.27,252142.08,Pending
+92,1090,Manufacturing Cost Clearing,2025,9,WorkOrderClose,WorkOrderClose,293,27123.80,178807.49,Pending
+92,1090,Manufacturing Cost Clearing,2025,10,WorkOrderClose,WorkOrderClose,452,50676.43,163672.68,Pending
+92,1090,Manufacturing Cost Clearing,2025,11,WorkOrderClose,WorkOrderClose,280,35604.38,193352.84,Pending
+92,1090,Manufacturing Cost Clearing,2025,12,WorkOrderClose,WorkOrderClose,361,35787.61,155280.27,Pending
+92,1090,Manufacturing Cost Clearing,2026,1,WorkOrderClose,WorkOrderClose,371,35774.38,272510.82,Pending
+92,1090,Manufacturing Cost Clearing,2026,2,WorkOrderClose,WorkOrderClose,291,12845.24,190828.12,Pending
+92,1090,Manufacturing Cost Clearing,2026,3,WorkOrderClose,WorkOrderClose,281,20547.76,224814.87,Pending
+92,1090,Manufacturing Cost Clearing,2026,4,WorkOrderClose,WorkOrderClose,339,20734.56,176868.78,Pending
+92,1090,Manufacturing Cost Clearing,2026,5,WorkOrderClose,WorkOrderClose,287,34064.62,198217.10,Pending
+92,1090,Manufacturing Cost Clearing,2026,6,WorkOrderClose,WorkOrderClose,325,20940.69,218904.78,Pending
+92,1090,Manufacturing Cost Clearing,2026,7,WorkOrderClose,WorkOrderClose,409,43622.16,280563.63,Pending
+92,1090,Manufacturing Cost Clearing,2026,8,WorkOrderClose,WorkOrderClose,301,18382.49,182290.06,Pending
+92,1090,Manufacturing Cost Clearing,2026,9,WorkOrderClose,WorkOrderClose,352,21827.62,159142.98,Pending
+92,1090,Manufacturing Cost Clearing,2026,10,WorkOrderClose,WorkOrderClose,316,16416.02,201108.39,Pending
+92,1090,Manufacturing Cost Clearing,2026,11,WorkOrderClose,WorkOrderClose,378,34852.34,183585.53,Pending
+92,1090,Manufacturing Cost Clearing,2026,12,WorkOrderClose,WorkOrderClose,309,31518.74,181829.59,Pending
+22,2010,Accounts Payable,2024,1,PurchaseInvoice,PurchaseInvoice,34,0.0,277489.50,Pending
+22,2010,Accounts Payable,2024,2,PurchaseInvoice,PurchaseInvoice,164,0.0,645195.52,Pending
+22,2010,Accounts Payable,2024,3,PurchaseInvoice,PurchaseInvoice,305,0.0,1046854.25,Pending
+22,2010,Accounts Payable,2024,4,PurchaseInvoice,PurchaseInvoice,455,0.0,1537192.05,Pending
+22,2010,Accounts Payable,2024,5,PurchaseInvoice,PurchaseInvoice,572,0.0,1588252.36,Pending
+22,2010,Accounts Payable,2024,6,PurchaseInvoice,PurchaseInvoice,827,0.0,1715934.57,Pending
+22,2010,Accounts Payable,2024,7,PurchaseInvoice,PurchaseInvoice,859,0.0,1892187.98,Pending
+22,2010,Accounts Payable,2024,8,PurchaseInvoice,PurchaseInvoice,819,0.0,1066727.97,Pending
+22,2010,Accounts Payable,2024,9,PurchaseInvoice,PurchaseInvoice,686,0.0,903406.46,Pending
+22,2010,Accounts Payable,2024,10,PurchaseInvoice,PurchaseInvoice,699,0.0,1278146.71,Pending
+22,2010,Accounts Payable,2024,11,PurchaseInvoice,PurchaseInvoice,665,0.0,1326790.36,Pending
+22,2010,Accounts Payable,2024,12,PurchaseInvoice,PurchaseInvoice,860,0.0,1375231.98,Pending
+22,2010,Accounts Payable,2025,1,PurchaseInvoice,PurchaseInvoice,932,0.0,1265634.46,Pending
+22,2010,Accounts Payable,2025,2,PurchaseInvoice,PurchaseInvoice,1109,0.0,1893020.36,Pending
+22,2010,Accounts Payable,2025,3,PurchaseInvoice,PurchaseInvoice,1026,0.0,1305560.51,Pending
+22,2010,Accounts Payable,2025,4,PurchaseInvoice,PurchaseInvoice,1000,0.0,1285367.70,Pending
+22,2010,Accounts Payable,2025,5,PurchaseInvoice,PurchaseInvoice,1001,0.0,1586612.87,Pending
+22,2010,Accounts Payable,2025,6,PurchaseInvoice,PurchaseInvoice,933,0.0,1343976.06,Pending
+22,2010,Accounts Payable,2025,7,PurchaseInvoice,PurchaseInvoice,1136,0.0,1721096.93,Pending
+22,2010,Accounts Payable,2025,8,PurchaseInvoice,PurchaseInvoice,1230,0.0,1460783.58,Pending
+22,2010,Accounts Payable,2025,9,PurchaseInvoice,PurchaseInvoice,1301,0.0,1661492.20,Pending
+22,2010,Accounts Payable,2025,10,PurchaseInvoice,PurchaseInvoice,1318,0.0,1702293.09,Pending
+22,2010,Accounts Payable,2025,11,PurchaseInvoice,PurchaseInvoice,1244,0.0,1609050.68,Pending
+22,2010,Accounts Payable,2025,12,PurchaseInvoice,PurchaseInvoice,1277,0.0,1964614.19,Pending
+22,2010,Accounts Payable,2026,1,PurchaseInvoice,PurchaseInvoice,1482,0.0,2071166.67,Pending
+22,2010,Accounts Payable,2026,2,PurchaseInvoice,PurchaseInvoice,1541,0.0,1814344.76,Pending
+22,2010,Accounts Payable,2026,3,PurchaseInvoice,PurchaseInvoice,1537,0.0,1727458.07,Pending
+22,2010,Accounts Payable,2026,4,PurchaseInvoice,PurchaseInvoice,1386,0.0,1637305.88,Pending
+22,2010,Accounts Payable,2026,5,PurchaseInvoice,PurchaseInvoice,1404,0.0,1966547.88,Pending
+22,2010,Accounts Payable,2026,6,PurchaseInvoice,PurchaseInvoice,1575,0.0,2038626.94,Pending
+22,2010,Accounts Payable,2026,7,PurchaseInvoice,PurchaseInvoice,1697,0.0,1849737.00,Pending
+22,2010,Accounts Payable,2026,8,PurchaseInvoice,PurchaseInvoice,1723,0.0,1735048.53,Pending
+22,2010,Accounts Payable,2026,9,PurchaseInvoice,PurchaseInvoice,1753,0.0,1844440.45,Pending
+22,2010,Accounts Payable,2026,10,PurchaseInvoice,PurchaseInvoice,1897,0.0,2165552.51,Pending
+22,2010,Accounts Payable,2026,11,PurchaseInvoice,PurchaseInvoice,1875,0.0,2223427.54,Pending
+22,2010,Accounts Payable,2026,12,PurchaseInvoice,PurchaseInvoice,1882,0.0,1934744.30,Pending
+22,2010,Accounts Payable,2024,2,DisbursementPayment,DisbursementPayment,7,28595.38,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,2,DisbursementPayment,DisbursementPayment,7,0.0,28595.38,Pending
+22,2010,Accounts Payable,2024,3,DisbursementPayment,DisbursementPayment,75,354970.17,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,3,DisbursementPayment,DisbursementPayment,75,0.0,354970.17,Pending
+22,2010,Accounts Payable,2024,4,DisbursementPayment,DisbursementPayment,208,779124.38,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,4,DisbursementPayment,DisbursementPayment,208,0.0,779124.38,Pending
+22,2010,Accounts Payable,2024,5,DisbursementPayment,DisbursementPayment,338,1004738.23,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,5,DisbursementPayment,DisbursementPayment,338,0.0,1004738.23,Pending
+22,2010,Accounts Payable,2024,6,DisbursementPayment,DisbursementPayment,534,1377913.86,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,6,DisbursementPayment,DisbursementPayment,534,0.0,1377913.86,Pending
+22,2010,Accounts Payable,2024,7,DisbursementPayment,DisbursementPayment,753,1717401.55,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,7,DisbursementPayment,DisbursementPayment,753,0.0,1717401.55,Pending
+22,2010,Accounts Payable,2024,8,DisbursementPayment,DisbursementPayment,911,1594946.00,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,8,DisbursementPayment,DisbursementPayment,911,0.0,1594946.00,Pending
+22,2010,Accounts Payable,2024,9,DisbursementPayment,DisbursementPayment,897,1332780.39,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,9,DisbursementPayment,DisbursementPayment,897,0.0,1332780.39,Pending
+22,2010,Accounts Payable,2024,10,DisbursementPayment,DisbursementPayment,840,1124053.38,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,10,DisbursementPayment,DisbursementPayment,840,0.0,1124053.38,Pending
+22,2010,Accounts Payable,2024,11,DisbursementPayment,DisbursementPayment,744,989910.89,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,11,DisbursementPayment,DisbursementPayment,744,0.0,989910.89,Pending
+22,2010,Accounts Payable,2024,12,DisbursementPayment,DisbursementPayment,730,1332806.07,0.0,Pending
+2,1010,Cash and Cash Equivalents,2024,12,DisbursementPayment,DisbursementPayment,730,0.0,1332806.07,Pending
+22,2010,Accounts Payable,2025,1,DisbursementPayment,DisbursementPayment,815,1279791.12,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,1,DisbursementPayment,DisbursementPayment,815,0.0,1279791.12,Pending
+22,2010,Accounts Payable,2025,2,DisbursementPayment,DisbursementPayment,863,1407787.31,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,2,DisbursementPayment,DisbursementPayment,863,0.0,1407787.31,Pending
+22,2010,Accounts Payable,2025,3,DisbursementPayment,DisbursementPayment,1114,1475452.51,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,3,DisbursementPayment,DisbursementPayment,1114,0.0,1475452.51,Pending
+22,2010,Accounts Payable,2025,4,DisbursementPayment,DisbursementPayment,1135,1466575.83,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,4,DisbursementPayment,DisbursementPayment,1135,0.0,1466575.83,Pending
+22,2010,Accounts Payable,2025,5,DisbursementPayment,DisbursementPayment,1129,1390032.39,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,5,DisbursementPayment,DisbursementPayment,1129,0.0,1390032.39,Pending
+22,2010,Accounts Payable,2025,6,DisbursementPayment,DisbursementPayment,1080,1472311.87,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,6,DisbursementPayment,DisbursementPayment,1080,0.0,1472311.87,Pending
+22,2010,Accounts Payable,2025,7,DisbursementPayment,DisbursementPayment,1038,1481439.12,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,7,DisbursementPayment,DisbursementPayment,1038,0.0,1481439.12,Pending
+22,2010,Accounts Payable,2025,8,DisbursementPayment,DisbursementPayment,1090,1467837.09,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,8,DisbursementPayment,DisbursementPayment,1090,0.0,1467837.09,Pending
+22,2010,Accounts Payable,2025,9,DisbursementPayment,DisbursementPayment,1234,1560729.65,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,9,DisbursementPayment,DisbursementPayment,1234,0.0,1560729.65,Pending
+22,2010,Accounts Payable,2025,10,DisbursementPayment,DisbursementPayment,1369,1736303.17,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,10,DisbursementPayment,DisbursementPayment,1369,0.0,1736303.17,Pending
+22,2010,Accounts Payable,2025,11,DisbursementPayment,DisbursementPayment,1343,1459362.84,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,11,DisbursementPayment,DisbursementPayment,1343,0.0,1459362.84,Pending
+22,2010,Accounts Payable,2025,12,DisbursementPayment,DisbursementPayment,1425,1886610.74,0.0,Pending
+2,1010,Cash and Cash Equivalents,2025,12,DisbursementPayment,DisbursementPayment,1425,0.0,1886610.74,Pending
+22,2010,Accounts Payable,2026,1,DisbursementPayment,DisbursementPayment,1348,1779911.71,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,1,DisbursementPayment,DisbursementPayment,1348,0.0,1779911.71,Pending
+22,2010,Accounts Payable,2026,2,DisbursementPayment,DisbursementPayment,1382,1539992.60,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,2,DisbursementPayment,DisbursementPayment,1382,0.0,1539992.60,Pending
+22,2010,Accounts Payable,2026,3,DisbursementPayment,DisbursementPayment,1622,1915874.99,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,3,DisbursementPayment,DisbursementPayment,1622,0.0,1915874.99,Pending
+22,2010,Accounts Payable,2026,4,DisbursementPayment,DisbursementPayment,1628,1614753.41,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,4,DisbursementPayment,DisbursementPayment,1628,0.0,1614753.41,Pending
+22,2010,Accounts Payable,2026,5,DisbursementPayment,DisbursementPayment,1637,1715245.79,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,5,DisbursementPayment,DisbursementPayment,1637,0.0,1715245.79,Pending
+22,2010,Accounts Payable,2026,6,DisbursementPayment,DisbursementPayment,1582,1836388.54,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,6,DisbursementPayment,DisbursementPayment,1582,0.0,1836388.54,Pending
+22,2010,Accounts Payable,2026,7,DisbursementPayment,DisbursementPayment,1665,1947542.77,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,7,DisbursementPayment,DisbursementPayment,1665,0.0,1947542.77,Pending
+22,2010,Accounts Payable,2026,8,DisbursementPayment,DisbursementPayment,1747,1998603.84,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,8,DisbursementPayment,DisbursementPayment,1747,0.0,1998603.84,Pending
+22,2010,Accounts Payable,2026,9,DisbursementPayment,DisbursementPayment,1784,1698190.09,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,9,DisbursementPayment,DisbursementPayment,1784,0.0,1698190.09,Pending
+22,2010,Accounts Payable,2026,10,DisbursementPayment,DisbursementPayment,1858,1863256.26,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,10,DisbursementPayment,DisbursementPayment,1858,0.0,1863256.26,Pending
+22,2010,Accounts Payable,2026,11,DisbursementPayment,DisbursementPayment,1875,1808596.64,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,11,DisbursementPayment,DisbursementPayment,1875,0.0,1808596.64,Pending
+22,2010,Accounts Payable,2026,12,DisbursementPayment,DisbursementPayment,2064,2240386.75,0.0,Pending
+2,1010,Cash and Cash Equivalents,2026,12,DisbursementPayment,DisbursementPayment,2064,0.0,2240386.75,Pending
+22,2010,Accounts Payable,2027,1,DisbursementPayment,DisbursementPayment,222,236411.06,0.0,Pending
+2,1010,Cash and Cash Equivalents,2027,1,DisbursementPayment,DisbursementPayment,222,0.0,236411.06,Pending
+22,2010,Accounts Payable,2027,2,DisbursementPayment,DisbursementPayment,41,34916.11,0.0,Pending
+2,1010,Cash and Cash Equivalents,2027,2,DisbursementPayment,DisbursementPayment,41,0.0,34916.11,Pending
+2,1010,Cash and Cash Equivalents,2024,1,PayrollPayment,PayrollPayment,104,0.0,104320.59,Pending
+2,1010,Cash and Cash Equivalents,2024,2,PayrollPayment,PayrollPayment,210,0.0,402067.67,Pending
+2,1010,Cash and Cash Equivalents,2024,3,PayrollPayment,PayrollPayment,315,0.0,549067.86,Pending
+2,1010,Cash and Cash Equivalents,2024,4,PayrollPayment,PayrollPayment,210,0.0,371991.74,Pending
+2,1010,Cash and Cash Equivalents,2024,5,PayrollPayment,PayrollPayment,208,0.0,356329.24,Pending
+2,1010,Cash and Cash Equivalents,2024,6,PayrollPayment,PayrollPayment,212,0.0,364458.12,Pending
+2,1010,Cash and Cash Equivalents,2024,7,PayrollPayment,PayrollPayment,211,0.0,359702.93,Pending
+2,1010,Cash and Cash Equivalents,2024,8,PayrollPayment,PayrollPayment,321,0.0,580501.98,Pending
+2,1010,Cash and Cash Equivalents,2024,9,PayrollPayment,PayrollPayment,213,0.0,358755.76,Pending
+2,1010,Cash and Cash Equivalents,2024,10,PayrollPayment,PayrollPayment,214,0.0,369240.46,Pending
+2,1010,Cash and Cash Equivalents,2024,11,PayrollPayment,PayrollPayment,214,0.0,365770.06,Pending
+2,1010,Cash and Cash Equivalents,2024,12,PayrollPayment,PayrollPayment,213,0.0,377869.26,Pending
+2,1010,Cash and Cash Equivalents,2025,1,PayrollPayment,PayrollPayment,321,0.0,559910.27,Pending
+2,1010,Cash and Cash Equivalents,2025,2,PayrollPayment,PayrollPayment,213,0.0,409078.55,Pending
+2,1010,Cash and Cash Equivalents,2025,3,PayrollPayment,PayrollPayment,214,0.0,388117.69,Pending
+2,1010,Cash and Cash Equivalents,2025,4,PayrollPayment,PayrollPayment,214,0.0,391827.29,Pending
+2,1010,Cash and Cash Equivalents,2025,5,PayrollPayment,PayrollPayment,213,0.0,359648.37,Pending
+2,1010,Cash and Cash Equivalents,2025,6,PayrollPayment,PayrollPayment,214,0.0,376187.92,Pending
+2,1010,Cash and Cash Equivalents,2025,7,PayrollPayment,PayrollPayment,214,0.0,386135.46,Pending
+2,1010,Cash and Cash Equivalents,2025,8,PayrollPayment,PayrollPayment,319,0.0,609624.50,Pending
+2,1010,Cash and Cash Equivalents,2025,9,PayrollPayment,PayrollPayment,214,0.0,372659.84,Pending
+2,1010,Cash and Cash Equivalents,2025,10,PayrollPayment,PayrollPayment,212,0.0,405710.81,Pending
+2,1010,Cash and Cash Equivalents,2025,11,PayrollPayment,PayrollPayment,213,0.0,389750.31,Pending
+2,1010,Cash and Cash Equivalents,2025,12,PayrollPayment,PayrollPayment,213,0.0,408866.38,Pending
+2,1010,Cash and Cash Equivalents,2026,1,PayrollPayment,PayrollPayment,321,0.0,617526.77,Pending
+2,1010,Cash and Cash Equivalents,2026,2,PayrollPayment,PayrollPayment,212,0.0,414783.54,Pending
+2,1010,Cash and Cash Equivalents,2026,3,PayrollPayment,PayrollPayment,214,0.0,416365.68,Pending
+2,1010,Cash and Cash Equivalents,2026,4,PayrollPayment,PayrollPayment,214,0.0,404641.86,Pending
+2,1010,Cash and Cash Equivalents,2026,5,PayrollPayment,PayrollPayment,213,0.0,409258.49,Pending
+2,1010,Cash and Cash Equivalents,2026,6,PayrollPayment,PayrollPayment,214,0.0,423051.27,Pending
+2,1010,Cash and Cash Equivalents,2026,7,PayrollPayment,PayrollPayment,320,0.0,631464.14,Pending
+2,1010,Cash and Cash Equivalents,2026,8,PayrollPayment,PayrollPayment,214,0.0,408614.66,Pending
+2,1010,Cash and Cash Equivalents,2026,9,PayrollPayment,PayrollPayment,214,0.0,409017.90,Pending
+2,1010,Cash and Cash Equivalents,2026,10,PayrollPayment,PayrollPayment,214,0.0,418961.15,Pending
+2,1010,Cash and Cash Equivalents,2026,11,PayrollPayment,PayrollPayment,214,0.0,422843.80,Pending
+2,1010,Cash and Cash Equivalents,2026,12,PayrollPayment,PayrollPayment,214,0.0,425494.81,Pending
+86,8010,Income Summary,2024,12,JournalEntry,JournalEntry,2,5110308.27,5110308.27,Pending
+38,3030,Retained Earnings,2024,12,JournalEntry,JournalEntry,1,0.0,5110308.27,Pending
+82,7020,Gain or Loss on Asset Disposal,2025,12,JournalEntry,JournalEntry,1,0.0,42000.0,Pending
+86,8010,Income Summary,2025,12,JournalEntry,JournalEntry,2,5134354.71,5134354.71,Pending
+38,3030,Retained Earnings,2025,12,JournalEntry,JournalEntry,1,0.0,5134354.71,Pending
+82,7020,Gain or Loss on Asset Disposal,2026,12,JournalEntry,JournalEntry,1,0.0,92500.0,Pending
+86,8010,Income Summary,2026,12,JournalEntry,JournalEntry,2,4503611.24,4503611.24,Pending
+38,3030,Retained Earnings,2026,12,JournalEntry,JournalEntry,1,0.0,4503611.24,Pending

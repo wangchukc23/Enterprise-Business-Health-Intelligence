@@ -1,0 +1,192 @@
+Table_Name,Column_Name,Observed_Value,Record_Count,Business_Meaning_Confirmed
+Account,AccountType,Expense,40,False
+Account,AccountType,Asset,25,False
+Account,AccountType,Liability,18,False
+Account,AccountType,Revenue,13,False
+Account,AccountType,Equity,8,False
+Account,AccountSubType,Operating Expense,29,False
+Account,AccountSubType,Current Liability,13,False
+Account,AccountSubType,Current Asset,11,False
+Account,AccountSubType,Header,10,False
+Account,AccountSubType,COGS,8,False
+Account,AccountSubType,Operating Revenue,6,False
+Account,AccountSubType,Fixed Asset,5,False
+Account,AccountSubType,Equity,4,False
+Account,AccountSubType,Contra Fixed Asset,4,False
+Account,AccountSubType,Long-Term Liability,3,False
+Account,AccountSubType,Other Income or Expense,2,False
+Account,AccountSubType,Noncurrent Asset,2,False
+Account,AccountSubType,Contra Revenue,2,False
+Account,AccountSubType,Other Income,1,False
+Account,AccountSubType,Other Expense,1,False
+Account,AccountSubType,Contra Equity,1,False
+Account,AccountSubType,Contra Current Asset,1,False
+Account,AccountSubType,Closing,1,False
+Account,NormalBalance,Debit,63,False
+Account,NormalBalance,Credit,41,False
+Account,IsActive,1,96,False
+Account,IsActive,0,8,False
+GLEntry,VoucherType,MaterialIssue,140252,False
+GLEntry,VoucherType,PurchaseInvoice,128826,False
+GLEntry,VoucherType,DisbursementPayment,80254,False
+GLEntry,VoucherType,SalesInvoice,74443,False
+GLEntry,VoucherType,Shipment,74420,False
+GLEntry,VoucherType,GoodsReceipt,59194,False
+GLEntry,VoucherType,SalesCommissionAccrual,55866,False
+GLEntry,VoucherType,CashReceiptApplication,54234,False
+GLEntry,VoucherType,ProductionCompletion,52056,False
+GLEntry,VoucherType,WorkOrderClose,51966,False
+GLEntry,VoucherType,PayrollPayment,16394,False
+GLEntry,VoucherType,CashReceipt,14818,False
+GLEntry,VoucherType,PayrollSummary,4543,False
+GLEntry,VoucherType,JournalEntry,2821,False
+GLEntry,VoucherType,CreditMemo,1988,False
+GLEntry,VoucherType,SalesReturn,1274,False
+GLEntry,VoucherType,SalesCommissionAdjustment,1274,False
+GLEntry,VoucherType,PayrollLiabilityRemittance,462,False
+GLEntry,VoucherType,CustomerRefund,444,False
+GLEntry,VoucherType,SalesCommissionPayment,392,False
+GLEntry,SourceDocumentType,MaterialIssue,140252,False
+GLEntry,SourceDocumentType,PurchaseInvoice,128826,False
+GLEntry,SourceDocumentType,DisbursementPayment,80254,False
+GLEntry,SourceDocumentType,SalesInvoice,74443,False
+GLEntry,SourceDocumentType,Shipment,74420,False
+GLEntry,SourceDocumentType,GoodsReceipt,59194,False
+GLEntry,SourceDocumentType,SalesCommissionAccrual,55866,False
+GLEntry,SourceDocumentType,CashReceiptApplication,54234,False
+GLEntry,SourceDocumentType,ProductionCompletion,52056,False
+GLEntry,SourceDocumentType,WorkOrderClose,51966,False
+GLEntry,SourceDocumentType,PayrollPayment,16394,False
+GLEntry,SourceDocumentType,CashReceipt,14818,False
+GLEntry,SourceDocumentType,PayrollSummary,4543,False
+GLEntry,SourceDocumentType,JournalEntry,2821,False
+GLEntry,SourceDocumentType,CreditMemo,1988,False
+GLEntry,SourceDocumentType,SalesReturn,1274,False
+GLEntry,SourceDocumentType,SalesCommissionAdjustment,1274,False
+GLEntry,SourceDocumentType,PayrollLiabilityRemittance,462,False
+GLEntry,SourceDocumentType,CustomerRefund,444,False
+GLEntry,SourceDocumentType,SalesCommissionPayment,392,False
+GLEntry,FiscalYear,2026,311170,False
+GLEntry,FiscalYear,2025,272249,False
+GLEntry,FiscalYear,2024,231976,False
+GLEntry,FiscalYear,2027,526,False
+GLEntry,FiscalPeriod,10,74416,False
+GLEntry,FiscalPeriod,12,74061,False
+GLEntry,FiscalPeriod,8,71187,False
+GLEntry,FiscalPeriod,11,70810,False
+GLEntry,FiscalPeriod,6,70631,False
+GLEntry,FiscalPeriod,4,68973,False
+GLEntry,FiscalPeriod,7,68393,False
+GLEntry,FiscalPeriod,9,68335,False
+GLEntry,FiscalPeriod,3,67109,False
+GLEntry,FiscalPeriod,5,65249,False
+GLEntry,FiscalPeriod,2,62602,False
+GLEntry,FiscalPeriod,1,54155,False
+Budget,FiscalYear,2027,348,False
+Budget,FiscalYear,2026,348,False
+Budget,FiscalYear,2025,348,False
+Budget,FiscalYear,2024,341,False
+Budget,Month,12,116,False
+Budget,Month,11,116,False
+Budget,Month,10,116,False
+Budget,Month,9,116,False
+Budget,Month,8,116,False
+Budget,Month,7,115,False
+Budget,Month,6,115,False
+Budget,Month,5,115,False
+Budget,Month,4,115,False
+Budget,Month,3,115,False
+Budget,Month,2,115,False
+Budget,Month,1,115,False
+BudgetLine,FiscalYear,2027,8100,False
+BudgetLine,FiscalYear,2026,8037,False
+BudgetLine,FiscalYear,2025,7805,False
+BudgetLine,FiscalYear,2024,7484,False
+BudgetLine,Month,12,2645,False
+BudgetLine,Month,11,2640,False
+BudgetLine,Month,10,2640,False
+BudgetLine,Month,9,2634,False
+BudgetLine,Month,8,2631,False
+BudgetLine,Month,7,2624,False
+BudgetLine,Month,6,2620,False
+BudgetLine,Month,5,2605,False
+BudgetLine,Month,4,2605,False
+BudgetLine,Month,3,2602,False
+BudgetLine,Month,2,2593,False
+BudgetLine,Month,1,2587,False
+BudgetLine,BudgetCategory,Operating Expense,11241,False
+BudgetLine,BudgetCategory,Revenue,9616,False
+BudgetLine,BudgetCategory,COGS,9616,False
+BudgetLine,BudgetCategory,Balance Sheet,953,False
+BudgetLine,DriverType,Forecast x Standard Cost,9616,False
+BudgetLine,DriverType,Forecast x Planned Net Price,9616,False
+BudgetLine,DriverType,Forecast Revenue x Commission Rate,9616,False
+BudgetLine,DriverType,Recurring Accrual Driver,528,False
+BudgetLine,DriverType,Payroll Burden Rate,432,False
+BudgetLine,DriverType,Active Employees x Compensation,432,False
+BudgetLine,DriverType,CAPEX Plan Rollforward,192,False
+BudgetLine,DriverType,Accumulated Depreciation Rollforward,191,False
+BudgetLine,DriverType,Recurring Rent Driver,96,False
+BudgetLine,DriverType,Opening Balance Carryforward,96,False
+BudgetLine,DriverType,Inventory Policy Coverage Rollforward,96,False
+BudgetLine,DriverType,Supplier Payment Timing Rollforward,48,False
+BudgetLine,DriverType,Sales Commission Timing Rollforward,48,False
+BudgetLine,DriverType,Recurring Utilities Driver,48,False
+BudgetLine,DriverType,Prior-Year Earnings Carryforward,48,False
+BudgetLine,DriverType,Payroll Cadence Rollforward,48,False
+BudgetLine,DriverType,Indirect Cash Flow Rollforward,48,False
+BudgetLine,DriverType,Depreciation Schedule,48,False
+BudgetLine,DriverType,Collections Timing Rollforward,48,False
+BudgetLine,DriverType,Accrual Timing Rollforward,48,False
+BudgetLine,DriverType,Debt Schedule Rollforward,42,False
+BudgetLine,DriverType,Debt Interest Schedule,41,False
+JournalEntry,EntryType,Accrual,396,False
+JournalEntry,EntryType,Accrual Adjustment,149,False
+JournalEntry,EntryType,Rent,72,False
+JournalEntry,EntryType,Interest Payment,40,False
+JournalEntry,EntryType,Debt Principal Payment,40,False
+JournalEntry,EntryType,Utilities,36,False
+JournalEntry,EntryType,Factory Overhead,36,False
+JournalEntry,EntryType,Depreciation,36,False
+JournalEntry,EntryType,Freight Settlement,35,False
+JournalEntry,EntryType,Year-End Close - P&L to Income Summary,3,False
+JournalEntry,EntryType,Year-End Close - Income Summary to Retained Earnings,3,False
+JournalEntry,EntryType,Debt Reclass,2,False
+JournalEntry,EntryType,Asset Disposal,2,False
+JournalEntry,EntryType,Opening,1,False
+CashReceipt,PaymentMethod,Wire Transfer,1906,False
+CashReceipt,PaymentMethod,Check,1853,False
+CashReceipt,PaymentMethod,Credit Card,1849,False
+CashReceipt,PaymentMethod,ACH,1801,False
+SalesInvoice,Status,Settled,19835,False
+SalesInvoice,Status,Submitted,866,False
+SalesInvoice,Status,Partially Settled,213,False
+PurchaseInvoice,Status,Paid,36980,False
+PurchaseInvoice,Status,Approved,3041,False
+PurchaseInvoice,Status,Partially Paid,183,False
+CreditMemo,Status,Applied,387,False
+CreditMemo,Status,Refunded,222,False
+CreditMemo,Status,Issued,3,False
+DisbursementPayment,PaymentMethod,ACH,24037,False
+DisbursementPayment,PaymentMethod,Check,12130,False
+DisbursementPayment,PaymentMethod,Wire Transfer,3960,False
+DebtAgreement,Status,Active,2,False
+DebtScheduleLine,Status,Scheduled,68,False
+DebtScheduleLine,Status,Paid,40,False
+FixedAsset,AssetCategory,Manufacturing Equipment,7,False
+FixedAsset,AssetCategory,Warehouse Equipment,6,False
+FixedAsset,AssetCategory,Office Equipment,4,False
+FixedAsset,AssetCategory,Furniture and Fixtures,1,False
+FixedAsset,BehaviorGroup,Manufacturing,7,False
+FixedAsset,BehaviorGroup,Warehouse,6,False
+FixedAsset,BehaviorGroup,Office,5,False
+FixedAsset,Status,Active,16,False
+FixedAsset,Status,Disposed,2,False
+FixedAssetEvent,EventType,Opening,12,False
+FixedAssetEvent,EventType,Acquisition,4,False
+FixedAssetEvent,EventType,Improvement,2,False
+FixedAssetEvent,EventType,Disposal,2,False
+FixedAssetEvent,FinancingType,Opening,12,False
+FixedAssetEvent,FinancingType,Cash,4,False
+FixedAssetEvent,FinancingType,Note,2,False
+FixedAssetEvent,FinancingType,None,2,False

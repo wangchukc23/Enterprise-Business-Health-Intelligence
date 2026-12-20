@@ -1,0 +1,14 @@
+Parent_Table,Parent_Key,Child_Table,Foreign_Key,Parent_Key_Unique,Child_Records,Child_Populated_Keys,Child_NULL_Keys,Child_Distinct_Keys,Unmatched_Rows,Match_Rate_Percentage,Declared_Foreign_Key,Potential_Fanout,Technical_Compatibility,Analytical_Join_Approved
+Account,AccountID,GLEntry,AccountID,True,815921,815921,0,71,0,100.0,True,True,True,False
+CostCenter,CostCenterID,GLEntry,CostCenterID,True,815921,700298,115623,10,0,100.0,False,True,True,False
+Account,AccountID,Budget,AccountID,True,1385,1385,0,21,0,100.0,True,True,True,False
+Account,AccountID,BudgetLine,AccountID,True,31426,31426,0,55,0,100.0,True,True,True,False
+CostCenter,CostCenterID,Budget,CostCenterID,True,1385,1385,0,10,1385,0.0,False,True,False,False
+CostCenter,CostCenterID,BudgetLine,CostCenterID,True,31426,29801,1625,10,0,100.0,False,True,True,False
+SalesInvoice,SalesInvoiceID,CashReceipt,SalesInvoiceID,True,7409,531,6878,457,531,0.0,False,True,False,False
+SalesInvoice,SalesInvoiceID,CashReceiptApplication,SalesInvoiceID,True,27117,27117,0,20003,0,100.0,True,True,True,False
+CashReceipt,CashReceiptID,CashReceiptApplication,CashReceiptID,True,27117,27117,0,7409,0,100.0,True,True,True,False
+SalesInvoice,SalesInvoiceID,CreditMemo,OriginalSalesInvoiceID,True,612,612,0,612,0,100.0,False,False,True,False
+PurchaseInvoice,PurchaseInvoiceID,DisbursementPayment,PurchaseInvoiceID,True,40127,40127,0,37163,0,100.0,True,True,True,False
+DebtAgreement,DebtAgreementID,DebtScheduleLine,DebtAgreementID,True,108,108,0,2,0,100.0,True,True,True,False
+FixedAsset,FixedAssetID,FixedAssetEvent,FixedAssetID,True,20,20,0,18,0,100.0,True,True,True,False
